@@ -426,7 +426,10 @@
         scroll-behavior: auto;
       }
     }
-  </style>
+  
+/* Consistent Rent-A-Wash site header */
+.rw-site-header{background:#173f62;color:#fff;padding:12px 20px;border-bottom:4px solid #e58a32;position:relative;z-index:5}.rw-header-inner{max-width:1180px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:22px;min-height:62px}.rw-brand{display:flex;align-items:center;flex:0 0 auto}.rw-brand img{display:block;width:150px;max-width:38vw;height:54px;object-fit:contain;background:#fff;padding:4px;border-radius:3px}.rw-nav{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:8px 20px}.rw-nav a{color:#fff;text-decoration:none;font-weight:700;padding:9px 4px}.rw-nav a:hover{text-decoration:underline;text-underline-offset:4px}.rw-nav .rw-apply{background:#e58a32;color:#173f62;padding:10px 16px;border-radius:5px}.rw-nav .rw-apply:hover{text-decoration:none;filter:brightness(1.06)}@media(max-width:700px){.rw-header-inner{flex-direction:column;justify-content:center;gap:8px}.rw-brand img{width:145px;height:50px}.rw-nav{justify-content:center;gap:4px 14px}.rw-nav a{font-size:.9rem;padding:8px 3px}}
+</style>
 </head>
 
 <body>
@@ -447,27 +450,7 @@
     </div>
   </div>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a
-        class="brand"
-        href="/"
-        aria-label="Rent-A-Wash home"
-      >
-        <img
-          src="./8371.png"
-          alt="Rent-A-Wash logo"
-        >
-
-        <span>
-          <span class="brand-name">Rent-A-Wash</span>
-          <span class="brand-description">
-            Washer &amp; Dryer Rentals and Repairs
-          </span>
-        </span>
-      </a>
-    </div>
-  </header>
+  <header class="rw-site-header"><div class="rw-header-inner"><a class="rw-brand" href="/" aria-label="Rent-A-Wash home"><img src="/8371.png" alt="Rent-A-Wash logo"></a><nav class="rw-nav" aria-label="Main navigation"><a href="/">Home</a><a href="/areas/">Service Areas</a><a href="/blog/">Laundry Guide</a><a href="/maintenance-request.html">Maintenance</a><a class="rw-apply" href="/apply.html">Apply for a Rental</a></nav></div></header>
 
   <nav class="navigation" aria-label="Main navigation">
     <div class="container nav-links">
