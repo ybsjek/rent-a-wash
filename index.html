@@ -96,7 +96,8 @@
       font-weight: 900;
     }
 
-    .slogan span { color: #ffb05a; }
+    .slogan-line { display: block; }
+    .slogan-accent { color: #ffb05a; }
 
     .btn {
       display: inline-block;
@@ -204,7 +205,7 @@
     .page {
       width: min(960px, calc(100% - 32px));
       margin: 0 auto;
-      padding: 12px 0 56px;
+      padding: 12px 0 28px;
     }
 
     .intro { text-align: center; }
@@ -318,18 +319,21 @@
 
     .contact-links { margin-top: 12px !important; font-weight: 700; font-size: 1.05rem; }
 
+    /* Compact footer */
     footer {
-      margin-top: 22px;
+      margin-top: 28px;
+      padding: 14px 0 0;
+      border-top: 1px solid var(--border);
       text-align: center;
       color: var(--muted);
-      font-size: 0.95rem;
+      font-size: 0.9rem;
     }
 
-    footer p { margin: 6px 0; }
-    .footer-name { color: var(--blue); font-size: 1.2rem; font-weight: 800; }
-    .locations { color: var(--text); font-weight: 600; }
-    .footer-links { font-weight: 800; font-size: 1.05rem; }
-    footer a { font-weight: 700; }
+    footer p { margin: 3px 0; line-height: 1.4; }
+    .footer-name { color: var(--blue); font-size: 1.1rem; font-weight: 800; text-align: center; }
+    .locations { color: var(--text); font-size: 0.85rem; font-weight: 600; }
+    .footer-contact { font-size: 0.95rem; font-weight: 700; }
+    footer a { font-weight: 700; overflow-wrap: anywhere; }
 
     @media (max-width: 800px) {
       .site-header { min-height: 480px; padding: 100px 16px 60px; }
@@ -393,7 +397,10 @@
       <a href="/" aria-label="Rent-A-Wash home">
         <img class="header-logo" src="/8371.png" alt="Rent-A-Wash washer and dryer rental logo">
       </a>
-      <h1 class="slogan">Need a washer or dryer? <span>Rent one instead.</span></h1>
+      <h1 class="slogan">
+        <span class="slogan-line">Need a washer or dryer?</span>
+        <span class="slogan-line slogan-accent">Rent one Today</span>
+      </h1>
       <a class="btn big" href="/apply.html">Apply for a Rental</a>
     </div>
   </header>
@@ -537,10 +544,8 @@
 
     <footer>
       <p class="footer-name">Rent-A-Wash</p>
-      <p>Washer &amp; Dryer Rentals</p>
       <p class="locations">Richland • Kennewick • Pasco • West Richland • Benton City • Walla Walla • College Place • Hermiston • Umatilla</p>
-      <p class="footer-links"><a href="tel:+15092127621">Call</a> · <a href="sms:+15092127621">Text</a> · <a href="mailto:Rentyourwash@gmail.com">Email</a></p>
-      <p><a href="/apply.html">Rental Application</a> · <a href="/documents.html">Documents &amp; Guides</a> · <a href="/areas/">Service Areas</a> · <a href="/blog/">Laundry Guide</a> · <a href="/maintenance-request.html">Maintenance</a></p>
+      <p class="footer-contact"><a href="tel:+15092127621">509-212-7621</a> · <a href="mailto:Rentyourwash@gmail.com">Rentyourwash@gmail.com</a></p>
     </footer>
 
   </main>
