@@ -1,304 +1,288 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <link
-    rel="icon"
-    type="image/png"
-    sizes="512x512"
-    href="/documents/favicon.png"
-  >
+  <link rel="icon" type="image/png" sizes="512x512" href="/documents/favicon.png">
 
   <title>Rental Documents &amp; Guides | Rent-A-Wash</title>
 
-  <meta
-    name="description"
-    content="View or download Rent-A-Wash rental documents, including the rental contract, liability waiver, user care guide, and rental timeline."
-  >
-
+  <meta name="description" content="View or download Rent-A-Wash rental documents, including the rental contract, liability waiver, user care guide, and rental timeline.">
   <meta name="author" content="Rent-A-Wash">
-
-  <link
-    rel="canonical"
-    href="https://rentyourwash.com/documents.html"
-  >
+  <link rel="canonical" href="https://rentyourwash.com/documents.html">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="Rent-A-Wash">
-
-  <meta
-    property="og:url"
-    content="https://rentyourwash.com/documents.html"
-  >
-
-  <meta
-    property="og:title"
-    content="Rental Documents &amp; Guides | Rent-A-Wash"
-  >
-
-  <meta
-    property="og:description"
-    content="Review the Rent-A-Wash rental contract, liability waiver, user care guide, and rental timeline."
-  >
+  <meta property="og:url" content="https://rentyourwash.com/documents.html">
+  <meta property="og:title" content="Rental Documents &amp; Guides | Rent-A-Wash">
+  <meta property="og:description" content="Review the Rent-A-Wash rental contract, liability waiver, user care guide, and rental timeline.">
 
   <meta name="twitter:card" content="summary">
-
-  <meta
-    name="twitter:title"
-    content="Rental Documents &amp; Guides | Rent-A-Wash"
-  >
-
-  <meta
-    name="twitter:description"
-    content="View or download Rent-A-Wash rental documents and appliance care guides."
-  >
+  <meta name="twitter:title" content="Rental Documents &amp; Guides | Rent-A-Wash">
+  <meta name="twitter:description" content="View or download Rent-A-Wash rental documents and appliance care guides.">
 
   <style>
     :root {
-      --blue: #1f5f9b;
-      --blue-dark: #163f68;
-      --orange: #f28c28;
-      --tan: #f7f2e8;
-      --text: #243241;
-      --muted: #526170;
-      --border: #cbd2d8;
-      --white: #ffffff;
-      --max: 1160px;
-      --sticky-height: 90px;
+      --blue: #0B3D91;
+      --blue-dark: #082c6b;
+      --orange: #F57C00;
+      --bg: #F7FAFF;
+      --card: #ffffff;
+      --text: #1F2937;
+      --muted: #6B7280;
+      --border: #D9E3F0;
     }
 
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: calc(var(--sticky-height) + 20px);
-    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
 
     body {
       margin: 0;
       font-family: Arial, Helvetica, sans-serif;
-      background: var(--tan);
+      background: linear-gradient(180deg, #eef4ff 0%, var(--bg) 100%);
       color: var(--text);
       line-height: 1.6;
     }
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    a:focus-visible {
-      outline: 3px solid var(--orange);
-      outline-offset: 4px;
-    }
-
-    .container {
-      width: min(100% - 32px, var(--max));
-      margin-inline: auto;
-    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { color: var(--orange); }
+    a:focus-visible, summary:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
 
     .skip-link {
-      position: fixed;
-      top: -150px;
+      position: absolute;
+      top: -100px;
       left: 16px;
-      z-index: 2000;
-      padding: 12px 18px;
-      background: var(--white);
-      color: var(--blue-dark);
-    }
-
-    .skip-link:focus {
-      top: 12px;
-    }
-
-    .topbar {
-      position: sticky;
-      top: 0;
       z-index: 1000;
-      background: var(--blue-dark);
-      color: var(--white);
-      border-bottom: 5px solid var(--orange);
-      box-shadow: 0 3px 12px rgb(0 0 0 / 15%);
+      padding: 12px 18px;
+      background: #fff;
+      color: var(--blue-dark);
+      border-radius: 8px;
     }
 
-    .topbar-inner {
+    .skip-link:focus { top: 12px; }
+
+    /* Big blue header */
+    .site-header {
+      position: relative;
+      z-index: 100;
+      width: 100%;
+      min-height: 440px;
       display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 14px;
-      padding-block: 12px;
-    }
-
-    .topbar-inner p {
-      margin: 0;
-      font-size: 0.95rem;
-    }
-
-    .topbar-brand {
-      display: block;
-      font-weight: 900;
-    }
-
-    .apply-link {
-      display: inline-flex;
       align-items: center;
       justify-content: center;
-      flex-shrink: 0;
-      min-height: 46px;
-      padding: 10px 26px;
-      background: var(--orange);
-      color: #172b40;
-      border: 2px solid var(--orange);
-      border-radius: 3px;
-      font-weight: 900;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      white-space: nowrap;
+      text-align: center;
+      padding: 100px 20px 60px;
+      background:
+        radial-gradient(circle at 20% 15%, rgba(255, 255, 255, 0.10) 0%, transparent 45%),
+        linear-gradient(135deg, var(--blue-dark) 0%, var(--blue) 100%);
+      color: #fff;
+      border-bottom: 8px solid var(--orange);
+      box-shadow: 0 6px 24px rgba(8, 44, 107, 0.30);
     }
 
-    .apply-link:hover {
-      background: #ffac54;
-      border-color: #ffac54;
-    }
-
-    .apply-link:focus-visible {
-      outline-color: var(--white);
-    }
-
-    .site-header {
-      background: var(--white);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .header-inner {
+    .header-content {
+      width: min(900px, 100%);
       display: flex;
+      flex-direction: column;
       align-items: center;
-      flex-wrap: wrap;
       gap: 24px;
-      padding-block: 14px;
     }
 
-    .brand {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 16px;
-      max-width: 100%;
-    }
-
-    .brand img {
+    .header-logo {
       display: block;
-      width: 300px;
-      max-width: 100%;
+      width: 380px;
+      max-width: 88%;
       height: auto;
+      background: #fff;
+      padding: 12px;
+      border-radius: 20px;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.30);
     }
 
-    .brand-name {
-      display: block;
-      font-size: 1.5rem;
+    .slogan {
+      margin: 0;
+      color: #fff;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      line-height: 1.12;
       font-weight: 900;
-      color: var(--blue-dark);
-      line-height: 1.2;
     }
 
-    .brand-description {
-      display: block;
-      margin-top: 5px;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
+    .slogan span { color: #ffb05a; }
 
-    .navigation {
-      background: var(--blue-dark);
-      color: var(--white);
-    }
-
-    .nav-links {
-      display: flex;
-      flex-wrap: wrap;
-    }
-
-    .nav-links a {
+    .btn {
       display: inline-block;
-      padding: 14px 20px;
-      color: var(--white);
+      padding: 12px 20px;
+      border-radius: 999px;
+      background: var(--orange);
+      color: white;
+      font-weight: 700;
+      text-align: center;
+      box-shadow: 0 10px 20px rgba(245, 124, 0, 0.20);
+    }
+
+    .btn:hover { background: #e86f00; color: white; }
+
+    .btn.big {
+      padding: 18px 40px;
+      font-size: 1.25rem;
+      font-weight: 900;
+      box-shadow: 0 14px 28px rgba(0, 0, 0, 0.30);
+    }
+
+    /* Large dropdown menu in the corner */
+    .nav-menu {
+      position: absolute;
+      top: 24px;
+      right: 24px;
+      z-index: 300;
+      text-align: left;
+    }
+
+    .nav-menu summary {
+      list-style: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 24px;
+      background: #fff;
+      color: var(--blue-dark);
+      border: 3px solid var(--orange);
+      border-radius: 999px;
+      font-size: 1.2rem;
+      font-weight: 900;
+      cursor: pointer;
+      user-select: none;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    }
+
+    .nav-menu summary::-webkit-details-marker { display: none; }
+    .nav-menu summary:hover { background: #fff3e4; }
+
+    .menu-icon { position: relative; display: inline-block; width: 26px; height: 18px; }
+    .menu-icon::before, .menu-icon::after, .menu-icon span {
+      content: "";
+      position: absolute;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: var(--blue-dark);
+      border-radius: 3px;
+    }
+    .menu-icon::before { top: 0; }
+    .menu-icon span { top: 7.5px; }
+    .menu-icon::after { bottom: 0; }
+
+    .menu-panel {
+      position: absolute;
+      top: calc(100% + 12px);
+      right: 0;
+      min-width: 290px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-top: 6px solid var(--orange);
+      border-radius: 16px;
+      box-shadow: 0 20px 44px rgba(8, 44, 107, 0.40);
+      padding: 10px;
+    }
+
+    .menu-panel a {
+      display: block;
+      padding: 16px 18px;
+      border-radius: 10px;
+      color: var(--blue-dark);
+      font-size: 1.15rem;
       font-weight: 800;
     }
 
-    .nav-links a:hover {
-      background: var(--blue);
-    }
+    .menu-panel a:hover { background: #fff3e4; color: var(--orange); }
 
-    .nav-links a[aria-current="page"] {
+    .menu-panel a.menu-apply {
+      margin-top: 8px;
       background: var(--orange);
-      color: #172b40;
+      color: #fff;
+      text-align: center;
     }
 
-    .banner {
-      padding-block: 30px;
-      background: var(--orange);
-      border-bottom: 4px solid var(--blue-dark);
+    .menu-panel a.menu-apply:hover { background: #e86f00; color: #fff; }
+
+    /* Page content */
+    .page {
+      width: min(960px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 12px 0 56px;
     }
 
-    h1 {
-      margin: 0 0 10px;
-      color: #172b40;
-      font-size: clamp(2rem, 5vw, 3rem);
-      line-height: 1.15;
-      text-transform: uppercase;
+    .page-title {
+      text-align: center;
+      padding: 40px 20px 12px;
     }
 
-    .banner p {
+    .page-title h1 {
       margin: 0;
-      max-width: 720px;
-      color: #172b40;
+      font-size: clamp(1.9rem, 4.8vw, 2.6rem);
+      line-height: 1.15;
+      color: var(--blue);
     }
 
-    .documents-section {
-      padding-block: 40px 48px;
+    .page-title h1::after {
+      content: "";
+      display: block;
+      width: 90px;
+      height: 5px;
+      margin: 14px auto 0;
+      background: var(--orange);
+      border-radius: 999px;
+    }
+
+    .page-title p {
+      margin: 14px auto 0;
+      max-width: 620px;
+      color: var(--muted);
+      font-size: 1.05rem;
     }
 
     .documents-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 24px;
+      gap: 18px;
+      margin-top: 18px;
     }
 
     .document-card {
       display: flex;
       flex-direction: column;
       min-width: 0;
-      padding: 28px;
-      background: var(--white);
+      padding: 24px;
+      background: var(--card);
       border: 1px solid var(--border);
-      border-top: 6px solid var(--blue-dark);
+      border-radius: 18px;
+      box-shadow: 0 8px 22px rgba(31, 41, 55, 0.04);
     }
 
     .document-type {
       align-self: flex-start;
       margin-bottom: 14px;
-      padding: 4px 10px;
-      background: var(--tan);
-      color: var(--blue-dark);
+      padding: 4px 12px;
+      background: #fff3e4;
+      color: var(--orange);
+      border-radius: 999px;
       font-size: 0.8rem;
       font-weight: 800;
       letter-spacing: 0.05em;
     }
 
     .document-card h2 {
-      margin: 0 0 12px;
-      color: var(--blue-dark);
-      font-size: 1.6rem;
+      margin: 0 0 10px;
+      color: var(--blue);
+      font-size: 1.4rem;
       line-height: 1.25;
     }
 
     .document-card p {
-      margin: 0 0 24px;
+      margin: 0 0 22px;
       color: var(--muted);
     }
 
@@ -314,139 +298,78 @@
       align-items: center;
       justify-content: center;
       min-height: 46px;
-      padding: 10px 18px;
-      border: 2px solid var(--blue-dark);
-      border-radius: 3px;
-      background: var(--blue-dark);
-      color: var(--white);
+      padding: 10px 22px;
+      border: 2px solid var(--orange);
+      border-radius: 999px;
+      background: var(--orange);
+      color: #fff;
       font-weight: 800;
       text-align: center;
     }
 
-    .button:hover {
-      background: var(--blue);
+    .button:hover { background: #e86f00; border-color: #e86f00; color: #fff; }
+
+    .button-outline {
+      background: #fff;
+      color: var(--blue);
       border-color: var(--blue);
     }
 
-    .button-outline {
-      background: var(--white);
-      color: var(--blue-dark);
-    }
-
-    .button-outline:hover {
-      background: var(--tan);
-      border-color: var(--blue-dark);
-    }
+    .button-outline:hover { background: #eef4ff; border-color: var(--blue); color: var(--blue); }
 
     .help-note {
-      margin: 30px 0 0;
+      margin: 24px 0 0;
       text-align: center;
       color: var(--muted);
     }
 
+    .help-note + .help-note { margin-top: 8px; }
+
     .help-note a {
-      color: var(--blue-dark);
+      color: var(--blue);
       text-decoration: underline;
       text-underline-offset: 3px;
       font-weight: 700;
     }
 
     footer {
-      padding: 28px 0;
-      background: var(--blue-dark);
-      color: var(--white);
-      border-top: 5px solid var(--orange);
+      margin-top: 28px;
       text-align: center;
+      color: var(--muted);
+      font-size: 0.95rem;
     }
 
-    footer p {
-      margin: 7px 0;
-    }
+    footer p { margin: 6px 0; }
+    .footer-name { color: var(--blue); font-size: 1.2rem; font-weight: 800; }
+    .locations { color: var(--text); font-weight: 600; }
+    .footer-links { font-weight: 800; font-size: 1.05rem; }
+    footer a { font-weight: 700; overflow-wrap: anywhere; }
 
-    footer a {
-      color: var(--white);
-      text-decoration: underline;
-      text-underline-offset: 3px;
-      font-weight: 700;
-      overflow-wrap: anywhere;
-    }
-
-    .footer-name {
-      font-size: 1.25rem;
-      font-weight: 900;
-    }
-
-    @media (max-width: 900px) {
-      .header-inner,
-      .brand {
-        justify-content: center;
-        text-align: center;
-      }
-
-      .nav-links {
-        justify-content: center;
-      }
+    @media (max-width: 800px) {
+      .site-header { min-height: 400px; padding: 96px 16px 50px; }
+      .header-logo { width: 280px; }
+      .btn.big { padding: 16px 30px; font-size: 1.1rem; }
+      .nav-menu { top: 16px; right: 16px; }
+      .nav-menu summary { padding: 12px 20px; font-size: 1.1rem; }
+      .menu-panel { min-width: 260px; }
     }
 
     @media (max-width: 600px) {
-      .documents-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .topbar-inner {
-        gap: 10px;
-      }
-
-      .topbar-inner p {
-        font-size: 0.8rem;
-        line-height: 1.35;
-      }
-
-      .apply-link {
-        padding: 10px 14px;
-        font-size: 0.85rem;
-      }
-
-      .nav-links a {
-        padding: 12px 13px;
-        font-size: 0.9rem;
-      }
-
-      .document-card {
-        padding: 24px;
-      }
-
-      .document-actions .button {
-        flex: 1 1 140px;
-      }
+      .documents-grid { grid-template-columns: 1fr; }
+      .document-card { padding: 20px; }
+      .document-actions .button { flex: 1 1 140px; }
     }
 
     @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
+      html { scroll-behavior: auto; }
     }
-  
-/* Consistent Rent-A-Wash site header */
-.rw-site-header{background:#173f62;color:#fff;padding:12px 20px;border-bottom:4px solid #e58a32;position:relative;z-index:5}.rw-header-inner{max-width:1180px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:22px;min-height:62px}.rw-brand{display:flex;align-items:center;flex:0 0 auto}.rw-brand img{display:block;width:150px;max-width:38vw;height:54px;object-fit:contain;background:#fff;padding:4px;border-radius:3px}.rw-nav{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:8px 20px}.rw-nav a{color:#fff;text-decoration:none;font-weight:700;padding:9px 4px}.rw-nav a:hover{text-decoration:underline;text-underline-offset:4px}.rw-nav .rw-apply{background:#e58a32;color:#173f62;padding:10px 16px;border-radius:5px}.rw-nav .rw-apply:hover{text-decoration:none;filter:brightness(1.06)}@media(max-width:700px){.rw-header-inner{flex-direction:column;justify-content:center;gap:8px}.rw-brand img{width:145px;height:50px}.rw-nav{justify-content:center;gap:4px 14px}.rw-nav a{font-size:.9rem;padding:8px 3px}}
-</style>
-<style>/* Desktop layout polish: fluid spacing and softer components */
-:root{--rw-radius:16px;--rw-soft-shadow:0 8px 26px rgba(22,63,104,.08)}
-.container{width:min(100% - 48px,1240px)}
-main:has(> h1),main:has(> .breadcrumbs){width:min(100% - 48px,1100px);max-width:1100px;margin-inline:auto;padding-top:clamp(30px,4vw,54px);padding-bottom:clamp(42px,5vw,68px)}
-h1,h2,h3{letter-spacing:-.02em;text-wrap:balance}
-main p{line-height:1.75}main li{line-height:1.7}main section+section{margin-top:clamp(28px,4vw,52px)}
-.hero-grid{gap:clamp(28px,4vw,58px);align-items:center}.hero-copy{max-width:720px}
-.hero,.hero-card,.hero-panel,.application-card,.callout,.related,.price,.price-card,.feature-card,.benefit-card,.step-card,.tally-form-container,.form-card,.content-card{border-radius:var(--rw-radius)}
-.hero-card,.hero-panel,.application-card,.callout,.related,.price,.price-card,.feature-card,.benefit-card,.step-card,.content-card{box-shadow:var(--rw-soft-shadow)}
-img{max-width:100%;height:auto}table{border-radius:12px;overflow:hidden}
-@media(min-width:1000px){.container{width:min(100% - 64px,1240px)}.hero{padding-block:clamp(48px,5vw,76px)}.hero-grid{grid-template-columns:minmax(0,1.2fr) minmax(320px,.8fr)}.page-heading{padding-block:clamp(44px,5vw,68px)}}
-@media(max-width:700px){.container{width:min(100% - 32px,1240px)}main:has(> h1),main:has(> .breadcrumbs){width:min(100% - 32px,1100px)}}</style>
-<link rel="stylesheet" href="/site-theme.css">
+  </style>
 </head>
 
 <body>
-<header class="site-header">
+  <a class="skip-link" href="#documents">Skip to documents</a>
+
+  <header class="site-header">
     <details class="nav-menu" id="navMenu">
       <summary aria-label="Open site menu">
         <span class="menu-icon" aria-hidden="true"><span></span></span>
@@ -466,242 +389,94 @@ img{max-width:100%;height:auto}table{border-radius:12px;overflow:hidden}
       <a href="/" aria-label="Rent-A-Wash home">
         <img class="header-logo" src="/8371.png" alt="Rent-A-Wash washer and dryer rental logo">
       </a>
-      <h1 class="slogan">Need a washer or dryer? <span>Rent one instead.</span></h1>
+      <p class="slogan">Need a washer or dryer? <span>Rent one instead.</span></p>
       <a class="btn big" href="/apply.html">Apply for a Rental</a>
     </div>
   </header>
-  <a class="skip-link" href="#documents">
-    Skip to documents
-  </a>
 
-  
-
-  
-
-  
-
-  <main id="documents">
-    <section class="banner" aria-labelledby="page-title">
-      <div class="container">
-        <h1 id="page-title">Documents</h1>
-
-        <p>
-          View or download our rental documents and guides.
-        </p>
-      </div>
+  <main class="page" id="documents">
+    <section class="page-title" aria-labelledby="page-title">
+      <h1 id="page-title">Documents</h1>
+      <p>View or download our rental documents and guides.</p>
     </section>
 
-    <div class="documents-section">
-      <div class="container">
-        <div class="documents-grid">
+    <div class="documents-grid">
 
-          <article class="document-card">
-            <span class="document-type">PDF DOCUMENT</span>
-
-            <h2>Rental Contract</h2>
-
-            <p>
-              Review the rental contract for your
-              Rent-A-Wash rental.
-            </p>
-
-            <div class="document-actions">
-              <a
-                class="button"
-                href="./documents/rental-contract.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="View rental contract PDF in a new tab"
-              >
-                View PDF
-              </a>
-
-              <a
-                class="button button-outline"
-                href="./documents/rental-contract.pdf"
-                download
-                aria-label="Download rental contract PDF"
-              >
-                Download
-              </a>
-            </div>
-          </article>
-
-          <article class="document-card">
-            <span class="document-type">PDF DOCUMENT</span>
-
-            <h2>Liability Waiver</h2>
-
-            <p>
-              Review the liability waiver associated
-              with your rental.
-            </p>
-
-            <div class="document-actions">
-              <a
-                class="button"
-                href="./documents/liability-waiver.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="View liability waiver PDF in a new tab"
-              >
-                View PDF
-              </a>
-
-              <a
-                class="button button-outline"
-                href="./documents/liability-waiver.pdf"
-                download
-                aria-label="Download liability waiver PDF"
-              >
-                Download
-              </a>
-            </div>
-          </article>
-
-          <article class="document-card">
-            <span class="document-type">PDF DOCUMENT</span>
-
-            <h2>User Care Guide</h2>
-
-            <p>
-              Read our guide to using and caring for
-              your rental appliances.
-            </p>
-
-            <div class="document-actions">
-              <a
-                class="button"
-                href="./documents/user-care-guide.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="View user care guide PDF in a new tab"
-              >
-                View PDF
-              </a>
-
-              <a
-                class="button button-outline"
-                href="./documents/user-care-guide.pdf"
-                download
-                aria-label="Download user care guide PDF"
-              >
-                Download
-              </a>
-            </div>
-          </article>
-
-          <article class="document-card">
-            <span class="document-type">PDF DOCUMENT</span>
-
-            <h2>Rental Timeline</h2>
-
-            <p>
-              Review the rental timeline and what to
-              expect during the rental process.
-            </p>
-
-            <div class="document-actions">
-              <a
-                class="button"
-                href="./documents/rental-timeline.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="View rental timeline PDF in a new tab"
-              >
-                View PDF
-              </a>
-
-              <a
-                class="button button-outline"
-                href="./documents/rental-timeline.pdf"
-                download
-                aria-label="Download rental timeline PDF"
-              >
-                Download
-              </a>
-            </div>
-          </article>
-
+      <article class="document-card">
+        <span class="document-type">PDF DOCUMENT</span>
+        <h2>Rental Contract</h2>
+        <p>Review the rental contract for your Rent-A-Wash rental.</p>
+        <div class="document-actions">
+          <a class="button" href="./documents/rental-contract.pdf" target="_blank" rel="noopener noreferrer" aria-label="View rental contract PDF in a new tab">View PDF</a>
+          <a class="button button-outline" href="./documents/rental-contract.pdf" download aria-label="Download rental contract PDF">Download</a>
         </div>
+      </article>
 
-        <p class="help-note">
-          Questions about these documents?
-          Call
-          <a href="tel:+15092127621">509-212-7621</a>.
-        </p>
+      <article class="document-card">
+        <span class="document-type">PDF DOCUMENT</span>
+        <h2>Liability Waiver</h2>
+        <p>Review the liability waiver associated with your rental.</p>
+        <div class="document-actions">
+          <a class="button" href="./documents/liability-waiver.pdf" target="_blank" rel="noopener noreferrer" aria-label="View liability waiver PDF in a new tab">View PDF</a>
+          <a class="button button-outline" href="./documents/liability-waiver.pdf" download aria-label="Download liability waiver PDF">Download</a>
+        </div>
+      </article>
 
-        <p class="help-note">
-          Ready to get started?
-          <a href="./apply.html">Sign up for your rental</a>.
-        </p>
-      </div>
+      <article class="document-card">
+        <span class="document-type">PDF DOCUMENT</span>
+        <h2>User Care Guide</h2>
+        <p>Read our guide to using and caring for your rental appliances.</p>
+        <div class="document-actions">
+          <a class="button" href="./documents/user-care-guide.pdf" target="_blank" rel="noopener noreferrer" aria-label="View user care guide PDF in a new tab">View PDF</a>
+          <a class="button button-outline" href="./documents/user-care-guide.pdf" download aria-label="Download user care guide PDF">Download</a>
+        </div>
+      </article>
+
+      <article class="document-card">
+        <span class="document-type">PDF DOCUMENT</span>
+        <h2>Rental Timeline</h2>
+        <p>Review the rental timeline and what to expect during the rental process.</p>
+        <div class="document-actions">
+          <a class="button" href="./documents/rental-timeline.pdf" target="_blank" rel="noopener noreferrer" aria-label="View rental timeline PDF in a new tab">View PDF</a>
+          <a class="button button-outline" href="./documents/rental-timeline.pdf" download aria-label="Download rental timeline PDF">Download</a>
+        </div>
+      </article>
+
     </div>
+
+    <p class="help-note">
+      Questions about these documents?
+      Call <a href="tel:+15092127621">509-212-7621</a>.
+    </p>
+
+    <p class="help-note">
+      Ready to get started?
+      <a href="./apply.html">Sign up for your rental</a>.
+    </p>
+
+    <footer>
+      <p class="footer-name">Rent-A-Wash</p>
+      <p>Washer &amp; Dryer Rentals and Repairs</p>
+      <p class="locations">Richland • Kennewick • Pasco • Benton City • Yakima • Walla Walla • College Place • Hermiston • Umatilla</p>
+      <p class="footer-links"><a href="tel:+15092127621">Call</a> · <a href="sms:+15092127621">Text</a> · <a href="mailto:Rentyourwash@gmail.com">Email</a></p>
+      <p><a href="./apply.html">Rental Sign-Up</a> · <a href="./documents.html" aria-current="page">Documents &amp; Guides</a></p>
+    </footer>
   </main>
 
-  <footer>
-    <div class="container">
-      <p class="footer-name">Rent-A-Wash</p>
-
-      <p>
-        Washer &amp; Dryer Rentals and Repairs
-      </p>
-
-      <p>
-        Richland &bull; Kennewick &bull; Pasco &bull;
-        Benton City &bull; Yakima &bull; Walla Walla &bull;
-        College Place &bull; Hermiston &bull; Umatilla
-      </p>
-
-      <p>
-        <a href="tel:+15092127621">509-212-7621</a>
-      </p>
-
-      <p>
-        <a href="mailto:Rentyourwash@gmail.com">
-          Rentyourwash@gmail.com
-        </a>
-      </p>
-
-      <p>
-        <a href="./apply.html">Rental Sign-Up</a>
-        &bull;
-        <a href="./documents.html" aria-current="page">
-          Documents &amp; Guides
-        </a>
-      </p>
-    </div>
-  </footer>
-
   <script>
-    (() => {
-      const topbar = document.querySelector(".topbar");
-
-      function updateStickyHeight() {
-        if (!topbar) return;
-
-        document.documentElement.style.setProperty(
-          "--sticky-height",
-          `${topbar.getBoundingClientRect().height}px`
-        );
-      }
-
-      updateStickyHeight();
-
-      if (topbar && "ResizeObserver" in window) {
-        const topbarObserver = new ResizeObserver(
-          updateStickyHeight
-        );
-
-        topbarObserver.observe(topbar);
-      } else {
-        window.addEventListener(
-          "resize",
-          updateStickyHeight
-        );
-      }
+    (function () {
+      var menu = document.getElementById('navMenu');
+      if (!menu) return;
+      document.addEventListener('click', function (e) {
+        if (menu.open && !menu.contains(e.target)) menu.removeAttribute('open');
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') menu.removeAttribute('open');
+      });
+      menu.querySelectorAll('a').forEach(function (a) {
+        a.addEventListener('click', function () { menu.removeAttribute('open'); });
+      });
     })();
   </script>
-<script>(function(){var menu=document.getElementById('navMenu');if(!menu)return;document.addEventListener('click',function(e){if(menu.open&&!menu.contains(e.target))menu.removeAttribute('open')});document.addEventListener('keydown',function(e){if(e.key==='Escape')menu.removeAttribute('open')});menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){menu.removeAttribute('open')})})})();</script>
 </body>
 </html>
