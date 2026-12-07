@@ -26,6 +26,7 @@
   <style>
     :root {
       --blue: #0B3D91;
+      --blue-dark: #082c6b;
       --orange: #F57C00;
       --bg: #F7FAFF;
       --card: #ffffff;
@@ -47,12 +48,157 @@
 
     a { color: var(--blue); text-decoration: none; }
     a:hover { color: var(--orange); }
-    a:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+    a:focus-visible, summary:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+
+    /* Blue header */
+    .site-header {
+      position: relative;
+      z-index: 100;
+      background: linear-gradient(135deg, var(--blue-dark) 0%, var(--blue) 100%);
+      color: #fff;
+      border-bottom: 5px solid var(--orange);
+      box-shadow: 0 4px 16px rgba(8, 44, 107, 0.25);
+    }
+
+    .header-inner {
+      width: min(1040px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 18px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      min-width: 0;
+      color: #fff;
+    }
+
+    .brand:hover { color: #fff; }
+
+    .brand img {
+      display: block;
+      width: 220px;
+      max-width: 40vw;
+      height: auto;
+      background: #fff;
+      padding: 6px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .brand-copy { display: flex; flex-direction: column; min-width: 0; }
+    .brand-name { font-size: 1.7rem; font-weight: 900; line-height: 1.2; color: #fff; }
+    .brand-tagline { margin-top: 4px; font-size: 1rem; color: #dbe7ff; }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 12px;
+    }
+
+    .header-links { font-weight: 800; color: #fff; }
+    .header-links a { color: #fff; padding: 8px 4px; text-decoration: underline; text-underline-offset: 4px; }
+    .header-links a:hover { color: #ffc27a; }
+
+    /* Dropdown menu */
+    .nav-menu { position: relative; }
+
+    .nav-menu summary {
+      list-style: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 16px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.55);
+      border-radius: 999px;
+      color: #fff;
+      font-weight: 800;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .nav-menu summary::-webkit-details-marker { display: none; }
+    .nav-menu summary:hover { background: rgba(255, 255, 255, 0.22); }
+
+    .menu-icon { display: inline-block; width: 18px; height: 12px; position: relative; }
+    .menu-icon::before, .menu-icon::after, .menu-icon span {
+      content: "";
+      position: absolute;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background: #fff;
+      border-radius: 2px;
+    }
+    .menu-icon::before { top: 0; }
+    .menu-icon span { top: 5px; }
+    .menu-icon::after { bottom: 0; }
+
+    .menu-panel {
+      position: absolute;
+      top: calc(100% + 10px);
+      right: 0;
+      min-width: 240px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--orange);
+      border-radius: 14px;
+      box-shadow: 0 16px 36px rgba(8, 44, 107, 0.28);
+      padding: 8px;
+      z-index: 200;
+    }
+
+    .menu-panel a {
+      display: block;
+      padding: 12px 14px;
+      border-radius: 8px;
+      color: var(--blue);
+      font-weight: 800;
+    }
+
+    .menu-panel a:hover { background: #fff3e4; color: var(--orange); }
+
+    .menu-panel a.menu-apply {
+      margin-top: 6px;
+      background: var(--orange);
+      color: #fff;
+      text-align: center;
+    }
+
+    .menu-panel a.menu-apply:hover { background: #e86f00; color: #fff; }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 999px;
+      background: var(--orange);
+      color: white;
+      font-weight: 700;
+      text-align: center;
+      box-shadow: 0 10px 20px rgba(245, 124, 0, 0.20);
+    }
+
+    .btn:hover { background: #e86f00; color: white; }
+
+    .btn.secondary {
+      background: var(--blue);
+      box-shadow: 0 10px 20px rgba(11, 61, 145, 0.20);
+    }
+
+    .btn.secondary:hover { background: #0a3279; color: white; }
 
     .page {
       width: min(960px, calc(100% - 32px));
       margin: 0 auto;
-      padding: 32px 0 56px;
+      padding: 12px 0 56px;
     }
 
     .hero {
@@ -60,20 +206,8 @@
       padding: 42px 20px 32px;
     }
 
-    .logo {
-      width: 280px;
-      max-width: 82%;
-      height: auto;
-      display: block;
-      margin: 0 auto 12px;
-      border-radius: 12px;
-      background: white;
-      padding: 6px;
-      box-shadow: 0 12px 30px rgba(11, 61, 145, 0.12);
-    }
-
     h1 {
-      margin: 6px 0 0;
+      margin: 0;
       font-size: clamp(1.8rem, 4.8vw, 2.6rem);
       line-height: 1.15;
       color: var(--blue);
@@ -82,7 +216,7 @@
     h1 span { color: var(--orange); }
 
     .tagline {
-      margin: 12px auto 18px;
+      margin: 14px auto 18px;
       max-width: 680px;
       font-size: 1.05rem;
       color: var(--muted);
@@ -96,27 +230,8 @@
       margin-top: 16px;
     }
 
-    .btn {
-      display: inline-block;
-      padding: 12px 20px;
-      border-radius: 999px;
-      background: var(--orange);
-      color: white;
-      font-weight: 700;
-      box-shadow: 0 10px 20px rgba(245, 124, 0, 0.20);
-    }
-
-    .btn:hover { background: #e86f00; color: white; }
-
-    .btn.secondary {
-      background: var(--blue);
-      box-shadow: 0 10px 20px rgba(11, 61, 145, 0.20);
-    }
-
-    .btn.secondary:hover { background: #0a3279; color: white; }
-
     .small-note { margin-top: 16px; color: var(--muted); font-size: 0.95rem; }
-    .small-note a, .text-link { text-decoration: underline; text-underline-offset: 3px; font-weight: 700; }
+    .small-note a { text-decoration: underline; text-underline-offset: 3px; font-weight: 700; }
 
     .card {
       background: var(--card);
@@ -127,12 +242,7 @@
       box-shadow: 0 8px 22px rgba(31, 41, 55, 0.04);
     }
 
-    .card h2 {
-      margin-top: 0;
-      color: var(--blue);
-      font-size: 1.4rem;
-    }
-
+    .card h2 { margin-top: 0; color: var(--blue); font-size: 1.4rem; }
     .card p { margin: 8px 0 0; color: var(--muted); }
 
     .pricing-grid {
@@ -160,19 +270,8 @@
 
     .price-box h3 { margin: 0 0 8px; font-size: 1.05rem; color: var(--text); }
 
-    .price {
-      margin: 0;
-      font-size: 2rem;
-      font-weight: 800;
-      color: var(--orange);
-    }
-
-    .price span {
-      font-size: 0.9rem;
-      color: var(--muted);
-      font-weight: 500;
-      margin-left: 4px;
-    }
+    .price { margin: 0; font-size: 2rem; font-weight: 800; color: var(--orange); }
+    .price span { font-size: 0.9rem; color: var(--muted); font-weight: 500; margin-left: 4px; }
 
     .price-box p { font-size: 0.95rem; }
     .price-box .btn { margin-top: auto; align-self: center; }
@@ -189,12 +288,7 @@
     .note h3 { margin: 0 0 6px; color: var(--blue); font-size: 1.1rem; }
     .note p { margin: 0; }
 
-    .step-grid, .faq-grid {
-      display: grid;
-      gap: 14px;
-      margin-top: 12px;
-    }
-
+    .step-grid, .faq-grid { display: grid; gap: 14px; margin-top: 12px; }
     .step-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .faq-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
@@ -234,11 +328,7 @@
 
     .location-list li a:hover { border-color: var(--orange); color: var(--orange); }
 
-    .contact-links {
-      margin-top: 12px !important;
-      font-weight: 700;
-      font-size: 1.05rem;
-    }
+    .contact-links { margin-top: 12px !important; font-weight: 700; font-size: 1.05rem; }
 
     footer {
       margin-top: 22px;
@@ -254,10 +344,21 @@
     footer a { font-weight: 700; }
 
     @media (max-width: 800px) {
+      .header-inner {
+        flex-direction: column;
+        text-align: center;
+        gap: 14px;
+        padding: 56px 0 18px;
+      }
+      .nav-menu { position: absolute; top: 12px; right: 12px; }
+      .brand { flex-direction: column; gap: 10px; }
+      .brand img { width: 220px; max-width: 70vw; }
+      .brand-name { font-size: 1.4rem; }
+      .brand-tagline { font-size: 0.9rem; }
+      .header-actions { justify-content: center; }
       .pricing-grid, .step-grid, .faq-grid { grid-template-columns: 1fr; }
       .price-box.featured { transform: none; }
-      .logo { width: 200px; }
-      .page { padding: 20px 12px 44px; }
+      .page { padding: 8px 0 44px; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -291,12 +392,41 @@
 </head>
 
 <body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="Rent-A-Wash home">
+        <img src="/8371.png" alt="Rent-A-Wash washer and dryer rental logo">
+        <span class="brand-copy">
+          <span class="brand-name">Rent-A-Wash</span>
+          <span class="brand-tagline">Washer &amp; dryer rentals in Washington and Oregon</span>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <span class="header-links"><a href="tel:+15092127621">Call</a> · <a href="sms:+15092127621">Text</a></span>
+        <a class="btn" href="/apply.html">Apply for a Rental</a>
+
+        <details class="nav-menu" id="navMenu">
+          <summary aria-label="Open site menu">
+            <span class="menu-icon" aria-hidden="true"><span></span></span>
+            Menu
+          </summary>
+          <nav class="menu-panel" aria-label="Main navigation">
+            <a href="/">Home</a>
+            <a href="/areas/">Service Areas</a>
+            <a href="/blog/">Laundry Guide</a>
+            <a href="/maintenance-request.html">Maintenance</a>
+            <a href="/documents.html">Documents &amp; Guides</a>
+            <a class="menu-apply" href="/apply.html">Apply for a Rental</a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
   <main class="page">
 
     <section class="hero">
-      <a href="/" aria-label="Rent-A-Wash home">
-        <img class="logo" src="/8371.png" alt="Rent-A-Wash washer and dryer rental logo">
-      </a>
       <h1>Need a washer or dryer? <span>Rent one instead.</span></h1>
       <p class="tagline">Rent-A-Wash provides washer-only and washer-and-dryer rental options in the Tri-Cities and selected communities in Washington and Oregon. Choose the setup that fits your household and ask us to confirm delivery availability for your address.</p>
       <div class="btn-row">
@@ -441,5 +571,21 @@
     </footer>
 
   </main>
+
+  <script>
+    (function () {
+      var menu = document.getElementById('navMenu');
+      if (!menu) return;
+      document.addEventListener('click', function (e) {
+        if (menu.open && !menu.contains(e.target)) menu.removeAttribute('open');
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') menu.removeAttribute('open');
+      });
+      menu.querySelectorAll('a').forEach(function (a) {
+        a.addEventListener('click', function () { menu.removeAttribute('open'); });
+      });
+    })();
+  </script>
 </body>
 </html>
