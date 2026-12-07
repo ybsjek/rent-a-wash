@@ -50,130 +50,53 @@
     a:hover { color: var(--orange); }
     a:focus-visible, summary:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
 
-    /* Blue header */
+    /* Big blue header */
     .site-header {
       position: relative;
       z-index: 100;
-      background: linear-gradient(135deg, var(--blue-dark) 0%, var(--blue) 100%);
-      color: #fff;
-      border-bottom: 5px solid var(--orange);
-      box-shadow: 0 4px 16px rgba(8, 44, 107, 0.25);
-    }
-
-    .header-inner {
-      width: min(1040px, calc(100% - 32px));
-      margin: 0 auto;
-      padding: 18px 0;
+      width: 100%;
+      min-height: 560px;
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 18px;
-      min-width: 0;
+      justify-content: center;
+      text-align: center;
+      padding: 110px 20px 80px;
+      background:
+        radial-gradient(circle at 20% 15%, rgba(255, 255, 255, 0.10) 0%, transparent 45%),
+        linear-gradient(135deg, var(--blue-dark) 0%, var(--blue) 100%);
       color: #fff;
+      border-bottom: 8px solid var(--orange);
+      box-shadow: 0 6px 24px rgba(8, 44, 107, 0.30);
     }
 
-    .brand:hover { color: #fff; }
+    .header-content {
+      width: min(900px, 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 26px;
+    }
 
-    .brand img {
+    .header-logo {
       display: block;
-      width: 220px;
-      max-width: 40vw;
+      width: 420px;
+      max-width: 88%;
       height: auto;
       background: #fff;
-      padding: 6px;
-      border-radius: 12px;
-      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      padding: 12px;
+      border-radius: 20px;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.30);
     }
 
-    .brand-copy { display: flex; flex-direction: column; min-width: 0; }
-    .brand-name { font-size: 1.7rem; font-weight: 900; line-height: 1.2; color: #fff; }
-    .brand-tagline { margin-top: 4px; font-size: 1rem; color: #dbe7ff; }
-
-    .header-actions {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      justify-content: flex-end;
-      gap: 12px;
-    }
-
-    .header-links { font-weight: 800; color: #fff; }
-    .header-links a { color: #fff; padding: 8px 4px; text-decoration: underline; text-underline-offset: 4px; }
-    .header-links a:hover { color: #ffc27a; }
-
-    /* Dropdown menu */
-    .nav-menu { position: relative; }
-
-    .nav-menu summary {
-      list-style: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 11px 16px;
-      background: rgba(255, 255, 255, 0.12);
-      border: 1px solid rgba(255, 255, 255, 0.55);
-      border-radius: 999px;
+    .slogan {
+      margin: 0;
       color: #fff;
-      font-weight: 800;
-      cursor: pointer;
-      user-select: none;
+      font-size: clamp(2.1rem, 5.5vw, 3.6rem);
+      line-height: 1.12;
+      font-weight: 900;
     }
 
-    .nav-menu summary::-webkit-details-marker { display: none; }
-    .nav-menu summary:hover { background: rgba(255, 255, 255, 0.22); }
-
-    .menu-icon { display: inline-block; width: 18px; height: 12px; position: relative; }
-    .menu-icon::before, .menu-icon::after, .menu-icon span {
-      content: "";
-      position: absolute;
-      left: 0;
-      width: 100%;
-      height: 2px;
-      background: #fff;
-      border-radius: 2px;
-    }
-    .menu-icon::before { top: 0; }
-    .menu-icon span { top: 5px; }
-    .menu-icon::after { bottom: 0; }
-
-    .menu-panel {
-      position: absolute;
-      top: calc(100% + 10px);
-      right: 0;
-      min-width: 240px;
-      background: #fff;
-      border: 1px solid var(--border);
-      border-top: 4px solid var(--orange);
-      border-radius: 14px;
-      box-shadow: 0 16px 36px rgba(8, 44, 107, 0.28);
-      padding: 8px;
-      z-index: 200;
-    }
-
-    .menu-panel a {
-      display: block;
-      padding: 12px 14px;
-      border-radius: 8px;
-      color: var(--blue);
-      font-weight: 800;
-    }
-
-    .menu-panel a:hover { background: #fff3e4; color: var(--orange); }
-
-    .menu-panel a.menu-apply {
-      margin-top: 6px;
-      background: var(--orange);
-      color: #fff;
-      text-align: center;
-    }
-
-    .menu-panel a.menu-apply:hover { background: #e86f00; color: #fff; }
+    .slogan span { color: #ffb05a; }
 
     .btn {
       display: inline-block;
@@ -195,32 +118,97 @@
 
     .btn.secondary:hover { background: #0a3279; color: white; }
 
+    .btn.big {
+      padding: 18px 40px;
+      font-size: 1.25rem;
+      font-weight: 900;
+      box-shadow: 0 14px 28px rgba(0, 0, 0, 0.30);
+    }
+
+    /* Large dropdown menu in the corner */
+    .nav-menu {
+      position: absolute;
+      top: 24px;
+      right: 24px;
+      z-index: 300;
+      text-align: left;
+    }
+
+    .nav-menu summary {
+      list-style: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 24px;
+      background: #fff;
+      color: var(--blue-dark);
+      border: 3px solid var(--orange);
+      border-radius: 999px;
+      font-size: 1.2rem;
+      font-weight: 900;
+      cursor: pointer;
+      user-select: none;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    }
+
+    .nav-menu summary::-webkit-details-marker { display: none; }
+    .nav-menu summary:hover { background: #fff3e4; }
+
+    .menu-icon { position: relative; display: inline-block; width: 26px; height: 18px; }
+    .menu-icon::before, .menu-icon::after, .menu-icon span {
+      content: "";
+      position: absolute;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: var(--blue-dark);
+      border-radius: 3px;
+    }
+    .menu-icon::before { top: 0; }
+    .menu-icon span { top: 7.5px; }
+    .menu-icon::after { bottom: 0; }
+
+    .menu-panel {
+      position: absolute;
+      top: calc(100% + 12px);
+      right: 0;
+      min-width: 290px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-top: 6px solid var(--orange);
+      border-radius: 16px;
+      box-shadow: 0 20px 44px rgba(8, 44, 107, 0.40);
+      padding: 10px;
+    }
+
+    .menu-panel a {
+      display: block;
+      padding: 16px 18px;
+      border-radius: 10px;
+      color: var(--blue-dark);
+      font-size: 1.15rem;
+      font-weight: 800;
+    }
+
+    .menu-panel a:hover { background: #fff3e4; color: var(--orange); }
+
+    .menu-panel a.menu-apply {
+      margin-top: 8px;
+      background: var(--orange);
+      color: #fff;
+      text-align: center;
+    }
+
+    .menu-panel a.menu-apply:hover { background: #e86f00; color: #fff; }
+
     .page {
       width: min(960px, calc(100% - 32px));
       margin: 0 auto;
       padding: 12px 0 56px;
     }
 
-    .hero {
-      text-align: center;
-      padding: 42px 20px 32px;
-    }
-
-    h1 {
-      margin: 0;
-      font-size: clamp(1.8rem, 4.8vw, 2.6rem);
-      line-height: 1.15;
-      color: var(--blue);
-    }
-
-    h1 span { color: var(--orange); }
-
-    .tagline {
-      margin: 14px auto 18px;
-      max-width: 680px;
-      font-size: 1.05rem;
-      color: var(--muted);
-    }
+    .intro { text-align: center; }
+    .intro p { max-width: 720px; margin-left: auto; margin-right: auto; font-size: 1.05rem; }
 
     .btn-row {
       display: flex;
@@ -344,21 +332,14 @@
     footer a { font-weight: 700; }
 
     @media (max-width: 800px) {
-      .header-inner {
-        flex-direction: column;
-        text-align: center;
-        gap: 14px;
-        padding: 56px 0 18px;
-      }
-      .nav-menu { position: absolute; top: 12px; right: 12px; }
-      .brand { flex-direction: column; gap: 10px; }
-      .brand img { width: 220px; max-width: 70vw; }
-      .brand-name { font-size: 1.4rem; }
-      .brand-tagline { font-size: 0.9rem; }
-      .header-actions { justify-content: center; }
+      .site-header { min-height: 480px; padding: 100px 16px 60px; }
+      .header-logo { width: 300px; }
+      .btn.big { padding: 16px 30px; font-size: 1.1rem; }
+      .nav-menu { top: 16px; right: 16px; }
+      .nav-menu summary { padding: 12px 20px; font-size: 1.1rem; }
+      .menu-panel { min-width: 260px; }
       .pricing-grid, .step-grid, .faq-grid { grid-template-columns: 1fr; }
       .price-box.featured { transform: none; }
-      .page { padding: 8px 0 44px; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -393,42 +374,34 @@
 
 <body>
   <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="/" aria-label="Rent-A-Wash home">
-        <img src="/8371.png" alt="Rent-A-Wash washer and dryer rental logo">
-        <span class="brand-copy">
-          <span class="brand-name">Rent-A-Wash</span>
-          <span class="brand-tagline">Washer &amp; dryer rentals in Washington and Oregon</span>
-        </span>
+    <details class="nav-menu" id="navMenu">
+      <summary aria-label="Open site menu">
+        <span class="menu-icon" aria-hidden="true"><span></span></span>
+        Menu
+      </summary>
+      <nav class="menu-panel" aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="/areas/">Service Areas</a>
+        <a href="/blog/">Laundry Guide</a>
+        <a href="/maintenance-request.html">Maintenance</a>
+        <a href="/documents.html">Documents &amp; Guides</a>
+        <a class="menu-apply" href="/apply.html">Apply for a Rental</a>
+      </nav>
+    </details>
+
+    <div class="header-content">
+      <a href="/" aria-label="Rent-A-Wash home">
+        <img class="header-logo" src="/8371.png" alt="Rent-A-Wash washer and dryer rental logo">
       </a>
-
-      <div class="header-actions">
-        <span class="header-links"><a href="tel:+15092127621">Call</a> · <a href="sms:+15092127621">Text</a></span>
-        <a class="btn" href="/apply.html">Apply for a Rental</a>
-
-        <details class="nav-menu" id="navMenu">
-          <summary aria-label="Open site menu">
-            <span class="menu-icon" aria-hidden="true"><span></span></span>
-            Menu
-          </summary>
-          <nav class="menu-panel" aria-label="Main navigation">
-            <a href="/">Home</a>
-            <a href="/areas/">Service Areas</a>
-            <a href="/blog/">Laundry Guide</a>
-            <a href="/maintenance-request.html">Maintenance</a>
-            <a href="/documents.html">Documents &amp; Guides</a>
-            <a class="menu-apply" href="/apply.html">Apply for a Rental</a>
-          </nav>
-        </details>
-      </div>
+      <h1 class="slogan">Need a washer or dryer? <span>Rent one instead.</span></h1>
+      <a class="btn big" href="/apply.html">Apply for a Rental</a>
     </div>
   </header>
 
   <main class="page">
 
-    <section class="hero">
-      <h1>Need a washer or dryer? <span>Rent one instead.</span></h1>
-      <p class="tagline">Rent-A-Wash provides washer-only and washer-and-dryer rental options in the Tri-Cities and selected communities in Washington and Oregon. Choose the setup that fits your household and ask us to confirm delivery availability for your address.</p>
+    <section class="card intro">
+      <p>Rent-A-Wash provides washer-only and washer-and-dryer rental options in the Tri-Cities and selected communities in Washington and Oregon. Choose the setup that fits your household and ask us to confirm delivery availability for your address.</p>
       <div class="btn-row">
         <a class="btn" href="/apply.html">Check Rental Availability</a>
         <a class="btn secondary" href="tel:+15092127621">Call 509-212-7621</a>
