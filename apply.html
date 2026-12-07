@@ -49,31 +49,23 @@
 
     .skip-link:focus { top: 12px; }
 
-    /* Big blue header */
+    /* Blue header: logo + menu only */
     .site-header {
       position: relative;
       z-index: 100;
       width: 100%;
-      min-height: 440px;
+      min-height: 340px;
       display: flex;
       align-items: center;
       justify-content: center;
       text-align: center;
-      padding: 100px 20px 60px;
+      padding: 90px 20px 50px;
       background:
         radial-gradient(circle at 20% 15%, rgba(255, 255, 255, 0.10) 0%, transparent 45%),
         linear-gradient(135deg, var(--blue-dark) 0%, var(--blue) 100%);
       color: #fff;
       border-bottom: 8px solid var(--orange);
       box-shadow: 0 6px 24px rgba(8, 44, 107, 0.30);
-    }
-
-    .header-content {
-      width: min(900px, 100%);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 24px;
     }
 
     .header-logo {
@@ -85,37 +77,6 @@
       padding: 12px;
       border-radius: 20px;
       box-shadow: 0 16px 36px rgba(0, 0, 0, 0.30);
-    }
-
-    .slogan {
-      margin: 0;
-      color: #fff;
-      font-size: clamp(2rem, 5vw, 3.2rem);
-      line-height: 1.12;
-      font-weight: 900;
-    }
-
-    .slogan-line { display: block; }
-    .slogan-accent { color: #ffb05a; }
-
-    .btn {
-      display: inline-block;
-      padding: 12px 20px;
-      border-radius: 999px;
-      background: var(--orange);
-      color: white;
-      font-weight: 700;
-      text-align: center;
-      box-shadow: 0 10px 20px rgba(245, 124, 0, 0.20);
-    }
-
-    .btn:hover { background: #e86f00; color: white; }
-
-    .btn.big {
-      padding: 18px 40px;
-      font-size: 1.25rem;
-      font-weight: 900;
-      box-shadow: 0 14px 28px rgba(0, 0, 0, 0.30);
     }
 
     /* Large dropdown menu in the corner */
@@ -264,9 +225,8 @@
     footer a { font-weight: 700; overflow-wrap: anywhere; }
 
     @media (max-width: 800px) {
-      .site-header { min-height: 400px; padding: 96px 16px 50px; }
+      .site-header { min-height: 300px; padding: 84px 16px 40px; }
       .header-logo { width: 280px; }
-      .btn.big { padding: 16px 30px; font-size: 1.1rem; }
       .nav-menu { top: 16px; right: 16px; }
       .nav-menu summary { padding: 12px 20px; font-size: 1.1rem; }
       .menu-panel { min-width: 260px; }
@@ -300,16 +260,9 @@
       </nav>
     </details>
 
-    <div class="header-content">
-      <a href="/" aria-label="Rent-A-Wash home">
-        <img class="header-logo" src="/8371.png" alt="Rent-A-Wash washer and dryer rental logo">
-      </a>
-      <p class="slogan">
-        <span class="slogan-line">Need a washer or dryer?</span>
-        <span class="slogan-line slogan-accent">Rent one Today</span>
-      </p>
-      <a class="btn big" href="/apply.html">Apply for a Rental</a>
-    </div>
+    <a href="/" aria-label="Rent-A-Wash home">
+      <img class="header-logo" src="/8371.png" alt="Rent-A-Wash washer and dryer rental logo">
+    </a>
   </header>
 
   <main class="page" id="application">
