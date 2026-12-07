@@ -4,778 +4,266 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <link
-    rel="icon"
-    type="image/png"
-    sizes="512x512"
-    href="/documents/favicon.png"
-  >
+  <link rel="icon" type="image/png" sizes="512x512" href="/documents/favicon.png">
 
   <title>Washer &amp; Dryer Rentals in Tri-Cities, WA | Rent-A-Wash</title>
 
-  <meta
-    name="description"
-    content="Washer and dryer rentals in Richland, Kennewick, Pasco and nearby communities. Washer-only rentals are $25 every two weeks; top-load sets are $30 and front-load sets are $40 every two weeks."
-  >
-
+  <meta name="description" content="Washer and dryer rentals in Richland, Kennewick, Pasco and nearby communities. Washer-only rentals are $25 every two weeks; top-load sets are $30 and front-load sets are $40 every two weeks.">
   <meta name="author" content="Rent-A-Wash">
-
   <link rel="canonical" href="https://rentyourwash.com/">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="Rent-A-Wash">
   <meta property="og:url" content="https://rentyourwash.com/">
-
-  <meta
-    property="og:title"
-    content="Washer &amp; Dryer Rentals in Tri-Cities, WA | Rent-A-Wash"
-  >
-
-  <meta
-    property="og:description"
-    content="Washer-only rentals are $25 every two weeks. Top-load washer and dryer sets are $30 and front-load sets are $40 every two weeks. Explore washer and dryer rental options."
-  >
+  <meta property="og:title" content="Washer &amp; Dryer Rentals in Tri-Cities, WA | Rent-A-Wash">
+  <meta property="og:description" content="Washer-only rentals are $25 every two weeks. Top-load washer and dryer sets are $30 and front-load sets are $40 every two weeks. Explore washer and dryer rental options.">
 
   <meta name="twitter:card" content="summary">
-
-  <meta
-    name="twitter:title"
-    content="Washer &amp; Dryer Rentals | Rent-A-Wash"
-  >
-
-  <meta
-    name="twitter:description"
-    content="Washer and dryer rentals in Tri-Cities and surrounding communities. Explore washer and dryer rental options. Call 509-212-7621."
-  >
+  <meta name="twitter:title" content="Washer &amp; Dryer Rentals | Rent-A-Wash">
+  <meta name="twitter:description" content="Washer and dryer rentals in Tri-Cities and surrounding communities. Explore washer and dryer rental options. Call 509-212-7621.">
 
   <style>
     :root {
-      --blue: #1f5f9b;
-      --blue-dark: #163f68;
-      --orange: #f28c28;
-      --orange-dark: #a64c00;
-      --tan: #f7f2e8;
-      --text: #243241;
-      --muted: #526170;
-      --border: #cbd2d8;
-      --white: #ffffff;
-      --max: 1160px;
-      --sticky-height: 90px;
+      --blue: #0B3D91;
+      --orange: #F57C00;
+      --bg: #F7FAFF;
+      --card: #ffffff;
+      --text: #1F2937;
+      --muted: #6B7280;
+      --border: #D9E3F0;
     }
 
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: calc(var(--sticky-height) + 20px);
-    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
 
     body {
       margin: 0;
       font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(180deg, #eef4ff 0%, var(--bg) 100%);
       color: var(--text);
-      background: var(--white);
       line-height: 1.6;
     }
 
-    a {
-      color: inherit;
-      text-decoration: none;
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { color: var(--orange); }
+    a:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+
+    .page {
+      width: min(960px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 32px 0 56px;
     }
 
-    a:focus-visible {
-      outline: 3px solid var(--orange);
-      outline-offset: 4px;
-    }
-
-    .container {
-      width: min(100% - 32px, var(--max));
-      margin-inline: auto;
-    }
-
-    .skip-link {
-      position: fixed;
-      top: -150px;
-      left: 16px;
-      z-index: 4000;
-      padding: 12px 18px;
-      color: var(--blue-dark);
-      background: var(--white);
-    }
-
-    .skip-link:focus {
-      top: 12px;
-    }
-
-    /* Sticky navigation */
-    .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      width: 100%;
-      background: var(--blue-dark);
-      color: var(--white);
-      border-bottom: 5px solid var(--orange);
-      box-shadow: 0 3px 12px rgb(0 0 0 / 15%);
-    }
-
-    .topbar-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-      padding-block: 10px;
-    }
-
-    .topbar-brand {
-      display: inline-flex;
-      align-items: center;
-      flex-shrink: 0;
-      min-height: 46px;
-      color: var(--white);
-      font-size: 1.1rem;
-      font-weight: 900;
-      line-height: 1.2;
-      white-space: nowrap;
-    }
-
-    .header-navigation {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex: 1;
-      min-width: 0;
-      gap: 20px;
-    }
-
-    .header-main-links,
-    .header-action-links {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .header-action-links {
-      flex-shrink: 0;
-      margin-left: auto;
-      gap: 14px;
-    }
-
-    .header-main-links a {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 46px;
-      padding: 10px 12px;
-      color: var(--white);
-      border-radius: 3px;
-      font-size: 0.95rem;
-      font-weight: 800;
-      text-align: center;
-      white-space: nowrap;
-    }
-
-    .header-main-links a:hover {
-      background: var(--blue);
-    }
-
-    .header-main-links a[aria-current="page"] {
-      background: var(--orange);
-      color: #172b40;
-    }
-
-    .maintenance-link {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      min-height: 46px;
-      padding: 7px 12px;
-      background: transparent;
-      color: var(--white);
-      border: 1px solid var(--orange);
-      border-radius: 3px;
-      font-size: 0.85rem;
-      font-weight: 800;
-      line-height: 1.3;
-      text-align: center;
-      white-space: nowrap;
-    }
-
-    .maintenance-link span {
-      display: block;
-      margin-bottom: 2px;
-      color: var(--orange);
-      font-size: 0.65rem;
-      font-weight: 700;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-    }
-
-    .maintenance-link:hover,
-    .maintenance-link[aria-current="page"] {
-      background: var(--orange);
-      color: #172b40;
-    }
-
-    .maintenance-link:hover span,
-    .maintenance-link[aria-current="page"] span {
-      color: #172b40;
-    }
-
-    .apply-link {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      min-height: 46px;
-      padding: 10px 18px;
-      background: var(--orange);
-      color: #172b40;
-      border: 2px solid var(--orange);
-      border-radius: 3px;
-      font-size: 0.9rem;
-      font-weight: 900;
-      line-height: 1.3;
-      letter-spacing: 0.02em;
-      text-align: center;
-      white-space: nowrap;
-    }
-
-    .apply-link:hover {
-      background: #ffac54;
-      border-color: #ffac54;
-    }
-
-    .topbar a:focus-visible {
-      outline: 3px solid var(--white);
-      outline-offset: 3px;
-    }
-
-    /* Logo header */
-    .site-header {
-      background: var(--white);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .header-inner {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 24px;
-      padding-block: 14px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 16px;
-      max-width: 100%;
-    }
-
-    .brand img {
-      display: block;
-      width: 300px;
-      max-width: 100%;
-      height: auto;
-    }
-
-    .brand-name {
-      display: block;
-      font-size: 1.5rem;
-      font-weight: 900;
-      color: var(--blue-dark);
-      line-height: 1.2;
-    }
-
-    .brand-description {
-      display: block;
-      margin-top: 5px;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    /* Hero */
     .hero {
-      padding-block: 40px;
-      background: var(--tan);
-      border-bottom: 1px solid var(--border);
+      text-align: center;
+      padding: 42px 20px 32px;
     }
 
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.25fr 0.75fr;
-      gap: 28px;
-      align-items: stretch;
-    }
-
-    .hero-copy {
-      padding: 10px 0;
-      min-width: 0;
-    }
-
-    .eyebrow {
-      display: inline-block;
-      margin-bottom: 16px;
-      padding: 7px 12px;
-      background: #ffe5bf;
-      border-left: 5px solid var(--orange);
-      color: #703600;
-      font-weight: 800;
-      text-transform: uppercase;
-      font-size: 0.85rem;
-      letter-spacing: 0.03em;
+    .logo {
+      width: 280px;
+      max-width: 82%;
+      height: auto;
+      display: block;
+      margin: 0 auto 12px;
+      border-radius: 12px;
+      background: white;
+      padding: 6px;
+      box-shadow: 0 12px 30px rgba(11, 61, 145, 0.12);
     }
 
     h1 {
-      margin: 0 0 18px;
-      color: var(--blue-dark);
-      font-size: clamp(2.25rem, 4.5vw, 4rem);
-      line-height: 1.08;
-      font-weight: 900;
+      margin: 6px 0 0;
+      font-size: clamp(1.8rem, 4.8vw, 2.6rem);
+      line-height: 1.15;
+      color: var(--blue);
     }
 
-    h1 span {
-      color: var(--orange-dark);
-    }
+    h1 span { color: var(--orange); }
 
-    .hero-copy p {
-      max-width: 650px;
+    .tagline {
+      margin: 12px auto 18px;
+      max-width: 680px;
+      font-size: 1.05rem;
       color: var(--muted);
-      font-size: 1.08rem;
     }
 
-    .cta-row {
+    .btn-row {
       display: flex;
       flex-wrap: wrap;
+      justify-content: center;
       gap: 12px;
-      margin-top: 24px;
+      margin-top: 16px;
     }
 
     .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 48px;
-      max-width: 100%;
+      display: inline-block;
       padding: 12px 20px;
-      border: 2px solid transparent;
-      border-radius: 3px;
-      font-weight: 900;
-      text-align: center;
-    }
-
-    .btn-primary {
+      border-radius: 999px;
       background: var(--orange);
-      border-color: #bd6210;
-      color: #172b40;
-    }
-
-    .btn-primary:hover {
-      background: #ffac54;
-    }
-
-    .btn-secondary {
-      background: var(--blue-dark);
-      border-color: var(--blue-dark);
-      color: var(--white);
-    }
-
-    .btn-secondary:hover {
-      background: var(--blue);
-      border-color: var(--blue);
-    }
-
-    .feature-box {
-      min-width: 0;
-      background: var(--white);
-      border: 1px solid var(--border);
-      border-top: 7px solid var(--orange);
-      padding: 26px;
-    }
-
-    .feature-box h2 {
-      margin-top: 0;
-      color: var(--blue-dark);
-      font-size: 1.7rem;
-      line-height: 1.2;
-    }
-
-    .feature-list {
-      list-style: none;
-      margin: 20px 0 0;
-      padding: 0;
-    }
-
-    .feature-list li {
-      padding: 13px 0;
-      border-top: 1px solid var(--border);
+      color: white;
       font-weight: 700;
+      box-shadow: 0 10px 20px rgba(245, 124, 0, 0.20);
     }
 
-    .feature-list li::before {
-      content: "✓";
-      color: var(--blue);
-      font-weight: 900;
-      margin-right: 10px;
+    .btn:hover { background: #e86f00; color: white; }
+
+    .btn.secondary {
+      background: var(--blue);
+      box-shadow: 0 10px 20px rgba(11, 61, 145, 0.20);
     }
 
-    /* General sections */
-    .section {
-      padding-block: 48px;
-    }
+    .btn.secondary:hover { background: #0a3279; color: white; }
 
-    .section-title {
-      margin-bottom: 26px;
-    }
-
-    .section-title h2 {
-      margin: 0 0 10px;
-      color: var(--blue-dark);
-      font-size: clamp(1.8rem, 3vw, 2.5rem);
-      line-height: 1.2;
-    }
-
-    .section-title p {
-      margin: 0;
-      max-width: 800px;
-      color: var(--muted);
-    }
-
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 20px;
-    }
+    .small-note { margin-top: 16px; color: var(--muted); font-size: 0.95rem; }
+    .small-note a, .text-link { text-decoration: underline; text-underline-offset: 3px; font-weight: 700; }
 
     .card {
-      min-width: 0;
-      padding: 24px;
-      background: var(--white);
+      background: var(--card);
       border: 1px solid var(--border);
-      border-top: 5px solid var(--blue-dark);
+      border-radius: 18px;
+      padding: 22px;
+      margin-top: 18px;
+      box-shadow: 0 8px 22px rgba(31, 41, 55, 0.04);
     }
 
-    .card h3 {
-      margin: 0 0 12px;
-      color: var(--blue-dark);
-      font-size: 1.3rem;
+    .card h2 {
+      margin-top: 0;
+      color: var(--blue);
+      font-size: 1.4rem;
     }
 
-    .card p {
-      margin-bottom: 0;
-    }
-
-    /* Pricing */
-    .pricing {
-      background: #edf3f8;
-      border-block: 1px solid var(--border);
-    }
+    .card p { margin: 8px 0 0; color: var(--muted); }
 
     .pricing-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 22px;
+      gap: 14px;
+      margin-top: 12px;
     }
 
-    .price-card {
+    .price-box {
       display: flex;
       flex-direction: column;
-      min-width: 0;
-      padding: 26px;
       border: 1px solid var(--border);
-      border-top: 7px solid var(--blue-dark);
-      background: var(--white);
+      border-radius: 12px;
+      padding: 18px;
+      background: #fbfdff;
+      text-align: center;
     }
 
-    .price-card.featured {
-      border-top-color: var(--orange);
+    .price-box.featured {
+      border-color: rgba(245, 124, 0, 0.28);
+      background: linear-gradient(180deg, #fff8ef 0%, #ffffff 100%);
+      transform: translateY(-4px);
     }
 
-    .price-badge {
-      align-self: flex-start;
-      display: inline-block;
-      padding: 5px 10px;
-      background: var(--tan);
-      color: var(--blue-dark);
-      font-size: 0.85rem;
+    .price-box h3 { margin: 0 0 8px; font-size: 1.05rem; color: var(--text); }
+
+    .price {
+      margin: 0;
+      font-size: 2rem;
       font-weight: 800;
-      text-transform: uppercase;
+      color: var(--orange);
     }
 
-    .price-card h3 {
-      margin-bottom: 8px;
-      font-size: 1.6rem;
-      line-height: 1.25;
-      color: var(--blue-dark);
-    }
-
-    .rate-label {
-      display: block;
-      margin-top: 14px;
-      margin-bottom: 2px;
+    .price span {
+      font-size: 0.9rem;
       color: var(--muted);
-      font-size: 0.85rem;
-      font-weight: 700;
+      font-weight: 500;
+      margin-left: 4px;
     }
 
-    .amount {
-      margin: 0 0 8px;
-      color: var(--blue-dark);
-      font-size: 3.1rem;
-      line-height: 1.2;
-      font-weight: 900;
-    }
+    .price-box p { font-size: 0.95rem; }
+    .price-box .btn { margin-top: auto; align-self: center; }
+    .price-box p:last-of-type { margin-bottom: 14px; }
 
-    .amount span {
-      display: inline-block;
-      font-size: 1.05rem;
-      font-weight: 700;
-      color: var(--muted);
-      white-space: nowrap;
-    }
-
-    .clean {
-      list-style: none;
-      padding: 0;
-      margin: 18px 0 24px;
-    }
-
-    .clean li {
-      padding: 10px 0;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .price-card .btn {
-      margin-top: auto;
-      width: 100%;
-    }
-
-    .small-note {
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
-
-    .small-note a,
-    .text-link {
-      color: var(--blue-dark);
-      text-decoration: underline;
-      text-underline-offset: 3px;
-      font-weight: 700;
-      overflow-wrap: anywhere;
-    }
-
-    .delivery-note,
-    .repair-note {
-      margin-top: 24px;
-      padding: 20px;
-      background: var(--white);
+    .note {
+      margin-top: 16px;
+      padding: 14px 16px;
+      background: #fff8ef;
       border-left: 5px solid var(--orange);
+      border-radius: 8px;
     }
 
-    .delivery-note h3 {
-      margin: 0 0 8px;
-      color: var(--blue-dark);
-      font-size: 1.4rem;
-    }
+    .note h3 { margin: 0 0 6px; color: var(--blue); font-size: 1.1rem; }
+    .note p { margin: 0; }
 
-    .delivery-note p,
-    .repair-note p {
-      margin: 0;
-    }
-
-    .delivery-note a,
-    .repair-note a,
-    .faq-item a {
-      color: var(--blue-dark);
-      text-decoration: underline;
-      text-underline-offset: 3px;
-      font-weight: 700;
-      overflow-wrap: anywhere;
-    }
-
-    /* Frequently asked questions */
-    .faq-grid {
+    .step-grid, .faq-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 20px;
+      gap: 14px;
+      margin-top: 12px;
     }
 
-    .faq-item {
-      min-width: 0;
-      padding: 22px;
-      background: var(--white);
+    .step-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .faq-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+    .mini {
       border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      background: #fbfdff;
     }
 
-    .faq-item h3 {
-      margin: 0 0 10px;
-      color: var(--blue-dark);
-      font-size: 1.15rem;
-    }
+    .mini h3 { margin: 0 0 6px; color: var(--blue); font-size: 1.05rem; }
+    .mini p { margin: 0; font-size: 0.95rem; }
+    .mini a, .note a, .card p a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; font-weight: 700; }
 
-    .faq-item p {
-      margin: 0;
-    }
-
-    /* Service areas */
-    .areas {
-      background: var(--tan);
-      border-top: 1px solid var(--border);
-    }
+    .feature-list { list-style: none; margin: 10px 0 0; padding: 0; }
+    .feature-list li { padding: 8px 0; border-top: 1px solid var(--border); font-weight: 700; color: var(--text); }
+    .feature-list li::before { content: "✓"; color: var(--orange); font-weight: 900; margin-right: 10px; }
 
     .location-list {
       display: flex;
       flex-wrap: wrap;
-      gap: 12px;
+      gap: 10px;
       list-style: none;
       padding: 0;
-      margin: 24px 0 0;
+      margin: 14px 0 0;
     }
 
-    .location-list li {
-      padding: 12px 18px;
-      background: var(--white);
-      color: var(--blue-dark);
+    .location-list li a {
+      display: block;
+      padding: 10px 16px;
+      background: #fbfdff;
       border: 1px solid var(--border);
-      font-weight: 800;
-    }
-
-    /* Footer */
-    footer {
-      padding: 28px 0;
-      text-align: center;
-      background: var(--blue-dark);
-      color: var(--white);
-      border-top: 5px solid var(--orange);
-    }
-
-    footer p {
-      margin: 7px 0;
-    }
-
-    .footer-name {
-      font-size: 1.25rem;
-      font-weight: 900;
-    }
-
-    footer a {
-      text-decoration: underline;
-      text-underline-offset: 3px;
+      border-radius: 999px;
       font-weight: 700;
-      overflow-wrap: anywhere;
+      color: var(--blue);
     }
 
-    /* Tablet layout */
-    @media (max-width: 1000px) {
-      .topbar-inner {
-        flex-direction: column;
-        gap: 4px;
-      }
+    .location-list li a:hover { border-color: var(--orange); color: var(--orange); }
 
-      .topbar-brand {
-        min-height: 30px;
-      }
-
-      .header-navigation {
-        width: 100%;
-        flex: auto;
-      }
-
-      .pricing-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
+    .contact-links {
+      margin-top: 12px !important;
+      font-weight: 700;
+      font-size: 1.05rem;
     }
 
-    @media (max-width: 900px) {
-      .hero-grid,
-      .grid-3,
-      .header-inner,
-      .brand {
-        justify-content: center;
-        text-align: center;
-      }
+    footer {
+      margin-top: 22px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.95rem;
     }
 
-    /* Mobile navigation */
-    @media (max-width: 700px) {
-      .header-navigation {
-        flex-direction: column;
-        gap: 8px;
-      }
+    footer p { margin: 6px 0; }
+    .footer-name { color: var(--blue); font-size: 1.2rem; font-weight: 800; }
+    .locations { color: var(--text); font-weight: 600; }
+    .footer-links { font-weight: 800; font-size: 1.05rem; }
+    footer a { font-weight: 700; }
 
-      .header-main-links {
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 4px;
-      }
-
-      .header-main-links a {
-        min-height: 42px;
-        padding: 8px 10px;
-        font-size: 0.85rem;
-      }
-
-      .header-action-links {
-        justify-content: center;
-        flex-wrap: wrap;
-        width: 100%;
-        margin-left: 0;
-        gap: 10px;
-      }
-
-      .maintenance-link {
-        white-space: normal;
-      }
-
-      .apply-link {
-        padding: 10px 16px;
-      }
-    }
-
-    @media (max-width: 600px) {
-      .pricing-grid,
-      .faq-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .cta-row .btn {
-        width: 100%;
-      }
-
-      .section {
-        padding-block: 36px;
-      }
-
-      .price-card,
+    @media (max-width: 800px) {
+      .pricing-grid, .step-grid, .faq-grid { grid-template-columns: 1fr; }
+      .price-box.featured { transform: none; }
+      .logo { width: 200px; }
+      .page { padding: 20px 12px 44px; }
     }
 
     @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
+      html { scroll-behavior: auto; }
     }
-  
-/* Homepage header: restored blue banner with larger logo */
-.rw-site-header{background:#173f62;color:#fff;padding:14px 24px;border-bottom:5px solid #f28c28;position:relative;z-index:5;box-shadow:0 3px 12px rgba(0,0,0,.15)}
-.rw-header-inner{max-width:1360px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:28px;min-height:112px}
-.rw-brand{display:flex;align-items:center;flex:0 1 auto;gap:18px;min-width:0}
-.rw-brand img{display:block;width:370px;max-width:min(370px,36vw);height:auto;max-height:112px;object-fit:contain;background:transparent;padding:0;border:0;border-radius:0}
-.rw-brand-copy{display:flex;flex-direction:column;min-width:0}
-.rw-brand-name{display:block;color:#fff;font-size:1.65rem;font-weight:900;line-height:1.2}
-.rw-brand-tagline{display:block;margin-top:6px;color:#e8eef4;font-size:1rem}
-.rw-nav{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:8px 18px}
-.rw-nav a{color:#fff;text-decoration:none;font-weight:800;padding:10px 5px}
-.rw-nav a:hover{text-decoration:underline;text-underline-offset:4px}
-.rw-nav .rw-apply{background:#f28c28;color:#172b40;padding:11px 17px;border-radius:4px}
-.rw-nav .rw-apply:hover{text-decoration:none;filter:brightness(1.06)}
-@media(max-width:1050px){.rw-header-inner{flex-direction:column;justify-content:center;gap:12px;padding-block:8px}.rw-brand{justify-content:center}.rw-brand img{width:340px;max-width:min(78vw,340px);max-height:100px}.rw-nav{justify-content:center}}
-@media(max-width:700px){.rw-header-inner{gap:8px}.rw-brand{gap:10px}.rw-brand img{width:210px;max-width:54vw;max-height:68px}.rw-brand-name{font-size:1.2rem}.rw-brand-tagline{font-size:.78rem}.rw-nav{justify-content:center;gap:4px 14px}.rw-nav a{font-size:.9rem;padding:8px 3px}}
-</style>
+  </style>
 
   <script type="application/ld+json">
   {
@@ -788,225 +276,170 @@
     "email": "Rentyourwash@gmail.com",
     "description": "Washer and dryer rentals in the Tri-Cities, Washington, and selected communities in Washington and Oregon.",
     "areaServed": [
-      {
-        "@type": "City",
-        "name": "Richland, Washington"
-      },
-      {
-        "@type": "City",
-        "name": "Kennewick, Washington"
-      },
-      {
-        "@type": "City",
-        "name": "Pasco, Washington"
-      },
-      {
-        "@type": "City",
-        "name": "West Richland, Washington"
-      },
-      {
-        "@type": "City",
-        "name": "Benton City, Washington"
-      },
-      {
-        "@type": "City",
-        "name": "Walla Walla, Washington"
-      },
-      {
-        "@type": "City",
-        "name": "College Place, Washington"
-      },
-      {
-        "@type": "City",
-        "name": "Hermiston, Oregon"
-      },
-      {
-        "@type": "City",
-        "name": "Umatilla, Oregon"
-      }
+      { "@type": "City", "name": "Richland, Washington" },
+      { "@type": "City", "name": "Kennewick, Washington" },
+      { "@type": "City", "name": "Pasco, Washington" },
+      { "@type": "City", "name": "West Richland, Washington" },
+      { "@type": "City", "name": "Benton City, Washington" },
+      { "@type": "City", "name": "Walla Walla, Washington" },
+      { "@type": "City", "name": "College Place, Washington" },
+      { "@type": "City", "name": "Hermiston, Oregon" },
+      { "@type": "City", "name": "Umatilla, Oregon" }
     ]
   }
   </script>
-<style>/* Desktop layout polish: fluid spacing and softer components */
-:root{--rw-radius:16px;--rw-soft-shadow:0 8px 26px rgba(22,63,104,.08)}
-.container{width:min(100% - 48px,1240px)}
-main:has(> h1),main:has(> .breadcrumbs){width:min(100% - 48px,1100px);max-width:1100px;margin-inline:auto;padding-top:clamp(30px,4vw,54px);padding-bottom:clamp(42px,5vw,68px)}
-h1,h2,h3{letter-spacing:-.02em;text-wrap:balance}
-main p{line-height:1.75}main li{line-height:1.7}
-main section+section{margin-top:clamp(28px,4vw,52px)}
-.hero-grid{gap:clamp(28px,4vw,58px);align-items:center}.hero-copy{max-width:720px}
-.hero,.hero-card,.hero-panel,.application-card,.callout,.related,.price,.price-card,.feature-card,.benefit-card,.step-card,.tally-form-container,.form-card,.content-card{border-radius:var(--rw-radius)}
-.hero-card,.hero-panel,.application-card,.callout,.related,.price,.price-card,.feature-card,.benefit-card,.step-card,.content-card{box-shadow:var(--rw-soft-shadow)}
-img{max-width:100%;height:auto}table{border-radius:12px;overflow:hidden}
-@media(min-width:1000px){.container{width:min(100% - 64px,1240px)}.hero{padding-block:clamp(48px,5vw,76px)}.hero-grid{grid-template-columns:minmax(0,1.2fr) minmax(320px,.8fr)}.page-heading{padding-block:clamp(44px,5vw,68px)}}
-@media(max-width:700px){.container{width:min(100% - 32px,1240px)}main:has(> h1),main:has(> .breadcrumbs){width:min(100% - 32px,1100px)}}</style>
 </head>
 
 <body>
-  <header class="rw-site-header"><div class="rw-header-inner"><a class="rw-brand" href="/" aria-label="Rent-A-Wash home"><img src="/8371.png" alt="Rent-A-Wash washer and dryer rental logo"><span class="rw-brand-copy"><span class="rw-brand-name">Rent-A-Wash</span><span class="rw-brand-tagline">Washer &amp; dryer rentals in Washington and Oregon</span></span></a><nav class="rw-nav" aria-label="Main navigation"><a href="/">Home</a><a href="/areas/">Service Areas</a><a href="/blog/">Laundry Guide</a><a href="/maintenance-request.html">Maintenance</a><a class="rw-apply" href="/apply.html">Apply for a Rental</a></nav></div></header>
+  <main class="page">
 
-
-  <main>
     <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <span class="eyebrow">Washer &amp; dryer rentals</span>
-          <h1>Need a washer or dryer? <span>Rent one instead.</span></h1>
-          <p>Rent-A-Wash provides washer-only and washer-and-dryer rental options in the Tri-Cities and selected communities in Washington and Oregon. Choose the setup that fits your household and ask us to confirm delivery availability for your address.</p>
-          <div class="cta-row">
-            <a class="btn btn-primary" href="/apply.html">Check Rental Availability</a>
-            <a class="btn btn-secondary" href="tel:+15092127621">Call 509-212-7621</a>
-          </div>
-          <p class="small-note">Washer or dryer broken? <a class="text-link" href="/washer-dryer-repair-alternative.html">Compare repair costs with renting a replacement.</a></p>
+      <a href="/" aria-label="Rent-A-Wash home">
+        <img class="logo" src="/8371.png" alt="Rent-A-Wash washer and dryer rental logo">
+      </a>
+      <h1>Need a washer or dryer? <span>Rent one instead.</span></h1>
+      <p class="tagline">Rent-A-Wash provides washer-only and washer-and-dryer rental options in the Tri-Cities and selected communities in Washington and Oregon. Choose the setup that fits your household and ask us to confirm delivery availability for your address.</p>
+      <div class="btn-row">
+        <a class="btn" href="/apply.html">Check Rental Availability</a>
+        <a class="btn secondary" href="tel:+15092127621">Call 509-212-7621</a>
+      </div>
+      <p class="small-note">Washer or dryer broken? <a href="/washer-dryer-repair-alternative.html">Compare repair costs with renting a replacement.</a></p>
+    </section>
+
+    <section class="card">
+      <h2>Simple rental options</h2>
+      <ul class="feature-list">
+        <li>Washer-only rentals available</li>
+        <li>Top-load and front-load sets</li>
+        <li>Maintenance included with rentals</li>
+        <li>Delivery details confirmed by address</li>
+      </ul>
+    </section>
+
+    <section class="card" id="pricing" aria-labelledby="pricing-heading">
+      <h2 id="pricing-heading">Washer &amp; dryer rental prices</h2>
+      <p>Choose the rental setup you need. Prices below are billed every two weeks; delivery is quoted separately.</p>
+      <div class="pricing-grid">
+        <div class="price-box">
+          <h3>Washer only</h3>
+          <p class="price">$25<span>/ every 2 weeks</span></p>
+          <p>A washer rental when you already have a dryer or only need to replace your washing machine.</p>
+          <a class="btn" href="/apply.html">Ask About Availability</a>
         </div>
-        <aside class="feature-box">
-          <h2>Simple rental options</h2>
-          <ul class="feature-list">
-            <li>Washer-only rentals available</li>
-            <li>Top-load and front-load sets</li>
-            <li>Maintenance included with rentals</li>
-            <li>Delivery details confirmed by address</li>
-          </ul>
-        </aside>
+        <div class="price-box featured">
+          <h3>Top-load set</h3>
+          <p class="price">$30<span>/ every 2 weeks</span></p>
+          <p>A top-load washer and dryer set for a complete laundry setup.</p>
+          <a class="btn" href="/apply.html">Ask About Availability</a>
+        </div>
+        <div class="price-box">
+          <h3>Front-load set</h3>
+          <p class="price">$40<span>/ every 2 weeks</span></p>
+          <p>A front-load washer and dryer set for households that prefer this style.</p>
+          <a class="btn" href="/apply.html">Ask About Availability</a>
+        </div>
+      </div>
+      <div class="note">
+        <h3>Delivery and availability</h3>
+        <p>Delivery is quoted separately. Contact Rent-A-Wash with your address to confirm service availability, delivery details, and rental terms before starting.</p>
       </div>
     </section>
 
-    <section class="section pricing" aria-labelledby="pricing-heading">
-      <div class="container">
-        <div class="section-title">
-          <h2 id="pricing-heading">Washer &amp; dryer rental prices</h2>
-          <p>Choose the rental setup you need. Prices below are billed every two weeks; delivery is quoted separately.</p>
-        </div>
-        <div class="pricing-grid">
-          <article class="price-card">
-            <h3>Washer only</h3>
-            <p class="amount">$25 <span>/ every 2 weeks</span></p>
-            <p>A washer rental when you already have a dryer or only need to replace your washing machine.</p>
-            <a class="btn btn-primary" href="/apply.html">Ask About Availability</a>
-          </article>
-          <article class="price-card featured">
-            <h3>Top-load set</h3>
-            <p class="amount">$30 <span>/ every 2 weeks</span></p>
-            <p>A top-load washer and dryer set for a complete laundry setup.</p>
-            <a class="btn btn-primary" href="/apply.html">Ask About Availability</a>
-          </article>
-          <article class="price-card">
-            <h3>Front-load set</h3>
-            <p class="amount">$40 <span>/ every 2 weeks</span></p>
-            <p>A front-load washer and dryer set for households that prefer this style.</p>
-            <a class="btn btn-primary" href="/apply.html">Ask About Availability</a>
-          </article>
-        </div>
-        <div class="delivery-note">
-          <h3>Delivery and availability</h3>
-          <p>Delivery is quoted separately. Contact Rent-A-Wash with your address to confirm service availability, delivery details, and rental terms before starting.</p>
-        </div>
+    <section class="card" aria-labelledby="compare-heading">
+      <h2 id="compare-heading">Washer or dryer broken? Compare renting with repair.</h2>
+      <p>A repair may be the right choice for some appliances. If the repair estimate is high, the machine has recurring problems, or you need a working appliance without buying one immediately, comparing a rental can help you decide.</p>
+      <div class="btn-row">
+        <a class="btn" href="/washer-dryer-repair-alternative.html">Compare Repair vs. Renting</a>
+        <a class="btn secondary" href="/blog/washer-repair-or-rent/">Read the Repair-or-Rent Guide</a>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="compare-heading">
-      <div class="container">
-        <div class="section-title">
-          <h2 id="compare-heading">Washer or dryer broken? Compare renting with repair.</h2>
-          <p>A repair may be the right choice for some appliances. If the repair estimate is high, the machine has recurring problems, or you need a working appliance without buying one immediately, comparing a rental can help you decide.</p>
+    <section class="card" aria-labelledby="steps-heading">
+      <h2 id="steps-heading">How to get started</h2>
+      <p>Start with an application so we can review the machine you need and your delivery address.</p>
+      <div class="step-grid">
+        <div class="mini">
+          <h3>1. Choose your setup</h3>
+          <p>Decide whether you need a washer only, a top-load set, or a front-load set.</p>
         </div>
-        <div class="cta-row">
-          <a class="btn btn-primary" href="/washer-dryer-repair-alternative.html">Compare Repair vs. Renting</a>
-          <a class="btn btn-secondary" href="/blog/washer-repair-or-rent/">Read the Repair-or-Rent Guide</a>
+        <div class="mini">
+          <h3>2. Send an application</h3>
+          <p>Complete the <a href="/apply.html">rental application</a> with your contact and delivery information.</p>
         </div>
-      </div>
-    </section>
-
-    <section class="section" aria-labelledby="steps-heading">
-      <div class="container">
-        <div class="section-title">
-          <h2 id="steps-heading">How to get started</h2>
-          <p>Start with an application so we can review the machine you need and your delivery address.</p>
-        </div>
-        <div class="grid-3">
-          <article class="card">
-            <h3>1. Choose your setup</h3>
-            <p>Decide whether you need a washer only, a top-load set, or a front-load set.</p>
-          </article>
-          <article class="card">
-            <h3>2. Send an application</h3>
-            <p>Complete the <a class="text-link" href="/apply.html">rental application</a> with your contact and delivery information.</p>
-          </article>
-          <article class="card">
-            <h3>3. Confirm the details</h3>
-            <p>We will follow up about availability, delivery pricing, and the rental process for your address.</p>
-          </article>
+        <div class="mini">
+          <h3>3. Confirm the details</h3>
+          <p>We will follow up about availability, delivery pricing, and the rental process for your address.</p>
         </div>
       </div>
     </section>
 
-    <section class="section areas" aria-labelledby="areas-heading">
-      <div class="container">
-        <div class="section-title">
-          <h2 id="areas-heading">Washer &amp; dryer rental service areas</h2>
-          <p>Rent-A-Wash currently accepts rental inquiries in the following Washington and Oregon communities. Select your city for local rental information. Delivery availability is confirmed by address.</p>
+    <section class="card" aria-labelledby="areas-heading">
+      <h2 id="areas-heading">Washer &amp; dryer rental service areas</h2>
+      <p>Rent-A-Wash currently accepts rental inquiries in the following Washington and Oregon communities. Select your city for local rental information. Delivery availability is confirmed by address.</p>
+      <ul class="location-list">
+        <li><a href="/areas/richland/">Richland, WA</a></li>
+        <li><a href="/areas/kennewick/">Kennewick, WA</a></li>
+        <li><a href="/areas/pasco/">Pasco, WA</a></li>
+        <li><a href="/areas/west-richland/">West Richland, WA</a></li>
+        <li><a href="/areas/benton-city/">Benton City, WA</a></li>
+        <li><a href="/areas/walla-walla/">Walla Walla, WA</a></li>
+        <li><a href="/areas/college-place/">College Place, WA</a></li>
+        <li><a href="/areas/hermiston/">Hermiston, OR</a></li>
+        <li><a href="/areas/umatilla/">Umatilla, OR</a></li>
+      </ul>
+      <div class="btn-row">
+        <a class="btn" href="/areas/">View All Service Areas</a>
+        <a class="btn secondary" href="/apply.html">Check Delivery Availability</a>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Frequently asked questions</h2>
+      <div class="faq-grid">
+        <div class="mini">
+          <h3>How often are rental payments due?</h3>
+          <p>The listed rental prices are charged every two weeks. Contact us if you have questions about payment arrangements.</p>
         </div>
-        <ul class="location-list">
-          <li><a href="/areas/richland/">Richland, WA</a></li>
-          <li><a href="/areas/kennewick/">Kennewick, WA</a></li>
-          <li><a href="/areas/pasco/">Pasco, WA</a></li>
-          <li><a href="/areas/west-richland/">West Richland, WA</a></li>
-          <li><a href="/areas/benton-city/">Benton City, WA</a></li>
-          <li><a href="/areas/walla-walla/">Walla Walla, WA</a></li>
-          <li><a href="/areas/college-place/">College Place, WA</a></li>
-          <li><a href="/areas/hermiston/">Hermiston, OR</a></li>
-          <li><a href="/areas/umatilla/">Umatilla, OR</a></li>
-        </ul>
-        <div class="cta-row">
-          <a class="btn btn-primary" href="/areas/">View All Service Areas</a>
-          <a class="btn btn-secondary" href="/apply.html">Check Delivery Availability</a>
+        <div class="mini">
+          <h3>Is delivery included in the rental price?</h3>
+          <p>No. Delivery is quoted separately based on your address. Contact us for an address-specific delivery price.</p>
+        </div>
+        <div class="mini">
+          <h3>What if a rented machine stops working?</h3>
+          <p>Contact Rent-A-Wash promptly. Maintenance is included with rentals. Current renters can use the <a href="/maintenance-request.html">maintenance request page</a>.</p>
+        </div>
+        <div class="mini">
+          <h3>Does Rent-A-Wash provide appliance repairs?</h3>
+          <p>Rent-A-Wash focuses on appliance rentals, not repair services. If your own machine is broken, <a href="/washer-dryer-repair-alternative.html">learn about renting a replacement</a>.</p>
+        </div>
+        <div class="mini">
+          <h3>Where can I review the rental documents?</h3>
+          <p>Visit the <a href="/documents.html">rental documents and guides</a> page to review available paperwork.</p>
+        </div>
+        <div class="mini">
+          <h3>How can I contact Rent-A-Wash?</h3>
+          <p>Call or text <a href="tel:+15092127621">509-212-7621</a> or email <a href="mailto:Rentyourwash@gmail.com">Rentyourwash@gmail.com</a>.</p>
         </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="faq-heading">
-      <div class="container">
-        <div class="section-title">
-          <h2 id="faq-heading">Frequently asked questions</h2>
-        </div>
-        <div class="faq-grid">
-          <article class="faq-item">
-            <h3>How often are rental payments due?</h3>
-            <p>The listed rental prices are charged every two weeks. Contact us if you have questions about payment arrangements.</p>
-          </article>
-          <article class="faq-item">
-            <h3>Is delivery included in the rental price?</h3>
-            <p>No. Delivery is quoted separately based on your address. Contact us for an address-specific delivery price.</p>
-          </article>
-          <article class="faq-item">
-            <h3>What if a rented machine stops working?</h3>
-            <p>Contact Rent-A-Wash promptly. Maintenance is included with rentals. Current renters can use the <a href="/maintenance-request.html">maintenance request page</a>.</p>
-          </article>
-          <article class="faq-item">
-            <h3>Does Rent-A-Wash provide appliance repairs?</h3>
-            <p>Rent-A-Wash focuses on appliance rentals, not repair services. If your own machine is broken, <a href="/washer-dryer-repair-alternative.html">learn about renting a replacement</a>.</p>
-          </article>
-          <article class="faq-item">
-            <h3>Where can I review the rental documents?</h3>
-            <p>Visit the <a href="/documents.html">rental documents and guides</a> page to review available paperwork.</p>
-          </article>
-          <article class="faq-item">
-            <h3>How can I contact Rent-A-Wash?</h3>
-            <p>Call or text <a href="tel:+15092127621">509-212-7621</a> or email <a href="mailto:Rentyourwash@gmail.com">Rentyourwash@gmail.com</a>.</p>
-          </article>
-        </div>
-      </div>
+    <section class="card contact" id="contact">
+      <h2>Contact</h2>
+      <p>Reach out to rent a machine or learn more.</p>
+      <p><strong>Phone Number:</strong> 509-212-7621</p>
+      <p class="contact-links">
+        <a href="tel:+15092127621">Call</a> · <a href="sms:+15092127621">Text</a>
+      </p>
     </section>
-  </main>
 
-  <footer>
-    <div class="container">
+    <footer>
       <p class="footer-name">Rent-A-Wash</p>
       <p>Washer &amp; Dryer Rentals</p>
-      <p>Richland • Kennewick • Pasco • West Richland • Benton City • Walla Walla • College Place • Hermiston • Umatilla</p>
-      <p><a href="tel:+15092127621">509-212-7621</a> · <a href="mailto:Rentyourwash@gmail.com">Rentyourwash@gmail.com</a></p>
-      <p><a href="/apply.html">Rental Application</a> · <a href="/documents.html">Documents &amp; Guides</a> · <a href="/areas/">Service Areas</a> · <a href="/blog/">Laundry Guide</a></p>
-    </div>
-  </footer>
+      <p class="locations">Richland • Kennewick • Pasco • West Richland • Benton City • Walla Walla • College Place • Hermiston • Umatilla</p>
+      <p class="footer-links"><a href="tel:+15092127621">Call</a> · <a href="sms:+15092127621">Text</a> · <a href="mailto:Rentyourwash@gmail.com">Email</a></p>
+      <p><a href="/apply.html">Rental Application</a> · <a href="/documents.html">Documents &amp; Guides</a> · <a href="/areas/">Service Areas</a> · <a href="/blog/">Laundry Guide</a> · <a href="/maintenance-request.html">Maintenance</a></p>
+    </footer>
+
+  </main>
 </body>
 </html>
