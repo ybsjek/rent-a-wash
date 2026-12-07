@@ -1,4 +1,19 @@
 /* Rent-A-Wash shared visual theme — based on the approved homepage design */
+/* Exact homepage header styling, protected from page-specific overrides */
+.site-header{position:relative!important;z-index:100!important;width:100%!important;min-height:560px!important;display:flex!important;align-items:center!important;justify-content:center!important;text-align:center!important;padding:110px 20px 80px!important;background:radial-gradient(circle at 20% 15%,rgba(255,255,255,.10) 0%,transparent 45%),linear-gradient(135deg,#082c6b 0%,#0B3D91 100%)!important;color:#fff!important;border-bottom:8px solid #F57C00!important;box-shadow:0 6px 24px rgba(8,44,107,.30)!important}
+.header-content{width:min(900px,100%)!important;display:flex!important;flex-direction:column!important;align-items:center!important;gap:26px!important}
+.header-logo{display:block!important;width:420px!important;max-width:88%!important;height:auto!important;background:#fff!important;padding:12px!important;border-radius:20px!important;box-shadow:0 16px 36px rgba(0,0,0,.30)!important}
+.slogan{margin:0!important;color:#fff!important;font-size:clamp(2.1rem,5.5vw,3.6rem)!important;line-height:1.12!important;font-weight:900!important}
+.slogan span{color:#ffb05a!important}
+.nav-menu{position:absolute!important;top:24px!important;right:24px!important;z-index:300!important;text-align:left!important}
+.nav-menu summary{list-style:none!important;display:inline-flex!important;align-items:center!important;gap:12px!important;padding:14px 24px!important;background:#fff!important;color:#082c6b!important;border:3px solid #F57C00!important;border-radius:999px!important;font-size:1.2rem!important;font-weight:900!important;cursor:pointer!important;user-select:none!important;box-shadow:0 8px 20px rgba(0,0,0,.25)!important}
+.nav-menu summary::-webkit-details-marker{display:none!important}.nav-menu summary:hover{background:#fff3e4!important}
+.menu-icon{position:relative!important;display:inline-block!important;width:26px!important;height:18px!important}.menu-icon:before,.menu-icon:after,.menu-icon span{content:""!important;position:absolute!important;left:0!important;width:100%!important;height:3px!important;background:#082c6b!important;border-radius:3px!important}.menu-icon:before{top:0!important}.menu-icon span{top:7.5px!important}.menu-icon:after{bottom:0!important}
+.menu-panel{position:absolute!important;top:calc(100% + 12px)!important;right:0!important;min-width:290px!important;background:#fff!important;border:1px solid #D9E3F0!important;border-top:6px solid #F57C00!important;border-radius:16px!important;box-shadow:0 20px 44px rgba(8,44,107,.40)!important;padding:10px!important}
+.menu-panel a{display:block!important;padding:16px 18px!important;border-radius:10px!important;color:#082c6b!important;font-size:1.15rem!important;font-weight:800!important}.menu-panel a:hover{background:#fff3e4!important;color:#F57C00!important}.menu-panel a.menu-apply{margin-top:8px!important;background:#F57C00!important;color:#fff!important;text-align:center!important}.menu-panel a.menu-apply:hover{background:#e86f00!important;color:#fff!important}
+.btn.big{padding:18px 40px!important;font-size:1.25rem!important;font-weight:900!important;box-shadow:0 14px 28px rgba(0,0,0,.30)!important}
+@media(max-width:800px){.site-header{min-height:480px!important;padding:100px 16px 60px!important}.header-logo{width:300px!important}.btn.big{padding:16px 30px!important;font-size:1.1rem!important}.nav-menu{top:16px!important;right:16px!important}.nav-menu summary{padding:12px 20px!important;font-size:1.1rem!important}.menu-panel{min-width:260px!important}}
+
 :root{--blue:#0B3D91;--blue-dark:#082c6b;--orange:#F57C00;--bg:#F7FAFF;--card:#fff;--text:#1F2937;--muted:#6B7280;--border:#D9E3F0}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
