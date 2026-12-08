@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="512x512" href="/documents/favicon.png">
+
+  <title>Laundromat vs. Renting a Washer &amp; Dryer: Cost Calculator | Rent-A-Wash</title>
+
+  <meta name="description" content="Use our laundromat cost calculator to see how much you could spend each month and year, then compare it with renting a washer and dryer from Rent-A-Wash starting at $20 every two weeks.">
+  <link rel="canonical" href="https://rentyourwash.com/laundromat-vs-renting.html">
+
+  <meta property="og:title" content="Laundromat vs. Renting a Washer &amp; Dryer: Cost Calculator | Rent-A-Wash">
+  <meta property="og:description" content="You could spend as much as hundreds per year at the laundromat. Estimate yours and compare it with renting.">
+
+  <style>
+    :root {
+      --blue: #0B3D91;
+      --blue-dark: #082c6b;
+      --orange: #F57C00;
+      --bg: #F7FAFF;
+      --card: #ffffff;
+      --text: #1F2937;
+      --muted: #6B7280;
+      --border: #D9E3F0;
+      --green: #1B7F4B;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(180deg, #eef4ff 0%, var(--bg) 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { color: var(--orange); }
+    a:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible, button:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+
+    .skip-link {
+      position: absolute;
+      top: -100px;
+      left: 16px;
+      z-index: 1000;
+      padding: 12px 18px;
+      background: #fff;
+      color: var(--blue-dark);
+      border-radius: 8px;
+    }
+
+    .skip-link:focus { top: 12px; }
+
+    .site-header {
+      position: relative;
+      z-index: 100;
+      width: 100%;
+      min-height: 440px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 100px 20px 60px;
+      background:
+        radial-gradient(circle at 20% 15%, rgba(255, 255, 255, 0.10) 0%, transparent 45%),
+        linear-gradient(135deg, var(--blue-dark) 0%, var(--blue) 100%);
+      color: #fff;
+      border-bottom: 8px solid var(--orange);
+      box-shadow: 0 6px 24px rgba(8, 44, 107, 0.30);
+    }
+
+    .header-content {
+      width: min(900px, 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .header-logo {
+      display: block;
+      width: 380px;
+      max-width: 88%;
+      height: auto;
+      background: #fff;
+      padding: 12px;
+      border-radius: 20px;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.30);
+    }
+
+    .slogan {
+      margin: 0;
+      color: #fff;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      line-height: 1.12;
+      font-weight: 900;
+    }
+
+    .slogan-line { display: block; }
+    .slogan-accent { color: #ffb05a; }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      border: 0;
+      border-radius: 999px;
+      background: var(--orange);
+      color: white;
+      font: inherit;
+      font-weight: 700;
+      text-align: center;
+      cursor: pointer;
+      box-shadow: 0 10px 20px rgba(245, 124, 0, 0.20);
+    }
+
+    .btn:hover { background: #e86f00; color: white; }
+
+    .btn.secondary {
+      background: var(--blue);
+      box-shadow: 0 10px 20px rgba(11, 61, 145, 0.20);
+    }
+
+    .btn.secondary:hover { background: #0a3279; color: white; }
+
+    .btn.big {
+      padding: 18px 40px;
+      font-size: 1.25rem;
+      font-weight: 900;
+      box-shadow: 0 14px 28px rgba(0, 0, 0, 0.30);
+    }
+
+    .nav-menu {
+      position: absolute;
+      top: 24px;
+      right: 24px;
+      z-index: 300;
+      text-align: left;
+    }
+
+    .nav-menu summary {
+      list-style: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 24px;
+      background: #fff;
+      color: var(--blue-dark);
+      border: 3px solid var(--orange);
+      border-radius: 999px;
+      font-size: 1.2rem;
+      font-weight: 900;
+      cursor: pointer;
+      user-select: none;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    }
+
+    .nav-menu summary::-webkit-details-marker { display: none; }
+    .nav-menu summary:hover { background: #fff3e4; }
+
+    .menu-icon { position: relative; display: inline-block; width: 26px; height: 18px; }
+    .menu-icon::before, .menu-icon::after, .menu-icon span {
+      content: "";
+      position: absolute;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: var(--blue-dark);
+      border-radius: 3px;
+    }
+    .menu-icon::before { top: 0; }
+    .menu-icon span { top: 7.5px; }
+    .menu-icon::after { bottom: 0; }
+
+    .menu-panel {
+      position: absolute;
+      top: calc(100% + 12px);
+      right: 0;
+      min-width: 290px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-top: 6px solid var(--orange);
+      border-radius: 16px;
+      box-shadow: 0 20px 44px rgba(8, 44, 107, 0.40);
+      padding: 10px;
+    }
+
+    .menu-panel a {
+      display: block;
+      padding: 16px 18px;
+      border-radius: 10px;
+      color: var(--blue-dark);
+      font-size: 1.15rem;
+      font-weight: 800;
+    }
+
+    .menu-panel a:hover { background: #fff3e4; color: var(--orange); }
+
+    .menu-panel a.menu-apply {
+      margin-top: 8px;
+      background: var(--orange);
+      color: #fff;
+      text-align: center;
+    }
+
+    .menu-panel a.menu-apply:hover { background: #e86f00; color: #fff; }
+
+    .page {
+      width: min(900px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 12px 0 28px;
+    }
+
+    .page-title {
+      text-align: center;
+      padding: 40px 20px 12px;
+    }
+
+    .page-title h1 {
+      margin: 0;
+      font-size: clamp(1.8rem, 4.6vw, 2.5rem);
+      line-height: 1.15;
+      color: var(--blue);
+    }
+
+    .page-title h1::after {
+      content: "";
+      display: block;
+      width: 90px;
+      height: 5px;
+      margin: 14px auto 0;
+      background: var(--orange);
+      border-radius: 999px;
+    }
+
+    .page-title p { max-width: 640px; margin: 16px auto 0; color: var(--muted); font-size: 1.05rem; }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      margin-top: 18px;
+      box-shadow: 0 8px 22px rgba(31, 41, 55, 0.04);
+    }
+
+    .card h2 { margin: 0 0 8px; color: var(--blue); font-size: 1.4rem; line-height: 1.25; }
+    .card p { margin: 8px 0 0; color: var(--text); }
+    .card p a, .card li a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; font-weight: 700; }
+
+    .card.hero {
+      border-left: 6px solid var(--orange);
+      background: linear-gradient(180deg, #fff8ef 0%, #ffffff 100%);
+    }
+
+    .btn-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+
+    .presets { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+
+    .preset {
+      padding: 10px 16px;
+      border: 2px solid var(--border);
+      border-radius: 999px;
+      background: #fbfdff;
+      color: var(--blue);
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .preset:hover { border-color: var(--orange); }
+    .preset.active { background: var(--blue); border-color: var(--blue); color: #fff; }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .field label { display: block; font-weight: 700; font-size: 0.95rem; margin-bottom: 4px; color: var(--text); }
+    .field .hint { display: block; font-weight: 400; font-size: 0.82rem; color: var(--muted); }
+
+    .field input, .field select {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #fbfdff;
+      font: inherit;
+      color: var(--text);
+    }
+
+    .result {
+      margin-top: 18px;
+      padding: 22px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, var(--blue-dark) 0%, var(--blue) 100%);
+      color: #fff;
+      text-align: center;
+      border-bottom: 6px solid var(--orange);
+    }
+
+    .result .lead { margin: 0; color: #ffd9ae; font-weight: 800; font-size: 1.05rem; }
+    .result .big-number { margin: 4px 0; font-size: clamp(2.4rem, 8vw, 3.8rem); font-weight: 900; line-height: 1.1; color: #fff; }
+    .result .sub { margin: 0; color: #fff; font-size: 1.05rem; }
+    .result .sub strong { color: #ffb05a; }
+
+    .compare {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .compare-box {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      background: #fbfdff;
+      text-align: center;
+    }
+
+    .compare-box.win { border-color: rgba(245, 124, 0, 0.45); background: linear-gradient(180deg, #fff8ef 0%, #ffffff 100%); }
+    .compare-box h3 { margin: 0 0 6px; font-size: 1rem; color: var(--blue); }
+    .compare-box .amount { font-size: 1.8rem; font-weight: 900; color: var(--orange); margin: 0; }
+    .compare-box .per { margin: 2px 0 0; font-size: 0.9rem; color: var(--muted); }
+
+    .savings {
+      margin-top: 16px;
+      padding: 16px;
+      border-radius: 12px;
+      background: #eef9f2;
+      border-left: 5px solid var(--green);
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    .savings.neutral { background: #fff8ef; border-left-color: var(--orange); }
+
+    .time-line { margin-top: 12px; font-size: 0.98rem; color: var(--text); }
+
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 0.95rem; }
+    th, td { padding: 10px 8px; border-top: 1px solid var(--border); text-align: left; }
+    th { color: var(--blue); }
+    td.num { font-weight: 800; color: var(--orange); }
+
+    .card ul { margin: 12px 0 0; padding-left: 22px; }
+    .card li { margin: 10px 0; }
+
+    .note { color: var(--muted) !important; font-size: 0.88rem; }
+
+    footer {
+      margin-top: 28px;
+      padding: 14px 0 0;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    footer p { margin: 3px 0; line-height: 1.4; }
+    .footer-name { color: var(--blue); font-size: 1.1rem; font-weight: 800; text-align: center; }
+    .locations { color: var(--text); font-size: 0.85rem; font-weight: 600; }
+    .footer-contact { font-size: 0.95rem; font-weight: 700; }
+    footer a { font-weight: 700; overflow-wrap: anywhere; }
+
+    @media (max-width: 800px) {
+      .site-header { min-height: 400px; padding: 96px 16px 50px; }
+      .header-logo { width: 280px; }
+      .btn.big { padding: 16px 30px; font-size: 1.1rem; }
+      .nav-menu { top: 16px; right: 16px; }
+      .nav-menu summary { padding: 12px 20px; font-size: 1.1rem; }
+      .menu-panel { min-width: 260px; }
+      .form-grid, .compare { grid-template-columns: 1fr; }
+      .card { padding: 18px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <details class="nav-menu" id="navMenu">
+      <summary aria-label="Open site menu">
+        <span class="menu-icon" aria-hidden="true"><span></span></span>
+        Menu
+      </summary>
+      <nav class="menu-panel" aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="/areas/">Service Areas</a>
+        <a href="/blog/">Laundry Guide</a>
+        <a href="/maintenance-request.html">Maintenance</a>
+        <a href="/documents.html">Documents &amp; Guides</a>
+        <a class="menu-apply" href="/apply.html">Apply for a Rental</a>
+      </nav>
+    </details>
+
+    <div class="header-content">
+      <a href="/" aria-label="Rent-A-Wash home">
+        <img class="header-logo" src="/8371.png" alt="Rent-A-Wash washer and dryer rental logo">
+      </a>
+      <p class="slogan">
+        <span class="slogan-line">Need a washer or dryer?</span>
+        <span class="slogan-line slogan-accent">Rent one Today</span>
+      </p>
+      <a class="btn big" href="/apply.html">Apply for a Rental</a>
+    </div>
+  </header>
+
+  <main class="page" id="main">
+
+    <section class="page-title" aria-labelledby="page-title">
+      <h1 id="page-title">Laundromat vs. Renting: What Could You Spend?</h1>
+      <p>Quarters, gas, soap and hours of your week add up. Estimate your laundromat cost below, then compare it with renting a washer and dryer at your home.</p>
+    </section>
+
+    <section class="card hero" aria-labelledby="calc-heading">
+      <h2 id="calc-heading">Laundromat cost calculator</h2>
+      <p>Pick your household, or enter your own numbers. Every field can be changed.</p>
+
+      <div class="presets" role="group" aria-label="Household size">
+        <button type="button" class="preset" data-loads="2">1 person</button>
+        <button type="button" class="preset" data-loads="4">Couple</button>
+        <button type="button" class="preset active" data-loads="7">Family of 4</button>
+        <button type="button" class="preset" data-loads="9">Large family</button>
+      </div>
+
+      <div class="form-grid">
+        <div class="field">
+          <label for="loads">Loads of laundry per week</label>
+          <input type="number" id="loads" min="1" max="30" step="1" value="7">
+        </div>
+        <div class="field">
+          <label for="price">Laundromat price per load (wash + dry)
+            <span class="hint">Most run about $4 to $8. Check your laundromat's price.</span>
+          </label>
+          <input type="number" id="price" min="1" max="20" step="0.25" value="6">
+        </div>
+        <div class="field">
+          <label for="perTrip">Loads you do per trip
+            <span class="hint">More loads per trip means fewer trips.</span>
+          </label>
+          <input type="number" id="perTrip" min="1" max="10" step="1" value="3">
+        </div>
+        <div class="field">
+          <label for="gas">Gas / driving cost per trip</label>
+          <input type="number" id="gas" min="0" max="30" step="0.5" value="3">
+        </div>
+        <div class="field">
+          <label for="soap">Detergent &amp; supplies per load</label>
+          <input type="number" id="soap" min="0" max="5" step="0.25" value="0.5">
+        </div>
+        <div class="field">
+          <label for="hours">Hours per laundromat trip
+            <span class="hint">Driving, waiting, folding, driving home.</span>
+          </label>
+          <input type="number" id="hours" min="0.5" max="6" step="0.25" value="1.5">
+        </div>
+        <div class="field">
+          <label for="wage">What is an hour of your time worth?</label>
+          <input type="number" id="wage" min="0" max="100" step="1" value="15">
+        </div>
+        <div class="field">
+          <label for="plan">Compare with this rental</label>
+          <select id="plan">
+            <option value="40">Front-load or stackable set: $40 / 2 weeks</option>
+            <option value="30" selected>Top-load set: $30 / 2 weeks</option>
+            <option value="20">Washer only: $20 / 2 weeks</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="result" aria-live="polite">
+        <p class="lead">You could spend as much as</p>
+        <p class="big-number" id="yearTotal">$0</p>
+        <p class="sub">a year at the laundromat, counting the quarters, gas, soap and your time.</p>
+      </div>
+
+      <div class="compare">
+        <div class="compare-box">
+          <h3>Laundromat</h3>
+          <p class="amount" id="lmMonthly">$0</p>
+          <p class="per">per month in cash costs</p>
+          <p class="per" id="lmYearly">$0 per year</p>
+        </div>
+        <div class="compare-box win">
+          <h3>Rent-A-Wash</h3>
+          <p class="amount" id="rentMonthly">$0</p>
+          <p class="per">per month, laundry at home</p>
+          <p class="per" id="rentYearly">$0 in the first year</p>
+        </div>
+      </div>
+
+      <div class="savings" id="savingsMsg"></div>
+      <p class="time-line" id="timeMsg"></p>
+
+      <div class="btn-row">
+        <a class="btn" href="/apply.html">Check Rental Availability</a>
+        <a class="btn secondary" href="tel:+15092127621">Call or Text 509-212-7621</a>
+      </div>
+      <p class="note">This is an estimate built from your inputs, not a quote. Cash costs are quarters, gas and supplies. The "as much as" total also adds the value of your time. Rental figures include the one-time $49 startup fee in the first year, and two-week payments are converted to months (26 payments per year).</p>
+    </section>
+
+    <section class="card">
+      <h2>What the laundromat can cost by household</h2>
+      <p>These examples use $6 per load, $0.50 per load for supplies, $3 gas per trip, and three loads per trip. They are before the value of your time.</p>
+      <table>
+        <thead>
+          <tr><th>Household</th><th>Loads / week</th><th>Laundromat / month</th><th>Laundromat / year</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1 person</td><td>2</td><td class="num">$69</td><td class="num">$832</td></tr>
+          <tr><td>Couple</td><td>4</td><td class="num">$139</td><td class="num">$1,664</td></tr>
+          <tr><td>Family of 4</td><td>7</td><td class="num">$236</td><td class="num">$2,834</td></tr>
+          <tr><td>Large family</td><td>9</td><td class="num">$293</td><td class="num">$3,510</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Compare that with a top-load set at $30 every two weeks, about $65 a month, or a front-load or stackable set at $40 every two weeks, about $87 a month.</p>
+    </section>
+
+    <section class="card">
+      <h2>Why renting can cost less</h2>
+      <ul>
+        <li><strong>No quarters or per-load fees.</strong> One flat payment every two weeks, however many loads you run.</li>
+        <li><strong>No driving.</strong> Skip the gas, the parking and the trips with a basket in the car.</li>
+        <li><strong>Get your time back.</strong> Start a load, then do something else instead of waiting at the laundromat.</li>
+        <li><strong>Free repairs on normal wear and tear.</strong> If a rented machine stops working, call or text <a href="tel:+15092127621">509-212-7621</a> and we'll take care of it.</li>
+        <li><strong>Free Tri-Cities delivery.</strong> Delivery is free in Richland, Kennewick, Pasco, West Richland and Benton City, with a one-time $49 startup fee.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Is renting right for you?</h2>
+      <p>The more laundry you do, the more renting can save. If you only wash one or two small loads a week, the cash costs can be close, and renting still saves you the trips and the waiting. See <a href="/#pricing">current rental prices</a> or <a href="/areas/">check that we serve your area</a>.</p>
+      <div class="btn-row">
+        <a class="btn" href="/apply.html">Start a Rental Application</a>
+        <a class="btn secondary" href="/washer-dryer-repair-alternative.html">Washer broken? Compare repair vs. renting</a>
+      </div>
+    </section>
+
+    <footer>
+      <p class="footer-name">Rent-A-Wash</p>
+      <p class="locations">Richland • Kennewick • Pasco • West Richland • Benton City • Walla Walla • College Place • Hermiston • Umatilla</p>
+      <p class="footer-contact"><a href="tel:+15092127621">509-212-7621</a> · <a href="mailto:Rentyourwash@gmail.com">Rentyourwash@gmail.com</a></p>
+    </footer>
+
+  </main>
+
+  <script>
+    (function () {
+      var menu = document.getElementById('navMenu');
+      if (menu) {
+        document.addEventListener('click', function (e) {
+          if (menu.open && !menu.contains(e.target)) menu.removeAttribute('open');
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape') menu.removeAttribute('open');
+        });
+        menu.querySelectorAll('a').forEach(function (a) {
+          a.addEventListener('click', function () { menu.removeAttribute('open'); });
+        });
+      }
+
+      var ids = ['loads', 'price', 'perTrip', 'gas', 'soap', 'hours', 'wage', 'plan'];
+      var el = {};
+      ids.forEach(function (id) { el[id] = document.getElementById(id); });
+
+      function num(id, fallback) {
+        var v = parseFloat(el[id].value);
+        return isNaN(v) || v < 0 ? fallback : v;
+      }
+
+      function money(n) {
+        return '$' + Math.round(n).toLocaleString('en-US');
+      }
+
+      function calc() {
+        var loads = Math.max(num('loads', 0), 0);
+        var price = num('price', 0);
+        var perTrip = Math.max(num('perTrip', 1), 1);
+        var gas = num('gas', 0);
+        var soap = num('soap', 0);
+        var hours = num('hours', 0);
+        var wage = num('wage', 0);
+        var plan = parseFloat(el.plan.value);
+
+        var trips = Math.ceil(loads / perTrip);
+        var weeklyCash = loads * price + loads * soap + trips * gas;
+        var weeklyTime = trips * hours;
+        var weeklyTimeValue = weeklyTime * wage;
+
+        var monthlyCash = weeklyCash * 52 / 12;
+        var yearlyCash = weeklyCash * 52;
+        var yearlyAll = (weeklyCash + weeklyTimeValue) * 52;
+        var hoursYear = weeklyTime * 52;
+
+        var rentYear = plan * 26;
+        var rentMonthly = rentYear / 12;
+        var rentFirstYear = rentYear + 49;
+
+        document.getElementById('yearTotal').textContent = money(yearlyAll);
+        document.getElementById('lmMonthly').textContent = money(monthlyCash);
+        document.getElementById('lmYearly').textContent = money(yearlyCash) + ' per year';
+        document.getElementById('rentMonthly').textContent = money(rentMonthly);
+        document.getElementById('rentYearly').textContent = money(rentFirstYear) + ' in the first year';
+
+        var msg = document.getElementById('savingsMsg');
+        var diffCash = yearlyCash - rentFirstYear;
+        var diffAll = yearlyAll - rentFirstYear;
+
+        if (diffCash > 0) {
+          msg.className = 'savings';
+          msg.textContent = 'In cash alone, renting could save you about ' + money(diffCash) + ' in the first year. Counting your time, the difference could be as much as ' + money(diffAll) + '.';
+        } else if (diffAll > 0) {
+          msg.className = 'savings neutral';
+          msg.textContent = 'In cash, the laundromat and renting are close at this level of laundry. Counting your time and trips, renting could come out ahead by as much as ' + money(diffAll) + ' in the first year.';
+        } else {
+          msg.className = 'savings neutral';
+          msg.textContent = 'At this level of laundry the laundromat may cost less. Renting still gives you laundry at home, with no trips and free repairs on normal wear and tear.';
+        }
+
+        document.getElementById('timeMsg').textContent =
+          'That is about ' + Math.round(hoursYear) + ' hours a year spent on laundromat trips (' + trips + (trips === 1 ? ' trip' : ' trips') + ' a week).';
+      }
+
+      ids.forEach(function (id) {
+        el[id].addEventListener('input', calc);
+        el[id].addEventListener('change', calc);
+      });
+
+      document.querySelectorAll('.preset').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('.preset').forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          el.loads.value = btn.getAttribute('data-loads');
+          calc();
+        });
+      });
+
+      el.loads.addEventListener('input', function () {
+        document.querySelectorAll('.preset').forEach(function (b) { b.classList.remove('active'); });
+      });
+
+      calc();
+    })();
+  </script>
+</body>
+</html>
