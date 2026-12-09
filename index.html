@@ -6,9 +6,9 @@
 
   <link rel="icon" type="image/png" sizes="512x512" href="/documents/favicon.png">
 
-  <title>Washer &amp; Dryer Rentals in Tri-Cities, WA | Rent-A-Wash</title>
+  <title>Rent-A-Wash Appliance Rentals | Tri-Cities, WA</title>
 
-  <meta name="description" content="Washer and dryer rentals in Richland, Kennewick, Pasco and nearby communities. Free Tri-Cities delivery and $49 startup. Front-load and stackable sets are $40 and top-load sets are $30 every two weeks; washer-only rentals are $20 every two weeks.">
+  <meta name="description" content="Rent-A-Wash appliance rentals in Richland, Kennewick, Pasco and nearby communities. Cheapest sign-up in town at just $49, plus free delivery, installation and in-home repairs. Washer and dryer sets from $30 every two weeks; washer-only rentals are $20.">
   <meta name="author" content="Rent-A-Wash">
   <link rel="canonical" href="https://rentyourwash.com/">
 
@@ -16,12 +16,12 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="Rent-A-Wash">
   <meta property="og:url" content="https://rentyourwash.com/">
-  <meta property="og:title" content="Washer &amp; Dryer Rentals in Tri-Cities, WA | Rent-A-Wash">
-  <meta property="og:description" content="Free Tri-Cities delivery and $49 startup. Front-load and stackable washer and dryer sets are $40 and top-load sets are $30 every two weeks. Washer-only rentals are $20 every two weeks.">
+  <meta property="og:title" content="Rent-A-Wash Appliance Rentals | Tri-Cities, WA">
+  <meta property="og:description" content="Family-owned appliance rentals. Cheapest sign-up in town at just $49, with free delivery, installation and in-home repairs by experienced technicians.">
 
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Washer &amp; Dryer Rentals | Rent-A-Wash">
-  <meta name="twitter:description" content="Front-load, stackable and top-load washer and dryer rentals in the Tri-Cities and beyond. Free Tri-Cities delivery, $49 startup. Call 509-212-7621.">
+  <meta name="twitter:title" content="Rent-A-Wash Appliance Rentals">
+  <meta name="twitter:description" content="Family-owned appliance rentals in the Tri-Cities and beyond. Just $49 to sign up. Free delivery, installation and in-home repairs. Call 509-212-7621.">
 
   <style>
     :root {
@@ -332,6 +332,121 @@
     .mini p { margin: 0; font-size: 0.95rem; }
     .mini a, .note a, .card p a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; font-weight: 700; }
 
+    /* Why choose us */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    .why-item {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      background: #fbfdff;
+    }
+
+    .why-item.highlight {
+      border-color: rgba(245, 124, 0, 0.35);
+      background: linear-gradient(180deg, #fff8ef 0%, #ffffff 100%);
+    }
+
+    .why-check {
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--orange);
+      color: #fff;
+      font-weight: 900;
+      font-size: 0.95rem;
+    }
+
+    .why-item h3 { margin: 0 0 4px; color: var(--blue); font-size: 1.02rem; line-height: 1.3; }
+    .why-item p { margin: 0; font-size: 0.92rem; color: var(--text); }
+
+    /* Technicians */
+    .tech-layout {
+      display: grid;
+      grid-template-columns: minmax(180px, 0.6fr) minmax(0, 1.4fr);
+      gap: 22px;
+      align-items: center;
+      margin-top: 14px;
+    }
+
+    .tech-stat {
+      text-align: center;
+      padding: 20px 14px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, var(--blue-dark) 0%, var(--blue) 100%);
+      color: #fff;
+      border-bottom: 6px solid var(--orange);
+    }
+
+    .tech-stat .stat-number { display: block; font-size: 3rem; font-weight: 900; line-height: 1.05; color: #fff; }
+    .tech-stat .stat-label { display: block; margin-top: 6px; font-size: 0.98rem; font-weight: 700; color: #ffd9ae; }
+
+    .tech-points { list-style: none; margin: 0; padding: 0; }
+    .tech-points li { padding: 10px 0; border-top: 1px solid var(--border); color: var(--text); }
+    .tech-points li:first-child { border-top: 0; padding-top: 0; }
+    .tech-points li strong { color: var(--blue); }
+    .tech-points li::before { content: "✓"; color: var(--orange); font-weight: 900; margin-right: 10px; }
+
+    /* Customer reviews */
+    .review-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    .review {
+      display: flex;
+      flex-direction: column;
+      margin: 0;
+      padding: 18px 18px 16px;
+      border: 1px solid var(--border);
+      border-top: 5px solid var(--orange);
+      border-radius: 12px;
+      background: #fbfdff;
+    }
+
+    .review.wide { grid-column: span 2; }
+
+    .review blockquote {
+      margin: 0;
+      color: var(--text);
+      font-size: 0.97rem;
+      line-height: 1.6;
+    }
+
+    .review blockquote::before {
+      content: "\201C";
+      display: block;
+      height: 26px;
+      color: var(--orange);
+      font-size: 2.8rem;
+      font-weight: 900;
+      line-height: 1;
+    }
+
+    .reviewer {
+      margin-top: auto;
+      padding-top: 12px;
+      color: var(--blue);
+      font-size: 0.92rem;
+      font-weight: 800;
+    }
+
+    .reviewer span { color: var(--muted); font-weight: 700; }
+
     .feature-list { list-style: none; margin: 10px 0 0; padding: 0; }
     .feature-list li { padding: 8px 0; border-top: 1px solid var(--border); font-weight: 700; color: var(--text); }
     .feature-list li::before { content: "✓"; color: var(--orange); font-weight: 900; margin-right: 10px; }
@@ -383,7 +498,8 @@
       .nav-menu { top: 16px; right: 16px; }
       .nav-menu summary { padding: 12px 20px; font-size: 1.1rem; }
       .menu-panel { min-width: 260px; }
-      .pricing-grid, .step-grid, .faq-grid { grid-template-columns: 1fr; }
+      .pricing-grid, .step-grid, .faq-grid, .why-grid, .tech-layout, .review-grid { grid-template-columns: 1fr; }
+      .review.wide { grid-column: auto; }
       .price-box.featured { transform: none; }
     }
 
@@ -401,7 +517,7 @@
     "url": "https://rentyourwash.com/",
     "telephone": "+1-509-212-7621",
     "email": "Rentyourwash@gmail.com",
-    "description": "Washer and dryer rentals in the Tri-Cities, Washington, and selected communities in Washington and Oregon.",
+    "description": "Family-owned appliance rentals, including washers and dryers, in the Tri-Cities, Washington, and selected communities in Washington and Oregon.",
     "areaServed": [
       { "@type": "City", "name": "Richland, Washington" },
       { "@type": "City", "name": "Kennewick, Washington" },
@@ -437,21 +553,21 @@
 
     <div class="header-content">
       <a href="/" aria-label="Rent-A-Wash home">
-        <img class="header-logo" src="/8371.png" alt="Rent-A-Wash washer and dryer rental logo">
+        <img class="header-logo" src="/8371.png" alt="Rent-A-Wash appliance rentals logo">
       </a>
       <h1 class="slogan">
         <span class="slogan-line">Need a washer or dryer?</span>
         <span class="slogan-line slogan-accent">Rent one Today</span>
       </h1>
       <a class="btn big" href="/apply.html">Apply for a Rental</a>
-      <p class="header-offer">Free Tri-Cities delivery • $49 startup</p>
+      <p class="header-offer">Cheapest sign-up in town: just $49 • Free delivery • Free installation</p>
     </div>
   </header>
 
   <main class="page">
 
     <section class="card intro">
-      <p>Rent-A-Wash offers washer and dryer rentals in the Tri-Cities region and beyond, including space-saving stackable sets. Choose the setup that fits your household and ask us to confirm availability for your address.</p>
+      <p>Rent-A-Wash is a family-owned appliance rental company serving the Tri-Cities region and beyond, including washer and dryer sets and space-saving stackable sets. Choose the setup that fits your household and ask us to confirm availability for your address.</p>
       <div class="btn-row">
         <a class="btn" href="/apply.html">Check Rental Availability</a>
         <a class="btn secondary" href="tel:+15092127621">Call 509-212-7621</a>
@@ -459,20 +575,180 @@
       <p class="small-note">Washer or dryer broken? <a href="/washer-dryer-repair-alternative.html">Compare repair costs with renting a replacement.</a></p>
     </section>
 
+    <section class="card" aria-labelledby="why-heading">
+      <h2 id="why-heading">Why choose Rent-A-Wash?</h2>
+      <p>Not all appliance rentals are the same. Here is what you get when you rent from a local, family-owned company.</p>
+      <div class="why-grid">
+        <div class="why-item highlight">
+          <span class="why-check" aria-hidden="true">✓</span>
+          <div>
+            <h3>Cheapest sign-up in town: just $49</h3>
+            <p>One low startup fee gets you started, with no big upfront purchase.</p>
+          </div>
+        </div>
+        <div class="why-item highlight">
+          <span class="why-check" aria-hidden="true">✓</span>
+          <div>
+            <h3>Flexible contracts</h3>
+            <p>Cancel with only 2 weeks' notice.</p>
+          </div>
+        </div>
+        <div class="why-item highlight">
+          <span class="why-check" aria-hidden="true">✓</span>
+          <div>
+            <h3>Free delivery*</h3>
+            <p>No delivery charge in Richland, Kennewick, Pasco, West Richland and Benton City.</p>
+          </div>
+        </div>
+        <div class="why-item highlight">
+          <span class="why-check" aria-hidden="true">✓</span>
+          <div>
+            <h3>Free in-home maintenance and repairs</h3>
+            <p>We come to you to repair normal wear and tear at no charge.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <span class="why-check" aria-hidden="true">✓</span>
+          <div>
+            <h3>Free installation</h3>
+            <p>We set up your machines so they are ready to use.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <span class="why-check" aria-hidden="true">✓</span>
+          <div>
+            <h3>Free installation equipment</h3>
+            <p>Hoses, connections and the parts needed to install your machines are included.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <span class="why-check" aria-hidden="true">✓</span>
+          <div>
+            <h3>Front-load and stackable machines</h3>
+            <p>Some of the nicest rental machines available, in side-by-side or space-saving stacked setups.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <span class="why-check" aria-hidden="true">✓</span>
+          <div>
+            <h3>Secure payments with Stripe</h3>
+            <p>Your payments are processed through Stripe, a trusted payment processor.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <span class="why-check" aria-hidden="true">✓</span>
+          <div>
+            <h3>Local customer service</h3>
+            <p>Call or text a real local team at <a href="tel:+15092127621">509-212-7621</a>.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <span class="why-check" aria-hidden="true">✓</span>
+          <div>
+            <h3>Family owned</h3>
+            <p>A local family business that treats customers like neighbors.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <span class="why-check" aria-hidden="true">✓</span>
+          <div>
+            <h3>Experienced repair technicians</h3>
+            <p>Our trained technicians bring over 100 years of combined repair experience to every rental.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <span class="why-check" aria-hidden="true">✓</span>
+          <div>
+            <h3>5-star Google rating</h3>
+            <p>Customers rate Rent-A-Wash 5 stars on Google.</p>
+          </div>
+        </div>
+      </div>
+      <div class="btn-row">
+        <a class="btn" href="/apply.html">Apply for a Rental</a>
+        <a class="btn secondary" href="/laundromat-vs-renting.html">Compare Renting to the Laundromat</a>
+      </div>
+      <p class="fine-print" style="margin-top:12px">*Delivery to Walla Walla, College Place, Hermiston and Umatilla is $49. Free repairs cover normal wear and tear. Stacked installation depends on your space and current availability.</p>
+    </section>
+
+    <section class="card" aria-labelledby="reviews-heading">
+      <h2 id="reviews-heading">What our customers say</h2>
+      <p>Real feedback from Tri-Cities renters.</p>
+      <div class="review-grid">
+        <figure class="review wide">
+          <blockquote>I was very impressed with how fast and convenient the entire process was. From the beginning, everything was smooth and easy, from picking up the washer and dryer to signing the contract. The service was excellent, and I would definitely give them a five-star rating!</blockquote>
+          <figcaption class="reviewer">Ricky <span>· Kennewick</span></figcaption>
+        </figure>
+        <figure class="review">
+          <blockquote>Great honest man would highly recommend him</blockquote>
+          <figcaption class="reviewer">Nicholas <span>· Kennewick</span></figcaption>
+        </figure>
+        <figure class="review">
+          <blockquote>What a nice guy! Got my washer and dryer delivered on time and they have been working so well for my family.</blockquote>
+          <figcaption class="reviewer">Joshua <span>· Richland</span></figcaption>
+        </figure>
+        <figure class="review wide">
+          <blockquote>This is a great way to get the appliances you need at a price you can afford from a guy you can trust. Highly recommended.</blockquote>
+          <figcaption class="reviewer">Bswagner <span>· Richland</span></figcaption>
+        </figure>
+        <figure class="review">
+          <blockquote>I have had my washer and dryer from Nate for almost 4 years. Delivery is fast and great service.</blockquote>
+          <figcaption class="reviewer">Donna <span>· Richland</span></figcaption>
+        </figure>
+        <figure class="review wide">
+          <blockquote>Hard worker and honest. Will do what is needed to make the customers happy. Always seeing people come back once they rent from him.</blockquote>
+          <figcaption class="reviewer">Stephanie <span>· Sunnyside</span></figcaption>
+        </figure>
+        <figure class="review">
+          <blockquote>Very friendly and very good service</blockquote>
+          <figcaption class="reviewer">Jasiel <span>· Kennewick</span></figcaption>
+        </figure>
+        <figure class="review">
+          <blockquote>Great people &amp; great service!</blockquote>
+          <figcaption class="reviewer">Shawnee <span>· Pasco</span></figcaption>
+        </figure>
+        <figure class="review">
+          <blockquote>Awesome</blockquote>
+          <figcaption class="reviewer">Isaac <span>· Richland</span></figcaption>
+        </figure>
+      </div>
+      <div class="btn-row">
+        <a class="btn" href="/apply.html">Join Our Happy Customers</a>
+        <a class="btn secondary" href="tel:+15092127621">Call 509-212-7621</a>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="tech-heading">
+      <h2 id="tech-heading">Repairs by experienced technicians</h2>
+      <p>If something goes wrong with your rental, you won't be sent to a call center or a stranger. Our own repair technicians handle it.</p>
+      <div class="tech-layout">
+        <div class="tech-stat">
+          <span class="stat-number">100+</span>
+          <span class="stat-label">years of combined repair experience across our team</span>
+        </div>
+        <ul class="tech-points">
+          <li><strong>Trained professionals.</strong> Our technicians are trained to diagnose and repair the machines we rent.</li>
+          <li><strong>We come to you.</strong> In-home service means you don't haul a broken washer anywhere.</li>
+          <li><strong>No charge for normal wear and tear.</strong> Repairs on your rented machines are free.</li>
+          <li><strong>Easy to reach.</strong> Call or text <a href="tel:+15092127621">509-212-7621</a>, or use the <a href="/maintenance-request.html">maintenance request page</a> if you're a current renter.</li>
+        </ul>
+      </div>
+    </section>
+
     <section class="card">
       <h2>Simple rental options</h2>
       <ul class="feature-list">
         <li>Front-load, stackable and top-load sets</li>
         <li>Washer-only rentals available</li>
-        <li>Maintenance included with rentals</li>
-        <li>Free Tri-Cities delivery*</li>
-        <li>$49 one-time startup fee</li>
+        <li>Free repairs on normal wear and tear</li>
+        <li>Free delivery and installation*</li>
+        <li>Cheapest sign-up in town: just $49 one-time startup fee</li>
       </ul>
     </section>
 
     <section class="card" id="pricing" aria-labelledby="pricing-heading">
-      <h2 id="pricing-heading">Washer &amp; dryer rental prices</h2>
-      <p>Choose the rental setup you need. Prices below are billed every two weeks. There is a one-time $49 startup fee and free Tri-Cities delivery*.</p>
+      <h2 id="pricing-heading">Appliance rental prices</h2>
+      <p>Choose the rental setup you need. Prices below are billed every two weeks. It's just $49 to sign up, with free delivery and installation in the Tri-Cities*.</p>
       <div class="pricing-grid">
         <div class="price-box">
           <span class="tag">Space-saving option</span>
@@ -499,8 +775,8 @@
         </div>
       </div>
       <div class="note">
-        <h3>Free Tri-Cities delivery* &amp; $49 startup</h3>
-        <p>A one-time $49 startup fee applies when your rental begins. Contact Rent-A-Wash with your address to confirm service availability and rental terms before starting.</p>
+        <h3>Cheapest sign-up in town: just $49</h3>
+        <p>A low one-time $49 startup fee is all it takes to get started, with free delivery and installation in the Tri-Cities*. Contact Rent-A-Wash with your address to confirm service availability and rental terms before starting.</p>
         <p class="fine-print" style="margin-top:8px">*Delivery is free in Richland, Kennewick, Pasco, West Richland and Benton City. Delivery to Walla Walla, College Place, Hermiston and Umatilla is $49. Stacked installation depends on your space and current availability.</p>
       </div>
     </section>
@@ -537,13 +813,13 @@
         </div>
         <div class="mini">
           <h3>3. Confirm the details</h3>
-          <p>We will follow up about availability, the $49 startup fee, and delivery for your address.</p>
+          <p>We will follow up about availability, the $49 sign-up fee, and delivery for your address.</p>
         </div>
       </div>
     </section>
 
     <section class="card" aria-labelledby="areas-heading">
-      <h2 id="areas-heading">Washer &amp; dryer rental service areas</h2>
+      <h2 id="areas-heading">Appliance rental service areas</h2>
       <p>Rent-A-Wash currently accepts rental inquiries in the following Washington and Oregon communities. Select your city for local rental information. Availability is confirmed by address.</p>
       <ul class="location-list">
         <li><a href="/areas/richland/">Richland, WA</a></li>
@@ -567,19 +843,23 @@
       <div class="faq-grid">
         <div class="mini">
           <h3>How often are rental payments due?</h3>
-          <p>Payments are every two weeks, so it's easy to plan around payday. Have a question about your payment schedule? Give us a call or text at <a href="tel:+15092127621">509-212-7621</a>. We're happy to help.</p>
+          <p>Payments are every two weeks, so it's easy to plan around payday. Payments are processed securely through Stripe. Have a question about your payment schedule? Give us a call or text at <a href="tel:+15092127621">509-212-7621</a>. We're happy to help.</p>
+        </div>
+        <div class="mini">
+          <h3>Can I cancel my rental?</h3>
+          <p>Yes. Our contracts are flexible, and you can cancel with only 2 weeks' notice.</p>
         </div>
         <div class="mini">
           <h3>Do you offer stackable washer and dryer sets?</h3>
           <p>Yes! Our front-load sets can be set up side by side or stacked, which is a great fit for apartments, closets and small laundry rooms. The price is the same, $40 every two weeks. Tell us about your space and we'll help you choose.</p>
         </div>
         <div class="mini">
-          <h3>Is delivery free?</h3>
-          <p>Delivery is free in Richland, Kennewick, Pasco, West Richland and Benton City. Delivery to Walla Walla, College Place, Hermiston and Umatilla is $49. There is also a one-time $49 startup fee when your rental begins.</p>
+          <h3>Is delivery and installation free?</h3>
+          <p>Delivery is free in Richland, Kennewick, Pasco, West Richland and Benton City, and installation and installation equipment are free. Delivery to Walla Walla, College Place, Hermiston and Umatilla is $49. It's just $49 to sign up when your rental begins.</p>
         </div>
         <div class="mini">
           <h3>What if a rented machine stops working?</h3>
-          <p>Repairs for normal wear and tear are free. Call or text <a href="tel:+15092127621">509-212-7621</a> and we'll take care of it. Current renters can also use the <a href="/maintenance-request.html">maintenance request page</a>.</p>
+          <p>Repairs for normal wear and tear are free, and our technicians come to your home. Call or text <a href="tel:+15092127621">509-212-7621</a> and we'll take care of it. Current renters can also use the <a href="/maintenance-request.html">maintenance request page</a>.</p>
         </div>
         <div class="mini">
           <h3>Is renting cheaper than the laundromat?</h3>
@@ -587,7 +867,7 @@
         </div>
         <div class="mini">
           <h3>Does Rent-A-Wash provide appliance repairs?</h3>
-          <p>Rent-A-Wash focuses on appliance rentals, not repair services. If your own machine is broken, <a href="/washer-dryer-repair-alternative.html">learn about renting a replacement</a>.</p>
+          <p>Rent-A-Wash focuses on appliance rentals, and repairs on our rented machines are free for normal wear and tear. If your own machine is broken, <a href="/washer-dryer-repair-alternative.html">learn about renting a replacement</a>.</p>
         </div>
         <div class="mini">
           <h3>Where can I review the rental documents?</h3>
@@ -606,7 +886,7 @@
     </section>
 
     <footer>
-      <p class="footer-name">Rent-A-Wash</p>
+      <p class="footer-name">Rent-A-Wash · Appliance Rentals</p>
       <p class="locations">Richland • Kennewick • Pasco • West Richland • Benton City • Walla Walla • College Place • Hermiston • Umatilla</p>
       <p class="footer-contact"><a href="tel:+15092127621">509-212-7621</a> · <a href="mailto:Rentyourwash@gmail.com">Rentyourwash@gmail.com</a></p>
     </footer>
