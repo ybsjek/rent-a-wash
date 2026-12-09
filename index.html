@@ -59,7 +59,7 @@
       position: relative;
       z-index: 100;
       width: 100%;
-      min-height: 520px;
+      min-height: 500px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -79,19 +79,6 @@
       flex-direction: column;
       align-items: center;
       gap: 24px;
-    }
-
-    .header-badge {
-      margin: 0;
-      padding: 8px 20px;
-      border: 2px solid #ffb05a;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.10);
-      color: #fff;
-      font-size: 1.05rem;
-      font-weight: 800;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
     }
 
     .header-logo {
@@ -278,9 +265,10 @@
     .card h2 { margin-top: 0; color: var(--blue); font-size: 1.4rem; }
     .card p { margin: 8px 0 0; color: var(--muted); }
 
+    /* Pricing */
     .pricing-grid {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 14px;
       margin-top: 12px;
     }
@@ -298,7 +286,6 @@
     .price-box.featured {
       border-color: rgba(245, 124, 0, 0.28);
       background: linear-gradient(180deg, #fff8ef 0%, #ffffff 100%);
-      transform: translateY(-4px);
     }
 
     .price-box h3 { margin: 0 0 8px; font-size: 1.05rem; color: var(--text); }
@@ -335,6 +322,32 @@
 
     .mini-points li { padding: 4px 0; }
     .mini-points li::before { content: "✓"; color: var(--orange); font-weight: 900; margin-right: 8px; }
+
+    .price-photo {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+    }
+
+    .price-box.feature-wide {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
+      gap: 24px;
+      align-items: center;
+      padding: 20px;
+      text-align: left;
+      border-color: rgba(245, 124, 0, 0.35);
+      background: linear-gradient(180deg, #fff8ef 0%, #ffffff 100%);
+    }
+
+    .price-body { display: flex; flex-direction: column; align-items: flex-start; }
+    .price-body .tag { align-self: flex-start; }
+    .price-body .price { font-size: 2.4rem; }
+    .price-body p { margin: 8px 0 0; }
+    .price-body .mini-points { margin: 12px 0 16px; }
+    .price-body .btn { margin-top: 0; align-self: flex-start; }
 
     .note {
       margin-top: 16px;
@@ -564,7 +577,6 @@
       .site-header { min-height: auto; padding: 84px 16px 44px; }
       .header-content { gap: 18px; }
       .header-logo { width: 240px; }
-      .header-badge { font-size: 0.8rem; padding: 6px 14px; }
       .slogan { font-size: 2rem; }
       .header-offer { margin: 0; font-size: 0.95rem; line-height: 1.4; }
 
@@ -577,7 +589,11 @@
       .card { padding: 18px 16px; border-radius: 14px; }
       .card h2 { font-size: 1.25rem; }
       .pricing-grid, .step-grid, .faq-grid, .why-grid { grid-template-columns: 1fr; }
-      .price-box.featured { transform: none; }
+
+      .price-box.feature-wide { display: flex; flex-direction: column; gap: 14px; padding: 18px; text-align: center; }
+      .price-body { align-items: center; }
+      .price-body .tag, .price-body .btn { align-self: center; }
+      .price-body .mini-points { text-align: left; }
 
       .intro-layout { grid-template-columns: 1fr; gap: 16px; text-align: center; }
       .intro-photo { max-height: 260px; object-fit: cover; }
@@ -654,7 +670,6 @@
     </details>
 
     <div class="header-content">
-      <p class="header-badge">Family owned since 2021</p>
       <a href="/" aria-label="Rent-A-Wash home">
         <img class="header-logo" src="/8371.png" alt="Rent-A-Wash appliance rentals logo">
       </a>
@@ -737,8 +752,8 @@
         <div class="why-item">
           <span class="why-check" aria-hidden="true">✓</span>
           <div>
-            <h3>Secure Stripe payments</h3>
-            <p>Billed every two weeks.</p>
+            <h3>Secure payments</h3>
+            <p>Payments are securely processed using Stripe, with TLS encryption in transit and AES-256 encryption for stored card data.</p>
           </div>
         </div>
         <div class="why-item">
@@ -828,16 +843,19 @@
     <section class="card" id="pricing" aria-labelledby="pricing-heading">
       <h2 id="pricing-heading">Appliance rental prices</h2>
       <div class="pricing-grid">
-        <div class="price-box">
-          <span class="tag">Space-saving option</span>
-          <h3>Front-load &amp; stackable set</h3>
-          <p class="price">$40<span>/ every 2 weeks</span></p>
-          <p>A front-load washer and dryer set. Choose side by side, or stacked to save floor space.</p>
-          <ul class="mini-points">
-            <li>Side-by-side or stacked</li>
-            <li>Great for apartments, closets and small laundry rooms</li>
-          </ul>
-          <a class="btn" href="/apply.html">Ask About Availability</a>
+        <div class="price-box feature-wide">
+          <img class="price-photo" src="/front-load-washer-dryer-set.jpg" width="750" height="750" loading="lazy" alt="White front-load washer and dryer set side by side in a laundry room with wood cabinets">
+          <div class="price-body">
+            <span class="tag">Space-saving option</span>
+            <h3>Front-load &amp; stackable set</h3>
+            <p class="price">$40<span>/ every 2 weeks</span></p>
+            <p>A front-load washer and dryer set. Choose side by side, or stacked to save floor space.</p>
+            <ul class="mini-points">
+              <li>Side-by-side or stacked</li>
+              <li>Great for apartments, closets and small laundry rooms</li>
+            </ul>
+            <a class="btn" href="/apply.html">Ask About Availability</a>
+          </div>
         </div>
         <div class="price-box featured">
           <h3>Top-load set</h3>
@@ -921,7 +939,7 @@
       <div class="faq-grid">
         <div class="mini">
           <h3>How often are rental payments due?</h3>
-          <p>Payments are every two weeks, so it's easy to plan around payday. Payments are processed securely through Stripe. Have a question about your payment schedule? Give us a call or text at <a href="tel:+15092127621">509-212-7621</a>. We're happy to help.</p>
+          <p>Payments are every two weeks, so it's easy to plan around payday. Payments are securely processed using Stripe. Have a question about your payment schedule? Give us a call or text at <a href="tel:+15092127621">509-212-7621</a>. We're happy to help.</p>
         </div>
         <div class="mini">
           <h3>Can I cancel my rental?</h3>
