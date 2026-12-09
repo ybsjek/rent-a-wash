@@ -4,29 +4,32 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#082C6B">
 <script>document.documentElement.className += ' js';</script>
 
 <link rel="icon" type="image/png" sizes="512x512" href="/documents/favicon.png">
 
-<title>Washer & Dryer Rentals, Appliance Stores & Repairs | Rent-A-Wash Tri-Cities WA</title>
+<title>Washer &amp; Dryer Rentals in Tri-Cities, WA | Rent-A-Wash</title>
 
-<meta name="description" content="Looking for appliance rentals in the Tri-Cities? Rent-A-Wash offers affordable washer and dryer rentals, free repairs, free installation and local delivery. Family owned since 2021. Just $49 to get started.">
+<meta name="description" content="Need a washer or dryer in the Tri-Cities? Rent-A-Wash offers affordable washer and dryer rentals starting at $20 every two weeks, with repairs and installation included. Family owned since 2021.">
 
 <meta name="author" content="Rent-A-Wash">
+<meta name="robots" content="index, follow">
 <link rel="canonical" href="https://rentyourwash.com/">
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Rent-A-Wash">
 <meta property="og:url" content="https://rentyourwash.com/">
-<meta property="og:title" content="Rent-A-Wash | Washer & Dryer Rentals in the Tri-Cities">
-<meta property="og:description" content="Affordable washer and dryer rentals. Just $49 to get started, with free delivery, installation and repairs in the Tri-Cities.">
-<meta property="og:image" content="https://rentyourwash.com/front-load-washer-dryer.jpg">
+<meta property="og:title" content="Washer &amp; Dryer Rentals in Tri-Cities, WA | Rent-A-Wash">
+<meta property="og:description" content="Affordable washer and dryer rentals in the Tri-Cities. Starting at $20 every two weeks, with repairs and installation included.">
+<meta property="og:image" content="https://rentyourwash.com/front-load-washer-dryer-rental.jpg">
+<meta property="og:image:alt" content="Front-load washer and dryer rental set from Rent-A-Wash">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Rent-A-Wash Appliance Rentals">
+<meta name="twitter:title" content="Washer &amp; Dryer Rentals in Tri-Cities, WA | Rent-A-Wash">
 <meta name="twitter:description" content="Affordable washer and dryer rentals in the Tri-Cities. Family owned since 2021.">
-<meta name="twitter:image" content="https://rentyourwash.com/front-load-washer-dryer.jpg">
+<meta name="twitter:image" content="https://rentyourwash.com/front-load-washer-dryer-rental.jpg">
 
 <style>
 :root {
@@ -107,7 +110,8 @@ h2 {
   transform:translateY(-2px);
 }
 
-/* FIXED: transparent background keeps white phone text visible */
+/* PHONE BUTTON FIX */
+
 .btn-outline {
   background:transparent;
   border-color:rgba(255,255,255,.75);
@@ -961,28 +965,102 @@ footer {
 }
 </style>
 
+<!-- STRUCTURED DATA: BUSINESS, WEBSITE, WEBPAGE AND RENTAL SERVICE -->
+
 <script type="application/ld+json">
 {
-  "@context":"https://schema.org",
-  "@type":"Organization",
-  "@id":"https://rentyourwash.com/#organization",
-  "name":"Rent-A-Wash",
-  "url":"https://rentyourwash.com/",
-  "logo":"https://rentyourwash.com/8371.png",
-  "foundingDate":"2021",
-  "telephone":"+1-509-212-7621",
-  "email":"Rentyourwash@gmail.com",
-  "description":"Family-owned washer and dryer rental company serving the Tri-Cities region and nearby Washington and Oregon communities.",
-  "areaServed":[
-    {"@type":"City","name":"Richland, Washington"},
-    {"@type":"City","name":"Kennewick, Washington"},
-    {"@type":"City","name":"Pasco, Washington"},
-    {"@type":"City","name":"West Richland, Washington"},
-    {"@type":"City","name":"Benton City, Washington"},
-    {"@type":"City","name":"Walla Walla, Washington"},
-    {"@type":"City","name":"College Place, Washington"},
-    {"@type":"City","name":"Hermiston, Oregon"},
-    {"@type":"City","name":"Umatilla, Oregon"}
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://rentyourwash.com/#organization",
+      "name": "Rent-A-Wash",
+      "url": "https://rentyourwash.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://rentyourwash.com/8371.png"
+      },
+      "image": "https://rentyourwash.com/front-load-washer-dryer-rental.jpg",
+      "foundingDate": "2021",
+      "telephone": "+1-509-212-7621",
+      "email": "Rentyourwash@gmail.com",
+      "description": "Family-owned washer and dryer rental company serving the Tri-Cities region and nearby Washington and Oregon communities.",
+      "areaServed": [
+        {"@type": "City", "name": "Richland", "containedInPlace": {"@type": "State", "name": "Washington"}},
+        {"@type": "City", "name": "Kennewick", "containedInPlace": {"@type": "State", "name": "Washington"}},
+        {"@type": "City", "name": "Pasco", "containedInPlace": {"@type": "State", "name": "Washington"}},
+        {"@type": "City", "name": "West Richland", "containedInPlace": {"@type": "State", "name": "Washington"}},
+        {"@type": "City", "name": "Benton City", "containedInPlace": {"@type": "State", "name": "Washington"}},
+        {"@type": "City", "name": "Walla Walla", "containedInPlace": {"@type": "State", "name": "Washington"}},
+        {"@type": "City", "name": "College Place", "containedInPlace": {"@type": "State", "name": "Washington"}},
+        {"@type": "City", "name": "Hermiston", "containedInPlace": {"@type": "State", "name": "Oregon"}},
+        {"@type": "City", "name": "Umatilla", "containedInPlace": {"@type": "State", "name": "Oregon"}}
+      ],
+      "knowsAbout": [
+        "Washer and dryer rentals",
+        "Front-load washer rentals",
+        "Top-load washer rentals",
+        "Stackable washer and dryer rentals",
+        "Washer and dryer installation",
+        "Appliance maintenance"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-509-212-7621",
+        "email": "Rentyourwash@gmail.com",
+        "contactType": "customer service",
+        "areaServed": ["Washington", "Oregon"],
+        "availableLanguage": "English"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://rentyourwash.com/#website",
+      "url": "https://rentyourwash.com/",
+      "name": "Rent-A-Wash",
+      "publisher": {
+        "@id": "https://rentyourwash.com/#organization"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://rentyourwash.com/#webpage",
+      "url": "https://rentyourwash.com/",
+      "name": "Washer & Dryer Rentals in Tri-Cities, WA | Rent-A-Wash",
+      "description": "Affordable washer and dryer rentals in the Tri-Cities, Washington area, with repairs and installation included.",
+      "isPartOf": {
+        "@id": "https://rentyourwash.com/#website"
+      },
+      "about": {
+        "@id": "https://rentyourwash.com/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://rentyourwash.com/#rental-service"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://rentyourwash.com/#rental-service",
+      "name": "Washer and Dryer Rentals",
+      "serviceType": "Washer and dryer appliance rentals",
+      "provider": {
+        "@id": "https://rentyourwash.com/#organization"
+      },
+      "areaServed": [
+        "Richland, Washington",
+        "Kennewick, Washington",
+        "Pasco, Washington",
+        "West Richland, Washington",
+        "Benton City, Washington",
+        "Walla Walla, Washington",
+        "College Place, Washington",
+        "Hermiston, Oregon",
+        "Umatilla, Oregon"
+      ],
+      "url": "https://rentyourwash.com/"
+    }
   ]
 }
 </script>
@@ -1001,7 +1079,11 @@ footer {
   <div class="container navbar">
 
     <a href="/" aria-label="Rent-A-Wash Home">
-      <img class="logo" src="/8371.png" alt="Rent-A-Wash washer and dryer rental company logo">
+      <img class="logo"
+        src="/8371.png"
+        width="190"
+        height="70"
+        alt="Rent-A-Wash washer and dryer rental company logo">
     </a>
 
     <details class="nav-menu" id="navMenu">
@@ -1012,7 +1094,7 @@ footer {
         <a href="/laundromat-vs-renting.html">Laundromat Calculator</a>
         <a href="/blog/">Laundry Guide</a>
         <a href="/maintenance-request.html">Maintenance</a>
-        <a href="/documents.html">Documents & Guides</a>
+        <a href="/documents.html">Documents &amp; Guides</a>
         <a href="/washer-dryer-repair-alternative.html">Appliance Repair Alternative</a>
         <a class="menu-apply" href="/apply.html">Apply for a Rental</a>
       </nav>
@@ -1029,7 +1111,7 @@ footer {
   <div class="container hero-grid">
 
     <div>
-      <span class="eyebrow">Tri-Cities Washer & Dryer Rentals</span>
+      <span class="eyebrow">Tri-Cities Washer &amp; Dryer Rentals</span>
 
       <h1>
         Need a washer or dryer?
@@ -1037,8 +1119,9 @@ footer {
       </h1>
 
       <p class="hero-description">
-        Affordable appliance rentals from a local, family-owned business.
-        Get the appliances you need without the expense of buying them.
+        Affordable washer and dryer rentals in the Tri-Cities from a
+        local, family-owned business. Get the appliances you need
+        without the expense of buying them.
       </p>
 
       <div class="btn-row">
@@ -1059,10 +1142,12 @@ footer {
 
     <div class="hero-image-wrap">
       <img class="hero-image"
-        src="/washer-dryer-rental-tri-cities.jpg"
-        width="620" height="620"
+        src="/front-load-washer-dryer-rental.jpg"
+        width="620"
+        height="620"
         fetchpriority="high"
-        alt="Washer and dryer available for appliance rental in the Tri-Cities Washington">
+        decoding="async"
+        alt="Front-load washer and dryer rental set available from Rent-A-Wash in the Tri-Cities, Washington">
     </div>
 
   </div>
@@ -1103,9 +1188,11 @@ footer {
 
     <div>
       <img class="intro-photo"
-        src="/front-load-washer-dryer.jpg"
-        width="750" height="750"
+        src="/front-load-washer-dryer-rental.jpg"
+        width="750"
+        height="750"
         loading="lazy"
+        decoding="async"
         alt="Front-load washer and dryer rental set from Rent-A-Wash">
     </div>
 
@@ -1223,7 +1310,7 @@ footer {
 
     <div class="section-intro">
       <span class="eyebrow">Simple Rental Pricing</span>
-      <h2>Washer & Dryer Rental Prices</h2>
+      <h2>Washer &amp; Dryer Rental Prices</h2>
       <p>
         Choose the appliance setup that works for your household.
         All prices are listed every two weeks.
@@ -1236,15 +1323,17 @@ footer {
 
       <article class="price-card featured">
         <img class="price-photo"
-          src="/front-load-washer-dryer.jpg"
-          width="750" height="750"
+          src="/front-load-washer-dryer-rental.jpg"
+          width="750"
+          height="750"
           loading="lazy"
+          decoding="async"
           alt="Front-load washer and dryer rental set with stackable option">
 
         <div class="price-content">
           <span class="price-tag">★ Customer Favorite ★</span>
 
-          <h3>Front-Load Washer & Dryer</h3>
+          <h3>Front-Load Washer &amp; Dryer</h3>
           <div class="price">$40</div>
           <div class="price-period">Every 2 weeks</div>
 
@@ -1269,13 +1358,15 @@ footer {
 
       <article class="price-card">
         <img class="price-photo"
-          src="/top-load-washer-dryer.jpg"
-          width="750" height="750"
+          src="/top-load-washer-dryer-rental.jpg"
+          width="750"
+          height="750"
           loading="lazy"
+          decoding="async"
           alt="Traditional top-load washer and dryer rental set">
 
         <div class="price-content">
-          <h3>Top-Load Washer & Dryer</h3>
+          <h3>Top-Load Washer &amp; Dryer</h3>
           <div class="price">$30</div>
           <div class="price-period">Every 2 weeks</div>
 
@@ -1298,10 +1389,12 @@ footer {
 
       <article class="price-card">
         <img class="price-photo"
-          src="/washer-only.jpg"
-          width="750" height="750"
+          src="/washer-only-rental.jpg"
+          width="750"
+          height="750"
           loading="lazy"
-          alt="Washer-only appliance rental option">
+          decoding="async"
+          alt="Washer-only appliance rental option from Rent-A-Wash">
 
         <div class="price-content">
           <h3>Washer Only</h3>
@@ -1413,7 +1506,7 @@ footer {
 
         <figure class="review-slide">
           <div class="stars">★★★★★</div>
-          <blockquote>Great people & great service!</blockquote>
+          <blockquote>Great people &amp; great service!</blockquote>
           <figcaption class="reviewer">Shawnee <span>· Pasco</span></figcaption>
         </figure>
 
@@ -1492,8 +1585,8 @@ footer {
   <div class="container">
 
     <div class="section-intro">
-      <span class="eyebrow">Simple & Convenient</span>
-      <h2>How to Rent a Washer & Dryer</h2>
+      <span class="eyebrow">Simple &amp; Convenient</span>
+      <h2>How to Rent a Washer &amp; Dryer</h2>
       <p>Getting started with Rent-A-Wash is easy.</p>
     </div>
 
@@ -1533,7 +1626,7 @@ footer {
 
     <div class="section-intro">
       <span class="eyebrow">Local Appliance Rental Service</span>
-      <h2>Washer & Dryer Rentals Near You</h2>
+      <h2>Washer &amp; Dryer Rentals Near You</h2>
       <p>
         Rent-A-Wash accepts rental inquiries throughout the Tri-Cities,
         Washington, and selected surrounding communities in Washington
