@@ -3,1960 +3,539 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#082C6B">
-<script>document.documentElement.className += ' js';</script>
-
-<link rel="icon" type="image/png" sizes="512x512" href="/documents/favicon.png">
-
 <title>Washer &amp; Dryer Rentals in Tri-Cities, WA | Rent-A-Wash</title>
-
-<meta name="description" content="Need a washer or dryer in the Tri-Cities? Rent-A-Wash offers affordable washer and dryer rentals starting at $20 every two weeks, with repairs and installation included. Family owned since 2021.">
-
+<meta name="description" content="Rent-A-Wash offers affordable washer and dryer rentals in Richland, Kennewick, Pasco and nearby communities. Repairs and installation included. Get started for $49.">
 <meta name="author" content="Rent-A-Wash">
-<meta name="robots" content="index, follow">
 <link rel="canonical" href="https://rentyourwash.com/">
-
+<link rel="icon" type="image/png" sizes="512x512" href="/documents/favicon.png">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Rent-A-Wash">
 <meta property="og:url" content="https://rentyourwash.com/">
-<meta property="og:title" content="Washer &amp; Dryer Rentals in Tri-Cities, WA | Rent-A-Wash">
-<meta property="og:description" content="Affordable washer and dryer rentals in the Tri-Cities. Starting at $20 every two weeks, with repairs and installation included.">
-<meta property="og:image" content="https://rentyourwash.com/front-load-washer-dryer-rental.jpg">
-<meta property="og:image:alt" content="Front-load washer and dryer rental set from Rent-A-Wash">
-
+<meta property="og:title" content="Washer &amp; Dryer Rentals in the Tri-Cities | Rent-A-Wash">
+<meta property="og:description" content="Affordable washer and dryer rentals in the Tri-Cities. Repairs and installation included. Get started for $49.">
+<meta property="og:image" content="https://rentyourwash.com/washer-dryer-rental-tri-cities.jpg">
+<meta property="og:image:alt" content="Washer and dryer rental set from Rent-A-Wash">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Washer &amp; Dryer Rentals in Tri-Cities, WA | Rent-A-Wash">
-<meta name="twitter:description" content="Affordable washer and dryer rentals in the Tri-Cities. Family owned since 2021.">
-<meta name="twitter:image" content="https://rentyourwash.com/front-load-washer-dryer-rental.jpg">
+<meta name="twitter:title" content="Washer &amp; Dryer Rentals | Rent-A-Wash">
+<meta name="twitter:description" content="Affordable washer and dryer rentals in the Tri-Cities, Washington area.">
+<meta name="twitter:image" content="https://rentyourwash.com/washer-dryer-rental-tri-cities.jpg">
+<link rel="preload" as="image" href="/washer-dryer-rental-tri-cities.jpg" fetchpriority="high">
 
 <style>
-:root {
-  --blue:#0B3D91;
-  --dark:#082C6B;
-  --orange:#F57C00;
-  --light:#F4F7FC;
-  --white:#FFFFFF;
-  --text:#202B3C;
-  --muted:#667085;
-  --border:#E2E8F0;
-  --shadow:0 10px 30px rgba(8,44,107,.08);
-}
-
-* {box-sizing:border-box;}
-html {scroll-behavior:smooth;}
-
-body {
-  margin:0;
-  font-family:Arial,Helvetica,sans-serif;
-  color:var(--text);
-  background:#fff;
-  line-height:1.65;
-}
-
-img {max-width:100%;height:auto;}
-a {color:var(--blue);text-decoration:none;}
-a:hover {color:var(--orange);}
-button {font:inherit;}
-
-.container {
-  width:min(1120px,calc(100% - 36px));
-  margin:auto;
-}
-
-h1,h2,h3 {line-height:1.2;}
-
-h2 {
-  color:var(--dark);
-  font-size:clamp(1.65rem,3vw,2.15rem);
-  margin:0 0 12px;
-}
-
-.section-intro {
-  max-width:700px;
-  margin:0 auto 32px;
-  text-align:center;
-  color:var(--muted);
-}
-
-.eyebrow {
-  color:var(--orange);
-  font-size:.8rem;
-  font-weight:900;
-  letter-spacing:2px;
-  text-transform:uppercase;
-}
-
-.btn {
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  gap:8px;
-  padding:13px 23px;
-  border-radius:9px;
-  background:var(--orange);
-  color:white;
-  font-weight:800;
-  border:2px solid var(--orange);
-  transition:.2s;
-  cursor:pointer;
-}
-
-.btn:hover {
-  background:#DF6D00;
-  border-color:#DF6D00;
-  color:white;
-  transform:translateY(-2px);
-}
-
-/* PHONE BUTTON FIX */
-
-.btn-outline {
-  background:transparent;
-  border-color:rgba(255,255,255,.75);
-  color:white;
-}
-
-.btn-outline:hover {
-  background:white;
-  color:var(--blue);
-  border-color:white;
-}
-
-.btn-blue {
-  background:var(--blue);
-  border-color:var(--blue);
-}
-
-.btn-blue:hover {
-  background:var(--dark);
-  border-color:var(--dark);
-}
-
-.btn-row {
-  display:flex;
-  flex-wrap:wrap;
-  gap:12px;
-}
-
-section {scroll-margin-top:25px;}
-
-/* HEADER */
-
-.site-header {
-  position:relative;
-  z-index:20;
-  background:var(--dark);
-  color:white;
-}
-
-.top-bar {
-  background:#061F4D;
-  padding:9px 15px;
-  text-align:center;
-  font-size:.88rem;
-  font-weight:700;
-}
-
-.top-bar a {color:white;text-decoration:underline;}
-
-.navbar {
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:20px;
-  padding:17px 0;
-}
-
-.logo {
-  width:190px;
-  display:block;
-  background:white;
-  padding:7px;
-  border-radius:10px;
-}
-
-.nav-menu {position:relative;}
-
-.nav-menu summary {
-  list-style:none;
-  cursor:pointer;
-  background:white;
-  color:var(--dark);
-  padding:11px 19px;
-  border-radius:8px;
-  font-weight:900;
-  border:2px solid var(--orange);
-}
-
-.nav-menu summary::-webkit-details-marker {display:none;}
-
-.menu-panel {
-  position:absolute;
-  top:calc(100% + 12px);
-  right:0;
-  width:260px;
-  padding:10px;
-  background:white;
-  border-radius:12px;
-  box-shadow:0 15px 40px rgba(0,0,0,.22);
-  border-top:5px solid var(--orange);
-}
-
-.menu-panel a {
-  display:block;
-  padding:12px;
-  color:var(--dark);
-  font-weight:700;
-  border-radius:7px;
-}
-
-.menu-panel a:hover {background:var(--light);}
-
-.menu-panel .menu-apply {
-  background:var(--orange);
-  color:white;
-  text-align:center;
-  margin-top:7px;
-}
-
-/* HERO */
-
-.hero {
-  background:linear-gradient(115deg,#082C6B 0%,#0B3D91 65%,#174E9E 100%);
-  color:white;
-  padding:65px 0 75px;
-  overflow:hidden;
-}
-
-.hero-grid {
-  display:grid;
-  grid-template-columns:1.05fr .95fr;
-  align-items:center;
-  gap:50px;
-}
-
-.hero h1 {
-  font-size:clamp(2.5rem,5vw,4rem);
-  line-height:1.08;
-  margin:12px 0 20px;
-  letter-spacing:-1.5px;
-}
-
-.hero h1 span {color:#FFB15F;}
-
-.hero-description {
-  max-width:570px;
-  font-size:1.13rem;
-  color:#E3ECFC;
-  margin:0 0 25px;
-}
-
-.hero-image-wrap {position:relative;}
-
-.hero-image {
-  display:block;
-  width:100%;
-  aspect-ratio:1/1;
-  object-fit:cover;
-  border-radius:22px;
-  border:5px solid rgba(255,255,255,.18);
-  box-shadow:0 20px 50px rgba(0,0,0,.3);
-}
-
-.hero-offer {
-  display:inline-block;
-  margin-top:20px;
-  padding:10px 16px;
-  border-radius:8px;
-  background:rgba(255,255,255,.12);
-  font-weight:800;
-  color:white;
-}
-
-.hero-trust {
-  display:flex;
-  flex-wrap:wrap;
-  gap:18px;
-  margin-top:25px;
-  font-size:.9rem;
-  font-weight:700;
-  color:#E4EDFC;
-}
-
-.hero-trust span::before {
-  content:"✓";
-  color:#FFB15F;
-  font-weight:900;
-  margin-right:7px;
-}
-
-/* TRUST STRIP */
-
-.trust-strip {
-  background:white;
-  border-bottom:1px solid var(--border);
-  box-shadow:0 4px 15px rgba(0,0,0,.035);
-}
-
-.trust-items {
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  text-align:center;
-}
-
-.trust-item {
-  padding:20px 10px;
-  border-right:1px solid var(--border);
-}
-
-.trust-item:last-child {border:0;}
-
-.trust-item strong {
-  display:block;
-  color:var(--blue);
-  font-size:1rem;
-}
-
-.trust-item span {
-  color:var(--muted);
-  font-size:.82rem;
-}
-
-/* INTRO */
-
-.intro-section {padding:75px 0;}
-
-.intro-grid {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  align-items:center;
-  gap:45px;
-}
-
-.intro-photo {
-  width:100%;
-  aspect-ratio:1.15/1;
-  object-fit:cover;
-  border-radius:18px;
-  box-shadow:var(--shadow);
-}
-
-.intro-content p {color:var(--muted);}
-.intro-content h2 {margin-top:10px;}
-.intro-content .btn-row {margin-top:22px;}
-
-/* BENEFITS */
-
-.benefits-section {
-  padding:75px 0;
-  background:var(--light);
-}
-
-.benefit-grid {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:17px;
-}
-
-.benefit {
-  padding:25px 22px;
-  background:white;
-  border:1px solid var(--border);
-  border-radius:14px;
-  transition:.2s;
-}
-
-.benefit:hover {
-  transform:translateY(-3px);
-  box-shadow:var(--shadow);
-}
-
-.benefit-icon {
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  width:47px;
-  height:47px;
-  background:#FFF1E3;
-  color:var(--orange);
-  border-radius:12px;
-  font-size:1.4rem;
-  font-weight:900;
-  margin-bottom:14px;
-}
-
-.benefit h3 {
-  color:var(--dark);
-  margin:0 0 7px;
-  font-size:1.05rem;
-}
-
-.benefit p {
-  color:var(--muted);
-  font-size:.92rem;
-  margin:0;
-}
-
-.family-note {
-  text-align:center;
-  margin-top:30px;
-  color:var(--dark);
-  font-weight:800;
-}
-
-/* PRICING */
-
-.pricing-section {padding:80px 0;}
-
-.pricing-grid {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:20px;
-  align-items:stretch;
-}
-
-.price-card {
-  display:flex;
-  flex-direction:column;
-  background:white;
-  border:1px solid var(--border);
-  border-radius:17px;
-  overflow:hidden;
-  box-shadow:var(--shadow);
-  position:relative;
-}
-
-.price-card.featured {
-  border:3px solid var(--orange);
-  transform:translateY(-9px);
-  box-shadow:0 16px 40px rgba(245,124,0,.17);
-}
-
-.price-photo {
-  width:100%;
-  height:205px;
-  object-fit:cover;
-  background:var(--light);
-}
-
-.price-content {
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  text-align:center;
-  padding:23px 20px;
-  flex:1;
-}
-
-.price-tag {
-  background:#FFF1E3;
-  color:#C85F00;
-  padding:7px 15px;
-  border-radius:30px;
-  font-size:.76rem;
-  font-weight:900;
-  text-transform:uppercase;
-  letter-spacing:1px;
-  margin-bottom:13px;
-}
-
-.price-card.featured .price-tag {
-  background:var(--orange);
-  color:white;
-  font-size:.82rem;
-  padding:9px 18px;
-}
-
-.price-content h3 {
-  color:var(--dark);
-  margin:0 0 8px;
-  font-size:1.25rem;
-}
-
-.price-card.featured .price-content h3 {
-  font-size:1.4rem;
-}
-
-.price {
-  font-size:2.4rem;
-  color:var(--orange);
-  font-weight:900;
-  line-height:1.2;
-}
-
-.price-period {
-  color:var(--muted);
-  font-size:.88rem;
-}
-
-.price-description {
-  color:var(--muted);
-  font-size:.93rem;
-  margin:15px 0;
-}
-
-.price-features {
-  list-style:none;
-  padding:0;
-  margin:0 0 20px;
-  width:100%;
-  text-align:left;
-  font-size:.88rem;
-}
-
-.price-features li {
-  padding:6px 0;
-  border-bottom:1px solid var(--border);
-}
-
-.price-features li::before {
-  content:"✓";
-  color:var(--orange);
-  font-weight:900;
-  margin-right:8px;
-}
-
-.price-content .btn {
-  margin-top:auto;
-  width:100%;
-}
-
-.signup-banner {
-  margin-top:30px;
-  padding:25px;
-  background:var(--dark);
-  color:white;
-  border-radius:14px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:20px;
-}
-
-.signup-banner h3 {
-  margin:0;
-  font-size:1.3rem;
-}
-
-.signup-banner p {
-  margin:5px 0 0;
-  color:#D9E5F8;
-  font-size:.9rem;
-}
-
-/* REVIEWS */
-
-.reviews-section {
-  padding:75px 0;
-  background:var(--light);
-}
-
-.review-summary {
-  text-align:center;
-  margin-bottom:20px;
-}
-
-.stars {
-  color:#F5A623;
-  letter-spacing:3px;
-  font-size:1.5rem;
-}
-
-.review-rating {
-  color:var(--muted);
-  font-size:.9rem;
-  font-weight:700;
-}
-
-.review-carousel {
-  position:relative;
-  max-width:850px;
-  margin:auto;
-  padding:0 55px;
-}
-
-.review-track {display:grid;}
-
-.review-slide {
-  grid-area:1/1;
-  padding:35px;
-  text-align:center;
-  background:white;
-  border:1px solid var(--border);
-  border-top:5px solid var(--orange);
-  border-radius:16px;
-  box-shadow:var(--shadow);
-  opacity:0;
-  visibility:hidden;
-  transition:opacity .5s ease;
-  pointer-events:none;
-}
-
-.review-slide.active {
-  opacity:1;
-  visibility:visible;
-  pointer-events:auto;
-}
-
-.review-slide blockquote {
-  margin:16px 0;
-  font-size:1.1rem;
-  color:var(--text);
-}
-
-.reviewer {
-  color:var(--blue);
-  font-weight:900;
-}
-
-.reviewer span {
-  color:var(--muted);
-  font-weight:600;
-}
-
-.carousel-btn {
-  position:absolute;
-  top:50%;
-  transform:translateY(-50%);
-  width:40px;
-  height:40px;
-  border-radius:50%;
-  border:2px solid var(--orange);
-  background:white;
-  color:var(--blue);
-  font-size:1.5rem;
-  cursor:pointer;
-  z-index:2;
-}
-
-.carousel-btn:hover {background:#FFF1E3;}
-.carousel-btn.prev {left:0;}
-.carousel-btn.next {right:0;}
-
-.carousel-dots {
-  display:flex;
-  justify-content:center;
-  gap:8px;
-  margin-top:20px;
-}
-
-.carousel-dots button {
-  width:10px;
-  height:10px;
-  padding:0;
-  border:0;
-  border-radius:50%;
-  background:#CBD5E1;
-  cursor:pointer;
-}
-
-.carousel-dots button[aria-current="true"] {
-  background:var(--orange);
-}
-
-/* COMPARISON */
-
-.comparison-section {padding:75px 0;}
-
-.comparison-box {
-  background:linear-gradient(120deg,#082C6B,#0B3D91);
-  border-radius:20px;
-  padding:45px;
-  color:white;
-  text-align:center;
-}
-
-.comparison-box h2 {color:white;}
-
-.comparison-box p {
-  max-width:680px;
-  margin:0 auto 23px;
-  color:#E0E9F8;
-}
-
-/* HOW IT WORKS */
-
-.steps-section {
-  padding:75px 0;
-  background:var(--light);
-}
-
-.steps-grid {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:20px;
-}
-
-.step {
-  background:white;
-  padding:25px;
-  border-radius:14px;
-  border:1px solid var(--border);
-}
-
-.step-number {
-  width:42px;
-  height:42px;
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  border-radius:50%;
-  background:var(--orange);
-  color:white;
-  font-weight:900;
-  font-size:1.1rem;
-  margin-bottom:15px;
-}
-
-.step h3 {
-  color:var(--dark);
-  margin:0 0 8px;
-}
-
-.step p {
-  margin:0;
-  color:var(--muted);
-  font-size:.94rem;
-}
-
-/* SERVICE AREAS */
-
-.areas-section {padding:75px 0;}
-
-.area-grid {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:12px;
-}
-
-.area-link {
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  padding:17px 19px;
-  border:1px solid var(--border);
-  border-radius:10px;
-  background:white;
-  font-weight:800;
-  color:var(--blue);
-  transition:.2s;
-}
-
-.area-link:hover {
-  border-color:var(--orange);
-  background:#FFF9F3;
-}
-
-.area-link span {color:var(--orange);}
+:root{--blue:#0B3D91;--dark:#082C6B;--deep:#061F4D;--orange:#E87500;--light:#F5F7FB;--text:#263244;--muted:#5F6B7A;--border:#E1E7EF;--shadow:0 12px 32px rgba(8,44,107,.08);--radius:16px;--content:1140px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--text);background:#fff;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--blue);text-decoration:none}
+a:hover{color:var(--orange)}
+button{font:inherit}
+h1,h2,h3{color:var(--dark);line-height:1.2}
+h1,h2,h3,p{overflow-wrap:break-word}
+h2{margin:0 0 14px;font-size:clamp(1.75rem,3vw,2.3rem)}
+h3{margin:0 0 9px;font-size:1.12rem}
+p{margin:0 0 16px}
+.container{width:min(var(--content),calc(100% - 40px));margin-inline:auto}
+.section{padding:78px 0}
+.section-light{background:var(--light)}
+.section-heading{max-width:760px;margin:0 auto 38px;text-align:center}
+.section-heading p{margin:0;color:var(--muted)}
+.eyebrow{display:inline-block;margin-bottom:10px;color:var(--orange);font-size:.78rem;font-weight:900;letter-spacing:1.6px;text-transform:uppercase}
+.muted{color:var(--muted)}
+.btn{display:inline-flex;min-height:48px;align-items:center;justify-content:center;gap:8px;padding:12px 21px;border:2px solid var(--orange);border-radius:9px;background:var(--orange);color:#fff;font-weight:800;line-height:1.25;text-align:center;transition:.2s;cursor:pointer}
+.btn:hover{background:#CF6500;border-color:#CF6500;color:#fff;transform:translateY(-1px)}
+.btn-blue{background:var(--blue);border-color:var(--blue)}
+.btn-blue:hover{background:var(--dark);border-color:var(--dark)}
+.btn-outline{background:transparent;border-color:rgba(255,255,255,.8);color:#fff}
+.btn-outline:hover{background:#fff;border-color:#fff;color:var(--dark)}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px}
+.skip-link{position:absolute;left:-9999px;top:10px;z-index:100;padding:10px 14px;background:#fff;color:var(--dark)}
+.skip-link:focus{left:10px}
+
+/* Header: dark blue all the way across, no white top strip */
+.site-header{position:relative;z-index:20;background:var(--dark);border:0;margin:0}
+.navbar{min-height:88px;display:flex;align-items:center;justify-content:space-between;gap:22px;padding:13px 0}
+.brand img{width:178px;max-height:65px;object-fit:contain;padding:0;border-radius:0;background:transparent}
+.header-actions{display:flex;align-items:center;gap:14px}
+.header-apply{min-height:43px;padding:10px 17px}
+.nav-menu{position:relative}
+.nav-menu summary{list-style:none;cursor:pointer;padding:10px 16px;border:1px solid rgba(255,255,255,.5);border-radius:8px;color:#fff;font-weight:800}
+.nav-menu summary::-webkit-details-marker{display:none}
+.nav-menu summary:after{content:"⌄";margin-left:9px;color:#FFB15F}
+.menu-panel{position:absolute;top:calc(100% + 12px);right:0;width:275px;padding:10px;border-top:4px solid var(--orange);border-radius:12px;background:#fff;box-shadow:0 16px 40px rgba(0,0,0,.2)}
+.menu-panel a{display:block;padding:11px 12px;border-radius:7px;color:var(--dark);font-weight:700}
+.menu-panel a:hover{background:var(--light);color:var(--blue)}
+.menu-panel .menu-apply{margin-top:6px;background:var(--orange);color:#fff;text-align:center}
+
+/* Hero */
+.hero{padding:68px 0 72px;color:#fff;background:linear-gradient(115deg,#082C6B 0%,#0B3D91 68%,#174E9E 100%)}
+.hero-grid{display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:54px}
+.hero .eyebrow{color:#FFB15F}
+.hero h1{max-width:650px;margin:5px 0 19px;color:#fff;font-size:clamp(2.45rem,5vw,4.05rem);line-height:1.08;letter-spacing:-1.7px}
+.hero h1 span{color:#FFB15F}
+.hero-description{max-width:590px;margin:0 0 25px;color:#E5EDFA;font-size:1.1rem}
+.hero .btn-row{margin-bottom:22px}
+.hero-points{display:flex;flex-wrap:wrap;gap:9px 19px;color:#E5EDFA;font-size:.91rem;font-weight:700}
+.hero-points span:before{content:"✓";margin-right:7px;color:#FFB15F;font-weight:900}
+.hero-image{width:100%;aspect-ratio:1.08/1;object-fit:cover;border:5px solid rgba(255,255,255,.16);border-radius:22px;box-shadow:0 22px 55px rgba(0,0,0,.28)}
+.hero-note{margin-top:18px;color:#E5EDFA;font-size:.9rem}
+.hero-note strong{color:#fff}
+
+/* Proof strip */
+.proof-strip{border-bottom:1px solid var(--border);background:#fff}
+.proof-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.proof-item{padding:22px 12px;text-align:center;border-right:1px solid var(--border)}
+.proof-item:last-child{border-right:0}
+.proof-item strong{display:block;color:var(--blue);font-size:1rem}
+.proof-item span{color:var(--muted);font-size:.83rem}
+
+/* Intro */
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:48px}
+.intro-photo{width:100%;aspect-ratio:1.12/1;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow)}
+.intro-copy p{color:var(--muted)}
+.intro-copy .btn-row{margin-top:23px}
+
+/* Benefits */
+.benefit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.benefit{padding:25px 23px;border:1px solid var(--border);border-radius:var(--radius);background:#fff;box-shadow:0 5px 18px rgba(8,44,107,.035)}
+.benefit-icon{display:grid;place-items:center;width:45px;height:45px;margin-bottom:15px;border-radius:12px;background:#FFF1E3;color:#C85F00;font-size:1.35rem;font-weight:900}
+.benefit p{margin:0;color:var(--muted);font-size:.94rem}
+.family-note{margin:28px 0 0;color:var(--dark);text-align:center;font-weight:700}
+
+/* Pricing */
+.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+.price-card{display:flex;flex-direction:column;position:relative;overflow:hidden;border:1px solid var(--border);border-radius:17px;background:#fff;box-shadow:var(--shadow)}
+.price-card.featured{border:3px solid var(--orange);transform:translateY(-7px)}
+.price-photo{width:100%;height:215px;object-fit:cover;background:var(--light)}
+.price-content{display:flex;flex:1;flex-direction:column;align-items:center;padding:24px 21px;text-align:center}
+.price-tag{display:inline-block;margin-bottom:13px;padding:7px 14px;border-radius:30px;background:#FFF1E3;color:#B95700;font-size:.75rem;font-weight:900;letter-spacing:.7px;text-transform:uppercase}
+.featured .price-tag{background:var(--orange);color:#fff}
+.price-content h3{margin-bottom:8px;font-size:1.22rem}
+.price{color:var(--orange);font-size:2.45rem;font-weight:900;line-height:1.15}
+.price-period{color:var(--muted);font-size:.88rem}
+.price-description{min-height:76px;margin:15px 0;color:var(--muted);font-size:.93rem}
+.price-features{width:100%;margin:0 0 22px;padding:0;list-style:none;text-align:left;font-size:.9rem}
+.price-features li{padding:7px 0;border-bottom:1px solid var(--border)}
+.price-features li:before{content:"✓";margin-right:8px;color:var(--orange);font-weight:900}
+.price-content .btn{width:100%;margin-top:auto}
+.signup-banner{display:flex;align-items:center;justify-content:space-between;gap:22px;margin-top:34px;padding:26px 29px;border-radius:14px;background:var(--dark);color:#fff}
+.signup-banner h3{margin:0 0 5px;color:#fff;font-size:1.35rem}
+.signup-banner p{margin:0;color:#DCE7F8;font-size:.92rem}
+.pricing-note{margin:17px 0 0;color:var(--muted);font-size:.86rem;text-align:center}
+
+/* Reviews */
+.review-summary{margin:-8px 0 22px;text-align:center}
+.stars{color:#E9A323;font-size:1.35rem;letter-spacing:3px}
+.review-rating{color:var(--muted);font-size:.9rem;font-weight:700}
+.review-carousel{position:relative;max-width:860px;margin:auto;padding:0 54px}
+.review-track{display:grid}
+.review-slide{grid-area:1/1;visibility:hidden;opacity:0;pointer-events:none;padding:34px;border:1px solid var(--border);border-top:5px solid var(--orange);border-radius:15px;background:#fff;box-shadow:var(--shadow);text-align:center;transition:opacity .35s ease}
+.review-slide.active{visibility:visible;opacity:1;pointer-events:auto}
+.review-slide blockquote{margin:14px 0;color:var(--text);font-size:1.04rem}
+.reviewer{color:var(--blue);font-weight:900}
+.reviewer span{color:var(--muted);font-weight:600}
+.carousel-btn{position:absolute;top:50%;z-index:2;width:39px;height:39px;transform:translateY(-50%);border:2px solid var(--orange);border-radius:50%;background:#fff;color:var(--dark);font-size:1.45rem;cursor:pointer}
+.carousel-btn:hover{background:#FFF1E3}
+.carousel-btn.prev{left:0}
+.carousel-btn.next{right:0}
+.carousel-dots{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:18px}
+.carousel-dots button{width:10px;height:10px;padding:0;border:0;border-radius:50%;background:#CBD5E1;cursor:pointer}
+.carousel-dots button[aria-current=true]{background:var(--orange)}
+
+/* Comparison and steps */
+.comparison-panel{padding:45px;border-radius:20px;background:linear-gradient(120deg,#082C6B,#0B3D91);color:#fff;text-align:center}
+.comparison-panel h2{color:#fff}
+.comparison-panel p{max-width:720px;margin:0 auto 24px;color:#E0E9F8}
+.comparison-panel .eyebrow{color:#FFB15F}
+.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{padding:25px;border:1px solid var(--border);border-radius:14px;background:#fff}
+.step-number{display:grid;place-items:center;width:42px;height:42px;margin-bottom:15px;border-radius:50%;background:var(--orange);color:#fff;font-size:1.1rem;font-weight:900}
+.step p{margin:0;color:var(--muted);font-size:.94rem}
+
+/* Areas */
+.area-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.area-link{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:15px 18px;border:1px solid var(--border);border-radius:10px;background:#fff;color:var(--blue);font-weight:800;transition:.2s}
+.area-link:hover{border-color:var(--orange);background:#FFF9F3}
+.area-link span{color:var(--orange)}
 
 /* FAQ */
+.faq-list{max-width:880px;margin:auto}
+.faq-item{margin-bottom:10px;overflow:hidden;border:1px solid var(--border);border-radius:10px;background:#fff}
+.faq-item summary{display:flex;justify-content:space-between;gap:16px;padding:17px 20px;color:var(--dark);font-weight:800;cursor:pointer;list-style:none}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary:after{content:"+";color:var(--orange);font-size:1.25rem;font-weight:900}
+.faq-item[open] summary:after{content:"−"}
+.faq-answer{padding:0 20px 18px;color:var(--muted);font-size:.95rem}
+.faq-answer p{margin:0}
 
-.faq-section {
-  padding:75px 0;
-  background:var(--light);
+/* Contact and footer */
+.contact-box{display:grid;grid-template-columns:1fr auto;align-items:center;gap:25px;padding:35px;border:1px solid var(--border);border-radius:17px;box-shadow:var(--shadow)}
+.contact-box h2{margin:0 0 9px}
+.contact-box p{margin:0;color:var(--muted)}
+.contact-phone{display:inline-block;margin-top:12px;color:var(--blue);font-weight:900}
+footer{padding:42px 0 24px;background:var(--deep);color:#D8E4F6;text-align:center}
+.footer-name{color:#fff;font-size:1.25rem;font-weight:900}
+.footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 23px;margin:22px 0}
+.footer-links a{color:#E4ECF8;font-weight:700}
+.footer-links a:hover{color:#FFB15F}
+.footer-locations{color:#C5D4EB;font-size:.87rem}
+.footer-contact{margin-top:14px;font-weight:800}
+.footer-contact a{color:#fff}
+.copyright{margin-top:25px;padding-top:18px;border-top:1px solid rgba(255,255,255,.15);color:#AABDD9;font-size:.8rem}
+
+@media(max-width:850px){
+.section{padding:58px 0}
+.hero{padding:48px 0 54px}
+.hero-grid{grid-template-columns:1fr;gap:30px}
+.hero-image{aspect-ratio:1.45/1}
+.intro-grid{gap:28px}
+.benefit-grid{grid-template-columns:repeat(2,1fr)}
+.pricing-grid{grid-template-columns:1fr;max-width:600px;margin:auto}
+.price-card.featured{transform:none}
+.price-description{min-height:0}
+.price-photo{height:245px}
+.steps-grid{grid-template-columns:1fr}
 }
-
-.faq-list {
-  max-width:850px;
-  margin:auto;
+@media(max-width:620px){
+.container{width:calc(100% - 30px)}
+.navbar{min-height:74px}
+.brand img{width:145px}
+.header-apply{display:none}
+.nav-menu summary{padding:9px 12px}
+.hero h1{font-size:2.55rem}
+.hero-description{font-size:1rem}
+.hero .btn-row{flex-direction:column}
+.hero .btn{width:100%}
+.hero-points{gap:8px 13px}
+.proof-grid{grid-template-columns:repeat(2,1fr)}
+.proof-item:nth-child(2){border-right:0}
+.proof-item:nth-child(-n+2){border-bottom:1px solid var(--border)}
+.intro-grid{grid-template-columns:1fr}
+.benefit-grid{grid-template-columns:1fr}
+.signup-banner{flex-direction:column;align-items:stretch;padding:23px}
+.signup-banner .btn{width:100%}
+.review-carousel{padding:0 0 54px}
+.review-slide{padding:25px 18px}
+.carousel-btn{top:auto;bottom:0;transform:none}
+.carousel-btn.prev{left:8px}
+.carousel-btn.next{right:8px}
+.carousel-dots{position:absolute;bottom:14px;left:58px;right:58px;margin:0}
+.comparison-panel{padding:30px 20px}
+.comparison-panel .btn-row{flex-direction:column}
+.comparison-panel .btn{width:100%}
+.area-grid{grid-template-columns:1fr}
+.contact-box{grid-template-columns:1fr;padding:25px}
+.contact-box .btn-row{flex-direction:column}
+.contact-box .btn{width:100%}
 }
-
-.faq-item {
-  background:white;
-  border:1px solid var(--border);
-  border-radius:10px;
-  margin-bottom:10px;
-  overflow:hidden;
-}
-
-.faq-item summary {
-  padding:18px 20px;
-  font-weight:800;
-  color:var(--dark);
-  cursor:pointer;
-  list-style:none;
-  display:flex;
-  justify-content:space-between;
-  gap:15px;
-}
-
-.faq-item summary::-webkit-details-marker {display:none;}
-
-.faq-item summary::after {
-  content:"+";
-  color:var(--orange);
-  font-size:1.3rem;
-  font-weight:900;
-}
-
-.faq-item[open] summary::after {content:"−";}
-
-.faq-answer {
-  padding:0 20px 18px;
-  color:var(--muted);
-  font-size:.95rem;
-}
-
-.faq-answer p {margin:0;}
-
-/* CONTACT */
-
-.contact-section {padding:75px 0;}
-
-.contact-box {
-  display:grid;
-  grid-template-columns:1fr auto;
-  align-items:center;
-  gap:25px;
-  padding:35px;
-  border:1px solid var(--border);
-  border-radius:17px;
-  box-shadow:var(--shadow);
-}
-
-.contact-box h2 {margin:0 0 8px;}
-
-.contact-box p {
-  color:var(--muted);
-  margin:0;
-}
-
-/* FOOTER */
-
-footer {
-  background:#061F4D;
-  color:#D8E4F6;
-  padding:40px 0 25px;
-  text-align:center;
-}
-
-.footer-name {
-  font-size:1.2rem;
-  font-weight:900;
-  color:white;
-}
-
-.footer-links {
-  display:flex;
-  flex-wrap:wrap;
-  justify-content:center;
-  gap:15px 25px;
-  margin:22px 0;
-}
-
-.footer-links a {
-  color:#E4ECF8;
-  font-weight:700;
-}
-
-.footer-links a:hover {color:#FFB15F;}
-
-.footer-locations {
-  font-size:.86rem;
-  color:#C5D4EB;
-}
-
-.footer-contact {
-  margin-top:15px;
-  font-weight:800;
-}
-
-.footer-contact a {color:white;}
-
-.copyright {
-  margin-top:25px;
-  padding-top:18px;
-  border-top:1px solid rgba(255,255,255,.15);
-  font-size:.8rem;
-  color:#AABDD9;
-}
-
-/* MOBILE */
-
-@media(max-width:800px) {
-  .container {width:calc(100% - 28px);}
-  .navbar {padding:13px 0;}
-  .logo {width:145px;}
-  .hero {padding:42px 0 48px;}
-
-  .hero-grid {
-    grid-template-columns:1fr;
-    gap:27px;
-  }
-
-  .hero h1 {font-size:2.65rem;}
-  .hero-description {font-size:1rem;}
-  .hero-image {aspect-ratio:1.3/1;}
-
-  .trust-items {grid-template-columns:repeat(2,1fr);}
-  .trust-item:nth-child(2) {border-right:0;}
-  .trust-item:nth-child(-n+2) {border-bottom:1px solid var(--border);}
-
-  .intro-grid {grid-template-columns:1fr;gap:25px;}
-
-  .intro-section,.benefits-section,.pricing-section,
-  .reviews-section,.comparison-section,.steps-section,
-  .areas-section,.faq-section,.contact-section {
-    padding:52px 0;
-  }
-
-  .benefit-grid {grid-template-columns:repeat(2,1fr);}
-  .pricing-grid {grid-template-columns:1fr;}
-  .price-card.featured {transform:none;}
-  .price-photo {height:220px;}
-
-  .signup-banner {
-    flex-direction:column;
-    align-items:flex-start;
-  }
-
-  .signup-banner .btn {width:100%;}
-  .review-carousel {padding:0 0 55px;}
-  .review-slide {padding:25px 18px;}
-
-  .carousel-btn {
-    top:auto;
-    bottom:0;
-    transform:none;
-  }
-
-  .carousel-btn.prev {left:10px;}
-  .carousel-btn.next {right:10px;}
-
-  .carousel-dots {
-    position:absolute;
-    bottom:14px;
-    left:60px;
-    right:60px;
-    margin:0;
-    flex-wrap:wrap;
-  }
-
-  .steps-grid {grid-template-columns:1fr;}
-  .area-grid {grid-template-columns:repeat(2,1fr);}
-  .comparison-box {padding:30px 20px;}
-
-  .contact-box {
-    grid-template-columns:1fr;
-    padding:25px;
-  }
-
-  .contact-box .btn-row {flex-direction:column;}
-  .contact-box .btn {width:100%;}
-}
-
-@media(max-width:430px) {
-  .benefit-grid {grid-template-columns:1fr;}
-  .area-grid {grid-template-columns:1fr;}
-  .hero h1 {font-size:2.25rem;}
-  .hero-trust {gap:10px;}
-  .btn-row {flex-direction:column;}
-  .btn-row .btn {width:100%;}
-}
-
-@media(prefers-reduced-motion:reduce) {
-  html {scroll-behavior:auto;}
-  *,*::before,*::after {
-    transition:none!important;
-    animation:none!important;
-  }
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+*,*::before,*::after{transition:none!important;animation:none!important}
 }
 </style>
 
-<!-- STRUCTURED DATA: BUSINESS, WEBSITE, WEBPAGE AND RENTAL SERVICE -->
-
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://rentyourwash.com/#organization",
-      "name": "Rent-A-Wash",
-      "url": "https://rentyourwash.com/",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://rentyourwash.com/8371.png"
-      },
-      "image": "https://rentyourwash.com/front-load-washer-dryer-rental.jpg",
-      "foundingDate": "2021",
-      "telephone": "+1-509-212-7621",
-      "email": "Rentyourwash@gmail.com",
-      "description": "Family-owned washer and dryer rental company serving the Tri-Cities region and nearby Washington and Oregon communities.",
-      "areaServed": [
-        {"@type": "City", "name": "Richland", "containedInPlace": {"@type": "State", "name": "Washington"}},
-        {"@type": "City", "name": "Kennewick", "containedInPlace": {"@type": "State", "name": "Washington"}},
-        {"@type": "City", "name": "Pasco", "containedInPlace": {"@type": "State", "name": "Washington"}},
-        {"@type": "City", "name": "West Richland", "containedInPlace": {"@type": "State", "name": "Washington"}},
-        {"@type": "City", "name": "Benton City", "containedInPlace": {"@type": "State", "name": "Washington"}},
-        {"@type": "City", "name": "Walla Walla", "containedInPlace": {"@type": "State", "name": "Washington"}},
-        {"@type": "City", "name": "College Place", "containedInPlace": {"@type": "State", "name": "Washington"}},
-        {"@type": "City", "name": "Hermiston", "containedInPlace": {"@type": "State", "name": "Oregon"}},
-        {"@type": "City", "name": "Umatilla", "containedInPlace": {"@type": "State", "name": "Oregon"}}
-      ],
-      "knowsAbout": [
-        "Washer and dryer rentals",
-        "Front-load washer rentals",
-        "Top-load washer rentals",
-        "Stackable washer and dryer rentals",
-        "Washer and dryer installation",
-        "Appliance maintenance"
-      ],
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+1-509-212-7621",
-        "email": "Rentyourwash@gmail.com",
-        "contactType": "customer service",
-        "areaServed": ["Washington", "Oregon"],
-        "availableLanguage": "English"
-      }
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://rentyourwash.com/#website",
-      "url": "https://rentyourwash.com/",
-      "name": "Rent-A-Wash",
-      "publisher": {
-        "@id": "https://rentyourwash.com/#organization"
-      },
-      "inLanguage": "en-US"
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://rentyourwash.com/#webpage",
-      "url": "https://rentyourwash.com/",
-      "name": "Washer & Dryer Rentals in Tri-Cities, WA | Rent-A-Wash",
-      "description": "Affordable washer and dryer rentals in the Tri-Cities, Washington area, with repairs and installation included.",
-      "isPartOf": {
-        "@id": "https://rentyourwash.com/#website"
-      },
-      "about": {
-        "@id": "https://rentyourwash.com/#organization"
-      },
-      "mainEntity": {
-        "@id": "https://rentyourwash.com/#rental-service"
-      },
-      "inLanguage": "en-US"
-    },
-    {
-      "@type": "Service",
-      "@id": "https://rentyourwash.com/#rental-service",
-      "name": "Washer and Dryer Rentals",
-      "serviceType": "Washer and dryer appliance rentals",
-      "provider": {
-        "@id": "https://rentyourwash.com/#organization"
-      },
-      "areaServed": [
-        "Richland, Washington",
-        "Kennewick, Washington",
-        "Pasco, Washington",
-        "West Richland, Washington",
-        "Benton City, Washington",
-        "Walla Walla, Washington",
-        "College Place, Washington",
-        "Hermiston, Oregon",
-        "Umatilla, Oregon"
-      ],
-      "url": "https://rentyourwash.com/"
-    }
-  ]
-}
+"@context":"https://schema.org",
+"@graph":[
+{"@type":"Organization","@id":"https://rentyourwash.com/#organization","name":"Rent-A-Wash","url":"https://rentyourwash.com/","logo":"https://rentyourwash.com/8371.png","foundingDate":"2021","telephone":"+1-509-212-7621","email":"Rentyourwash@gmail.com","description":"Family-owned washer and dryer rental company serving the Tri-Cities region and nearby communities."},
+{"@type":"WebSite","@id":"https://rentyourwash.com/#website","url":"https://rentyourwash.com/","name":"Rent-A-Wash","publisher":{"@id":"https://rentyourwash.com/#organization"},"inLanguage":"en-US"},
+{"@type":"Service","@id":"https://rentyourwash.com/#washer-dryer-rental-service","name":"Washer and Dryer Rentals","serviceType":"Washer and dryer appliance rentals","provider":{"@id":"https://rentyourwash.com/#organization"},"areaServed":[
+{"@type":"City","name":"Richland","containedInPlace":{"@type":"State","name":"Washington"}},
+{"@type":"City","name":"Kennewick","containedInPlace":{"@type":"State","name":"Washington"}},
+{"@type":"City","name":"Pasco","containedInPlace":{"@type":"State","name":"Washington"}},
+{"@type":"City","name":"West Richland","containedInPlace":{"@type":"State","name":"Washington"}},
+{"@type":"City","name":"Benton City","containedInPlace":{"@type":"State","name":"Washington"}},
+{"@type":"City","name":"Walla Walla","containedInPlace":{"@type":"State","name":"Washington"}},
+{"@type":"City","name":"College Place","containedInPlace":{"@type":"State","name":"Washington"}},
+{"@type":"City","name":"Hermiston","containedInPlace":{"@type":"State","name":"Oregon"}},
+{"@type":"City","name":"Umatilla","containedInPlace":{"@type":"State","name":"Oregon"}}
+]}
+]}
 </script>
-
 </head>
 
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <header class="site-header">
-
-  <div class="top-bar">
-    Family Owned Since 2021 · Call or Text
-    <a href="tel:+15092127621">509-212-7621</a>
-  </div>
-
-  <div class="container navbar">
-
-    <a href="/" aria-label="Rent-A-Wash Home">
-      <img class="logo"
-        src="/8371.png"
-        width="190"
-        height="70"
-        alt="Rent-A-Wash washer and dryer rental company logo">
-    </a>
-
-    <details class="nav-menu" id="navMenu">
-      <summary>☰ &nbsp; Menu</summary>
-      <nav class="menu-panel" aria-label="Main navigation">
-        <a href="/">Home</a>
-        <a href="/areas/">Service Areas</a>
-        <a href="/laundromat-vs-renting.html">Laundromat Calculator</a>
-        <a href="/blog/">Laundry Guide</a>
-        <a href="/maintenance-request.html">Maintenance</a>
-        <a href="/documents.html">Documents &amp; Guides</a>
-        <a href="/washer-dryer-repair-alternative.html">Appliance Repair Alternative</a>
-        <a class="menu-apply" href="/apply.html">Apply for a Rental</a>
-      </nav>
-    </details>
-
-  </div>
+<div class="container navbar">
+<a class="brand" href="/" aria-label="Rent-A-Wash home"><img src="/8371.png" width="190" height="70" alt="Rent-A-Wash"></a>
+<div class="header-actions">
+<a class="btn header-apply" href="/apply.html">Apply for a Rental</a>
+<details class="nav-menu" id="navMenu">
+<summary>Menu</summary>
+<nav class="menu-panel" aria-label="Main navigation">
+<a href="/">Home</a>
+<a href="/areas/">Service Areas</a>
+<a href="/laundromat-vs-renting.html">Laundromat Cost Calculator</a>
+<a href="/blog/">Laundry Guide</a>
+<a href="/maintenance-request.html">Maintenance Request</a>
+<a href="/documents.html">Documents &amp; Guides</a>
+<a href="/washer-dryer-repair-alternative.html">Repair vs. Renting</a>
+<a class="menu-apply" href="/apply.html">Apply for a Rental</a>
+</nav>
+</details>
+</div>
+</div>
 </header>
 
-<main>
-
-<!-- HERO -->
-
+<main id="main">
 <section class="hero">
-  <div class="container hero-grid">
-
-    <div>
-      <span class="eyebrow">Tri-Cities Washer &amp; Dryer Rentals</span>
-
-      <h1>
-        Need a washer or dryer?
-        <span>We've got you covered.</span>
-      </h1>
-
-      <p class="hero-description">
-        Affordable washer and dryer rentals in the Tri-Cities from a
-        local, family-owned business. Get the appliances you need
-        without the expense of buying them.
-      </p>
-
-      <div class="btn-row">
-        <a class="btn" href="/apply.html">Check Availability →</a>
-        <a class="btn btn-outline" href="tel:+15092127621">Call 509-212-7621</a>
-      </div>
-
-      <div class="hero-trust">
-        <span>Just $49 to get started</span>
-        <span>Free repairs</span>
-        <span>Free installation</span>
-      </div>
-
-      <div class="hero-offer">
-        Flexible washer and dryer rentals with local service.
-      </div>
-    </div>
-
-    <div class="hero-image-wrap">
-      <img class="hero-image"
-        src="/front-load-washer-dryer-rental.jpg"
-        width="620"
-        height="620"
-        fetchpriority="high"
-        decoding="async"
-        alt="Front-load washer and dryer rental set available from Rent-A-Wash in the Tri-Cities, Washington">
-    </div>
-
-  </div>
-</section>
-
-<!-- TRUST STRIP -->
-
-<div class="trust-strip">
-  <div class="container trust-items">
-
-    <div class="trust-item">
-      <strong>$49 Sign-Up</strong>
-      <span>Low startup cost</span>
-    </div>
-
-    <div class="trust-item">
-      <strong>Free Repairs</strong>
-      <span>Maintenance included</span>
-    </div>
-
-    <div class="trust-item">
-      <strong>Local Business</strong>
-      <span>Family owned since 2021</span>
-    </div>
-
-    <div class="trust-item">
-      <strong>5-Star Reviews</strong>
-      <span>Local customer feedback</span>
-    </div>
-
-  </div>
+<div class="container hero-grid">
+<div>
+<span class="eyebrow">Local Washer &amp; Dryer Rentals</span>
+<h1>Washer &amp; Dryer Rentals in the <span>Tri-Cities, WA</span></h1>
+<p class="hero-description">Get the laundry appliances your household needs without the large upfront cost of buying. Rent-A-Wash offers flexible rentals, local delivery, installation, and repairs on rented machines.</p>
+<div class="btn-row">
+<a class="btn" href="/apply.html">Check Rental Availability <span aria-hidden="true">→</span></a>
+<a class="btn btn-outline" href="tel:+15092127621">Call 509-212-7621</a>
 </div>
-
-<!-- INTRO -->
-
-<section class="intro-section">
-  <div class="container intro-grid">
-
-    <div>
-      <img class="intro-photo"
-        src="/front-load-washer-dryer-rental.jpg"
-        width="750"
-        height="750"
-        loading="lazy"
-        decoding="async"
-        alt="Front-load washer and dryer rental set from Rent-A-Wash">
-    </div>
-
-    <div class="intro-content">
-      <span class="eyebrow">A Better Way to Do Laundry</span>
-
-      <h2>Affordable Appliance Rentals Without the Hassle</h2>
-
-      <p>
-        Rent-A-Wash provides washer and dryer rentals throughout the
-        Tri-Cities and surrounding communities. Whether you need a
-        complete washer and dryer set, a front-load machine, or a
-        space-saving stackable setup, we can help you find an option
-        that fits your home.
-      </p>
-
-      <p>
-        Skip the large upfront expense of buying appliances. Enjoy
-        convenient delivery, installation, and repairs on your rented
-        machines from a local business.
-      </p>
-
-      <div class="btn-row">
-        <a class="btn" href="/apply.html">Explore Rental Options</a>
-        <a class="btn btn-blue" href="/areas/">View Service Areas</a>
-      </div>
-    </div>
-
-  </div>
+<div class="hero-points"><span>Only $49 to get started</span><span>Repairs included</span><span>Installation included</span></div>
+<p class="hero-note"><strong>Family-owned since 2021.</strong> Serving the Tri-Cities and nearby communities.</p>
+</div>
+<div><img class="hero-image" src="/washer-dryer-rental-tri-cities.jpg" width="900" height="830" fetchpriority="high" decoding="async" alt="Front-load washer and dryer set available to rent from Rent-A-Wash in the Tri-Cities"></div>
+</div>
 </section>
 
-<!-- BENEFITS -->
-
-<section class="benefits-section">
-  <div class="container">
-
-    <div class="section-intro">
-      <span class="eyebrow">Why Rent-A-Wash?</span>
-      <h2>More Than Just Appliance Rentals</h2>
-      <p>
-        We make it easier to get the laundry appliances you need
-        without the stress of purchasing, transporting, or repairing them.
-      </p>
-    </div>
-
-    <div class="benefit-grid">
-
-      <div class="benefit">
-        <div class="benefit-icon">＄</div>
-        <h3>Affordable Sign-Up</h3>
-        <p>Get started with a one-time $49 sign-up fee instead of making a large appliance purchase.</p>
-      </div>
-
-      <div class="benefit">
-        <div class="benefit-icon">🚚</div>
-        <h3>Local Delivery</h3>
-        <p>Free delivery in Richland, Kennewick, Pasco, West Richland and Benton City.</p>
-      </div>
-
-      <div class="benefit">
-        <div class="benefit-icon">🔧</div>
-        <h3>Free Appliance Repairs</h3>
-        <p>Repairs on your rented washer and dryer are included. We come to your home.</p>
-      </div>
-
-      <div class="benefit">
-        <div class="benefit-icon">✓</div>
-        <h3>Installation Included</h3>
-        <p>Installation and standard hookup equipment are included with your rental.</p>
-      </div>
-
-      <div class="benefit">
-        <div class="benefit-icon">▤</div>
-        <h3>Flexible Contracts</h3>
-        <p>Flexible rental arrangements with cancellation available with two weeks' notice.</p>
-      </div>
-
-      <div class="benefit">
-        <div class="benefit-icon">⌂</div>
-        <h3>Space-Saving Options</h3>
-        <p>Choose front-load, top-load, side-by-side or stackable washer and dryer sets.</p>
-      </div>
-
-      <div class="benefit">
-        <div class="benefit-icon">★</div>
-        <h3>Experienced Technicians</h3>
-        <p>Our technicians bring more than 100 years of combined appliance repair experience.</p>
-      </div>
-
-      <div class="benefit">
-        <div class="benefit-icon">🔒</div>
-        <h3>Secure Payments</h3>
-        <p>Payments are securely processed through Stripe using industry-standard security protections.</p>
-      </div>
-
-      <div class="benefit">
-        <div class="benefit-icon">♥</div>
-        <h3>Locally Owned</h3>
-        <p>Work directly with a family-owned Tri-Cities business that values personal service.</p>
-      </div>
-
-    </div>
-
-    <p class="family-note">
-      Family owned since 2021 · Proudly serving the Tri-Cities and surrounding communities.
-    </p>
-
-  </div>
+<section class="proof-strip" aria-label="Rent-A-Wash service benefits">
+<div class="container proof-grid">
+<div class="proof-item"><strong>$49 Sign-Up Fee</strong><span>One-time start-up fee</span></div>
+<div class="proof-item"><strong>Repairs Included</strong><span>For machines you rent</span></div>
+<div class="proof-item"><strong>Installation Included</strong><span>With your rental</span></div>
+<div class="proof-item"><strong>Local Service</strong><span>Family-owned business</span></div>
+</div>
 </section>
 
-<!-- PRICING -->
-
-<section class="pricing-section" id="pricing">
-  <div class="container">
-
-    <div class="section-intro">
-      <span class="eyebrow">Simple Rental Pricing</span>
-      <h2>Washer &amp; Dryer Rental Prices</h2>
-      <p>
-        Choose the appliance setup that works for your household.
-        All prices are listed every two weeks.
-      </p>
-    </div>
-
-    <div class="pricing-grid">
-
-      <!-- FRONT LOAD: FEATURED CUSTOMER FAVORITE -->
-
-      <article class="price-card featured">
-        <img class="price-photo"
-          src="/front-load-washer-dryer-rental.jpg"
-          width="750"
-          height="750"
-          loading="lazy"
-          decoding="async"
-          alt="Front-load washer and dryer rental set with stackable option">
-
-        <div class="price-content">
-          <span class="price-tag">★ Customer Favorite ★</span>
-
-          <h3>Front-Load Washer &amp; Dryer</h3>
-          <div class="price">$40</div>
-          <div class="price-period">Every 2 weeks</div>
-
-          <p class="price-description">
-            Our featured rental option. Modern front-load appliances
-            that can be installed side by side or stacked.
-          </p>
-
-          <ul class="price-features">
-            <li>Front-load washer and dryer</li>
-            <li>Side-by-side or stacked</li>
-            <li>Free repairs</li>
-            <li>Installation included</li>
-            <li>Convenient local delivery</li>
-          </ul>
-
-          <a class="btn" href="/apply.html">Choose Front-Load →</a>
-        </div>
-      </article>
-
-      <!-- TOP LOAD -->
-
-      <article class="price-card">
-        <img class="price-photo"
-          src="/top-load-washer-dryer-rental.jpg"
-          width="750"
-          height="750"
-          loading="lazy"
-          decoding="async"
-          alt="Traditional top-load washer and dryer rental set">
-
-        <div class="price-content">
-          <h3>Top-Load Washer &amp; Dryer</h3>
-          <div class="price">$30</div>
-          <div class="price-period">Every 2 weeks</div>
-
-          <p class="price-description">
-            A convenient traditional washer and dryer set for everyday laundry needs.
-          </p>
-
-          <ul class="price-features">
-            <li>Complete washer and dryer set</li>
-            <li>Free repairs</li>
-            <li>Free installation</li>
-            <li>Local delivery options</li>
-          </ul>
-
-          <a class="btn btn-blue" href="/apply.html">Check Availability</a>
-        </div>
-      </article>
-
-      <!-- WASHER ONLY -->
-
-      <article class="price-card">
-        <img class="price-photo"
-          src="/washer-only-rental.jpg"
-          width="750"
-          height="750"
-          loading="lazy"
-          decoding="async"
-          alt="Washer-only appliance rental option from Rent-A-Wash">
-
-        <div class="price-content">
-          <h3>Washer Only</h3>
-          <div class="price">$20</div>
-          <div class="price-period">Every 2 weeks</div>
-
-          <p class="price-description">
-            Need to replace only your washing machine? A washer-only rental may be the right option.
-          </p>
-
-          <ul class="price-features">
-            <li>Individual washer rental</li>
-            <li>Free repairs</li>
-            <li>Installation included</li>
-            <li>Convenient local service</li>
-          </ul>
-
-          <a class="btn btn-blue" href="/apply.html">Check Availability</a>
-        </div>
-      </article>
-
-    </div>
-
-    <div class="signup-banner">
-      <div>
-        <h3>Get Started for Just $49</h3>
-        <p>One-time sign-up fee. Free delivery and installation in the Tri-Cities service area.</p>
-      </div>
-      <a class="btn" href="/apply.html">Apply Today →</a>
-    </div>
-
-    <p style="text-align:center;color:#667085;font-size:.85rem;margin-top:15px;">
-      Delivery to Walla Walla, College Place, Hermiston and Umatilla is $49.
-      Stacked installation depends on available equipment and your space.
-      Contact us to confirm availability and rental terms.
-    </p>
-
-  </div>
+<section class="section">
+<div class="container intro-grid">
+<div><img class="intro-photo" src="/front-load-washer-dryer-set.jpeg" width="800" height="715" loading="lazy" decoding="async" alt="Front-load washer and dryer rental option from Rent-A-Wash"></div>
+<div class="intro-copy">
+<span class="eyebrow">A practical alternative to buying</span>
+<h2>Affordable Appliance Rentals Without the Hassle</h2>
+<p>Rent-A-Wash provides washer and dryer rentals in Richland, Kennewick, Pasco, and surrounding communities. Choose a front-load set, a traditional top-load set, or a washer-only rental based on your household's needs.</p>
+<p>Instead of paying hundreds or thousands of dollars upfront, rent the appliances you need and get service support when a rented machine needs attention. Delivery and installation are included in our core Tri-Cities service area.</p>
+<div class="btn-row"><a class="btn" href="/apply.html">View Rental Options</a><a class="btn btn-blue" href="/areas/">See All Service Areas</a></div>
+</div>
+</div>
 </section>
 
-<!-- REVIEWS -->
-
-<section class="reviews-section">
-  <div class="container">
-
-    <div class="section-intro">
-      <span class="eyebrow">Local Customer Feedback</span>
-      <h2>What Our Customers Say</h2>
-      <p>Real feedback from people who have rented from Rent-A-Wash.</p>
-    </div>
-
-    <div class="review-summary">
-      <div class="stars" aria-label="Five out of five stars">★★★★★</div>
-      <div class="review-rating">5-star customer reviews</div>
-    </div>
-
-    <div class="review-carousel" id="reviewCarousel"
-      role="region" aria-roledescription="carousel"
-      aria-label="Rent-A-Wash customer reviews">
-
-      <button class="carousel-btn prev" id="reviewPrev"
-        aria-label="Previous review" type="button">‹</button>
-
-      <div class="review-track" id="reviewTrack">
-
-        <figure class="review-slide active">
-          <div class="stars">★★★★★</div>
-          <blockquote>
-            I was very impressed with how fast and convenient the entire process was. From the beginning, everything was smooth and easy, from picking up the washer and dryer to signing the contract. The service was excellent, and I would definitely give them a five-star rating!
-          </blockquote>
-          <figcaption class="reviewer">Ricky <span>· Kennewick</span></figcaption>
-        </figure>
-
-        <figure class="review-slide">
-          <div class="stars">★★★★★</div>
-          <blockquote>Great honest man would highly recommend him.</blockquote>
-          <figcaption class="reviewer">Nicholas <span>· Kennewick</span></figcaption>
-        </figure>
-
-        <figure class="review-slide">
-          <div class="stars">★★★★★</div>
-          <blockquote>What a nice guy! Got my washer and dryer delivered on time and they have been working so well for my family.</blockquote>
-          <figcaption class="reviewer">Joshua <span>· Richland</span></figcaption>
-        </figure>
-
-        <figure class="review-slide">
-          <div class="stars">★★★★★</div>
-          <blockquote>This is a great way to get the appliances you need at a price you can afford from a guy you can trust. Highly recommended.</blockquote>
-          <figcaption class="reviewer">Bswagner <span>· Richland</span></figcaption>
-        </figure>
-
-        <figure class="review-slide">
-          <div class="stars">★★★★★</div>
-          <blockquote>I have had my washer and dryer from Nate for almost 4 years. Delivery is fast and great service.</blockquote>
-          <figcaption class="reviewer">Donna <span>· Richland</span></figcaption>
-        </figure>
-
-        <figure class="review-slide">
-          <div class="stars">★★★★★</div>
-          <blockquote>Hard worker and honest. Will do what is needed to make the customers happy. Always seeing people come back once they rent from him.</blockquote>
-          <figcaption class="reviewer">Stephanie <span>· Sunnyside</span></figcaption>
-        </figure>
-
-        <figure class="review-slide">
-          <div class="stars">★★★★★</div>
-          <blockquote>Very friendly and very good service.</blockquote>
-          <figcaption class="reviewer">Jasiel <span>· Kennewick</span></figcaption>
-        </figure>
-
-        <figure class="review-slide">
-          <div class="stars">★★★★★</div>
-          <blockquote>Great people &amp; great service!</blockquote>
-          <figcaption class="reviewer">Shawnee <span>· Pasco</span></figcaption>
-        </figure>
-
-        <figure class="review-slide">
-          <div class="stars">★★★★★</div>
-          <blockquote>Awesome!</blockquote>
-          <figcaption class="reviewer">Isaac <span>· Richland</span></figcaption>
-        </figure>
-
-      </div>
-
-      <button class="carousel-btn next" id="reviewNext"
-        aria-label="Next review" type="button">›</button>
-
-      <div class="carousel-dots" id="reviewDots"></div>
-
-    </div>
-
-    <div class="btn-row" style="justify-content:center;margin-top:28px;">
-      <a class="btn" href="/apply.html">Become Our Next Customer</a>
-      <a class="btn btn-blue" href="tel:+15092127621">Call Us</a>
-    </div>
-
-  </div>
+<section class="section section-light">
+<div class="container">
+<div class="section-heading"><span class="eyebrow">Why Rent-A-Wash?</span><h2>Washer &amp; Dryer Rentals With Service Included</h2><p>Get the appliances you need with local support, straightforward pricing, and fewer ownership headaches.</p></div>
+<div class="benefit-grid">
+<article class="benefit"><div class="benefit-icon">$</div><h3>Affordable Start-Up Cost</h3><p>Get started with a one-time $49 sign-up fee rather than making a large appliance purchase.</p></article>
+<article class="benefit"><div class="benefit-icon">↗</div><h3>Local Delivery</h3><p>Free delivery in Richland, Kennewick, Pasco, West Richland, and Benton City.</p></article>
+<article class="benefit"><div class="benefit-icon">⚙</div><h3>Repairs Included</h3><p>Repairs on your Rent-A-Wash rental machines are included. Contact us if a rented appliance needs service.</p></article>
+<article class="benefit"><div class="benefit-icon">✓</div><h3>Installation Included</h3><p>Installation and standard hookup equipment are included with your rental.</p></article>
+<article class="benefit"><div class="benefit-icon">▤</div><h3>Flexible Rental Terms</h3><p>Cancellation is available with two weeks' notice, subject to the terms of your rental agreement.</p></article>
+<article class="benefit"><div class="benefit-icon">▣</div><h3>Multiple Appliance Options</h3><p>Choose front-load, top-load, side-by-side, stackable, or washer-only options, subject to availability.</p></article>
+<article class="benefit"><div class="benefit-icon">★</div><h3>Experienced Service</h3><p>Our team brings extensive appliance repair experience to help keep rented machines working.</p></article>
+<article class="benefit"><div class="benefit-icon">🔒</div><h3>Secure Online Payments</h3><p>Online payments are processed through Stripe using its payment security systems.</p></article>
+<article class="benefit"><div class="benefit-icon">♥</div><h3>Locally Owned</h3><p>Work directly with a family-owned business serving the Tri-Cities since 2021.</p></article>
+</div>
+</div>
 </section>
 
-<!-- REPAIR ALTERNATIVE -->
-
-<section class="comparison-section">
-  <div class="container">
-
-    <div class="comparison-box">
-      <span class="eyebrow" style="color:#FFB15F;">Appliance Repair Alternative</span>
-
-      <h2>Washer or Dryer Broken?</h2>
-
-      <p>
-        Searching for appliance repair near you? Sometimes repairing an older
-        washing machine or dryer can be expensive. Compare the cost of repairing
-        your existing appliance with renting a replacement from Rent-A-Wash.
-      </p>
-
-      <div class="btn-row" style="justify-content:center;">
-        <a class="btn" href="/washer-dryer-repair-alternative.html">Compare Repair vs. Renting</a>
-        <a class="btn btn-outline" href="/blog/washer-repair-or-rent/">Read Our Guide</a>
-      </div>
-
-    </div>
-
-  </div>
+<section class="section" id="pricing">
+<div class="container">
+<div class="section-heading"><span class="eyebrow">Straightforward Rental Pricing</span><h2>Washer &amp; Dryer Rental Prices</h2><p>Compare our available rental options. Prices below are charged every two weeks.</p></div>
+<div class="pricing-grid">
+<article class="price-card featured">
+<img class="price-photo" src="/front-load-washer-dryer-set.jpeg" width="750" height="520" loading="lazy" decoding="async" alt="Front-load washer and dryer set for rent">
+<div class="price-content"><span class="price-tag">★ Customer Favorite ★</span><h3>Front-Load Washer &amp; Dryer</h3><div class="price">$40</div><div class="price-period">Every 2 weeks</div><p class="price-description">A popular option with a modern look and the flexibility to install side by side or stacked when compatible equipment is available.</p><ul class="price-features"><li>Front-load washer and dryer</li><li>Side-by-side or stacked options</li><li>Repairs included</li><li>Installation included</li><li>Local delivery options</li></ul><a class="btn" href="/apply.html">Choose Front-Load</a></div>
+</article>
+<article class="price-card">
+<img class="price-photo" src="/top-load-washer-dryer.jpg" width="750" height="520" loading="lazy" decoding="async" alt="Traditional top-load washer and dryer rental set">
+<div class="price-content"><h3>Top-Load Washer &amp; Dryer</h3><div class="price">$30</div><div class="price-period">Every 2 weeks</div><p class="price-description">A traditional washer and dryer combination for everyday household laundry.</p><ul class="price-features"><li>Complete washer and dryer set</li><li>Repairs included</li><li>Installation included</li><li>Local delivery options</li></ul><a class="btn btn-blue" href="/apply.html">Check Availability</a></div>
+</article>
+<article class="price-card">
+<img class="price-photo" src="/washer-only.jpg" width="750" height="520" loading="lazy" decoding="async" alt="Individual washing machine available for rent">
+<div class="price-content"><h3>Washer Only</h3><div class="price">$20</div><div class="price-period">Every 2 weeks</div><p class="price-description">A convenient option if you already have a working dryer and only need a washing machine.</p><ul class="price-features"><li>Individual washer rental</li><li>Repairs included</li><li>Installation included</li><li>Local delivery options</li></ul><a class="btn btn-blue" href="/apply.html">Check Availability</a></div>
+</article>
+</div>
+<div class="signup-banner"><div><h3>Get Started for Just $49</h3><p>One-time sign-up fee. Free delivery and installation in the core Tri-Cities service area.</p></div><a class="btn" href="/apply.html">Apply for a Rental <span aria-hidden="true">→</span></a></div>
+<p class="pricing-note">Delivery to Walla Walla, College Place, Hermiston, and Umatilla is $49. Stacked installation depends on equipment compatibility and available space. Contact us to confirm availability and rental terms.</p>
+</div>
 </section>
 
-<!-- LAUNDROMAT -->
-
-<section class="comparison-section" style="padding-top:0;">
-  <div class="container">
-
-    <div class="section-intro">
-      <span class="eyebrow">Save Time at Home</span>
-      <h2>Renting vs. Going to the Laundromat</h2>
-      <p>
-        Laundromat visits can add up with machine costs, gas, detergent,
-        and the time spent away from home. See what you could save with
-        a washer and dryer rental.
-      </p>
-
-      <a class="btn" href="/laundromat-vs-renting.html">Try Our Free Laundromat Calculator →</a>
-    </div>
-
-  </div>
+<section class="section section-light" aria-labelledby="reviews-heading">
+<div class="container">
+<div class="section-heading"><span class="eyebrow">Local Customer Feedback</span><h2 id="reviews-heading">What Rent-A-Wash Customers Say</h2><p>Read feedback shared by customers about their rental and delivery experiences.</p></div>
+<div class="review-summary"><div class="stars" aria-label="Five stars">★★★★★</div><div class="review-rating">Customer reviews</div></div>
+<div class="review-carousel" id="reviewCarousel" role="region" aria-roledescription="carousel" aria-label="Rent-A-Wash customer reviews">
+<button class="carousel-btn prev" id="reviewPrev" aria-label="Previous review" type="button">‹</button>
+<div class="review-track" id="reviewTrack">
+<figure class="review-slide active"><div class="stars">★★★★★</div><blockquote>“I was very impressed with how fast and convenient the entire process was. From the beginning, everything was smooth and easy, from picking up the washer and dryer to signing the contract. The service was excellent, and I would definitely give them a five-star rating!”</blockquote><figcaption class="reviewer">Ricky <span>· Kennewick</span></figcaption></figure>
+<figure class="review-slide"><div class="stars">★★★★★</div><blockquote>“Great honest man would highly recommend him.”</blockquote><figcaption class="reviewer">Nicholas <span>· Kennewick</span></figcaption></figure>
+<figure class="review-slide"><div class="stars">★★★★★</div><blockquote>“What a nice guy! Got my washer and dryer delivered on time and they have been working so well for my family.”</blockquote><figcaption class="reviewer">Joshua <span>· Richland</span></figcaption></figure>
+<figure class="review-slide"><div class="stars">★★★★★</div><blockquote>“This is a great way to get the appliances you need at a price you can afford from a guy you can trust. Highly recommended.”</blockquote><figcaption class="reviewer">Bswagner <span>· Richland</span></figcaption></figure>
+<figure class="review-slide"><div class="stars">★★★★★</div><blockquote>“I have had my washer and dryer from Nate for almost 4 years. Delivery is fast and great service.”</blockquote><figcaption class="reviewer">Donna <span>· Richland</span></figcaption></figure>
+<figure class="review-slide"><div class="stars">★★★★★</div><blockquote>“Hard worker and honest. Will do what is needed to make the customers happy. Always seeing people come back once they rent from him.”</blockquote><figcaption class="reviewer">Stephanie <span>· Sunnyside</span></figcaption></figure>
+<figure class="review-slide"><div class="stars">★★★★★</div><blockquote>“Very friendly and very good service.”</blockquote><figcaption class="reviewer">Jasiel <span>· Kennewick</span></figcaption></figure>
+<figure class="review-slide"><div class="stars">★★★★★</div><blockquote>“Great people &amp; great service!”</blockquote><figcaption class="reviewer">Shawnee <span>· Pasco</span></figcaption></figure>
+<figure class="review-slide"><div class="stars">★★★★★</div><blockquote>“Awesome!”</blockquote><figcaption class="reviewer">Isaac <span>· Richland</span></figcaption></figure>
+</div>
+<button class="carousel-btn next" id="reviewNext" aria-label="Next review" type="button">›</button>
+<div class="carousel-dots" id="reviewDots" aria-label="Choose a review"></div>
+</div>
+<div class="btn-row" style="justify-content:center;margin-top:28px"><a class="btn" href="/apply.html">Become Our Next Customer</a><a class="btn btn-blue" href="tel:+15092127621">Call Rent-A-Wash</a></div>
+</div>
 </section>
 
-<!-- HOW IT WORKS -->
-
-<section class="steps-section">
-  <div class="container">
-
-    <div class="section-intro">
-      <span class="eyebrow">Simple &amp; Convenient</span>
-      <h2>How to Rent a Washer &amp; Dryer</h2>
-      <p>Getting started with Rent-A-Wash is easy.</p>
-    </div>
-
-    <div class="steps-grid">
-
-      <div class="step">
-        <div class="step-number">1</div>
-        <h3>Choose Your Appliances</h3>
-        <p>Choose a front-load set, top-load set, stackable set, or washer-only rental.</p>
-      </div>
-
-      <div class="step">
-        <div class="step-number">2</div>
-        <h3>Complete an Application</h3>
-        <p>Send your rental application with your contact information and delivery address.</p>
-      </div>
-
-      <div class="step">
-        <div class="step-number">3</div>
-        <h3>Confirm Delivery</h3>
-        <p>We'll follow up about availability, rental details, and scheduling your delivery.</p>
-      </div>
-
-    </div>
-
-    <div style="text-align:center;margin-top:28px;">
-      <a class="btn" href="/apply.html">Start Your Application →</a>
-    </div>
-
-  </div>
+<section class="section">
+<div class="container"><div class="comparison-panel">
+<span class="eyebrow">Washer or Dryer Not Working?</span>
+<h2>Compare Appliance Repair With Renting a Replacement</h2>
+<p>If your personal washer or dryer breaks, an expensive repair may not be your only option. Compare the potential cost of repairing an older appliance with renting a replacement from Rent-A-Wash.</p>
+<div class="btn-row" style="justify-content:center"><a class="btn" href="/washer-dryer-repair-alternative.html">Compare Repair vs. Renting</a><a class="btn btn-outline" href="/blog/washer-repair-or-rent/">Read the Laundry Guide</a></div>
+</div></div>
 </section>
 
-<!-- SERVICE AREAS -->
-
-<section class="areas-section">
-  <div class="container">
-
-    <div class="section-intro">
-      <span class="eyebrow">Local Appliance Rental Service</span>
-      <h2>Washer &amp; Dryer Rentals Near You</h2>
-      <p>
-        Rent-A-Wash accepts rental inquiries throughout the Tri-Cities,
-        Washington, and selected surrounding communities in Washington
-        and Oregon. Select your city to learn more about local service.
-      </p>
-    </div>
-
-    <div class="area-grid">
-
-      <a class="area-link" href="/areas/richland/">Richland, WA <span>→</span></a>
-      <a class="area-link" href="/areas/kennewick/">Kennewick, WA <span>→</span></a>
-      <a class="area-link" href="/areas/pasco/">Pasco, WA <span>→</span></a>
-      <a class="area-link" href="/areas/west-richland/">West Richland, WA <span>→</span></a>
-      <a class="area-link" href="/areas/benton-city/">Benton City, WA <span>→</span></a>
-      <a class="area-link" href="/areas/walla-walla/">Walla Walla, WA <span>→</span></a>
-      <a class="area-link" href="/areas/college-place/">College Place, WA <span>→</span></a>
-      <a class="area-link" href="/areas/hermiston/">Hermiston, OR <span>→</span></a>
-      <a class="area-link" href="/areas/umatilla/">Umatilla, OR <span>→</span></a>
-
-    </div>
-
-    <div style="text-align:center;margin-top:28px;">
-      <a class="btn btn-blue" href="/areas/">Explore All Service Areas</a>
-    </div>
-
-  </div>
+<section class="section section-light">
+<div class="container"><div class="section-heading"><span class="eyebrow">Laundry Costs</span><h2>Washer &amp; Dryer Rental vs. the Laundromat</h2><p>Laundromat visits can add up through machine costs, transportation, detergent, and time away from home. Estimate your household's costs with our free calculator.</p><div style="margin-top:22px"><a class="btn" href="/laundromat-vs-renting.html">Use the Laundromat Cost Calculator <span aria-hidden="true">→</span></a></div></div></div>
 </section>
 
-<!-- FAQ -->
-
-<section class="faq-section">
-  <div class="container">
-
-    <div class="section-intro">
-      <span class="eyebrow">Helpful Information</span>
-      <h2>Frequently Asked Questions</h2>
-      <p>Learn more about washer and dryer rentals, delivery, repairs, and pricing.</p>
-    </div>
-
-    <div class="faq-list">
-
-      <details class="faq-item">
-        <summary>How much does it cost to rent a washer and dryer?</summary>
-        <div class="faq-answer">
-          <p>Our top-load washer and dryer sets are $30 every two weeks. Front-load and stackable sets are $40 every two weeks. Washer-only rentals are $20 every two weeks. There is a one-time $49 sign-up fee when your rental begins.</p>
-        </div>
-      </details>
-
-      <details class="faq-item">
-        <summary>Where can I rent a washer and dryer near me?</summary>
-        <div class="faq-answer">
-          <p>Rent-A-Wash serves Richland, Kennewick, Pasco, West Richland, Benton City, Walla Walla, College Place, Hermiston and Umatilla. Contact us with your address to confirm availability.</p>
-        </div>
-      </details>
-
-      <details class="faq-item">
-        <summary>Do you offer free washer and dryer repairs?</summary>
-        <div class="faq-answer">
-          <p>Yes. Repairs on machines rented from Rent-A-Wash are included. If a rented machine stops working, contact us and we'll arrange service. Visit our <a href="/maintenance-request.html">maintenance request page</a>.</p>
-        </div>
-      </details>
-
-      <details class="faq-item">
-        <summary>Is washer and dryer delivery free?</summary>
-        <div class="faq-answer">
-          <p>Delivery is free in Richland, Kennewick, Pasco, West Richland and Benton City. Delivery to Walla Walla, College Place, Hermiston and Umatilla is $49.</p>
-        </div>
-      </details>
-
-      <details class="faq-item">
-        <summary>Do you install the washer and dryer?</summary>
-        <div class="faq-answer">
-          <p>Yes. Installation and standard hookup equipment are included with your rental. Stacked installation depends on your space and current availability.</p>
-        </div>
-      </details>
-
-      <details class="faq-item">
-        <summary>Can I rent a stackable washer and dryer?</summary>
-        <div class="faq-answer">
-          <p>Yes. Our front-load washer and dryer sets may be installed side by side or stacked, depending on equipment availability and your laundry space. The price is $40 every two weeks.</p>
-        </div>
-      </details>
-
-      <details class="faq-item">
-        <summary>Can I cancel my appliance rental?</summary>
-        <div class="faq-answer">
-          <p>Yes. Our rental contracts allow cancellation with two weeks' notice. Please review your rental agreement for the applicable terms.</p>
-        </div>
-      </details>
-
-      <details class="faq-item">
-        <summary>Is renting cheaper than buying appliances?</summary>
-        <div class="faq-answer">
-          <p>Renting avoids the large upfront purchase cost and includes repairs on rented machines. Whether it costs less overall depends on how long you need the appliances. Compare your options before deciding.</p>
-        </div>
-      </details>
-
-      <details class="faq-item">
-        <summary>Is renting cheaper than using a laundromat?</summary>
-        <div class="faq-answer">
-          <p>It can be, depending on your household's laundry habits. Consider laundromat machine costs, transportation, detergent, and time. Use our <a href="/laundromat-vs-renting.html">free laundromat calculator</a> to estimate your costs.</p>
-        </div>
-      </details>
-
-      <details class="faq-item">
-        <summary>Do you repair appliances that I already own?</summary>
-        <div class="faq-answer">
-          <p>Rent-A-Wash focuses on appliance rentals, and repairs on our rented machines are included. If your personal washer or dryer breaks, you can <a href="/washer-dryer-repair-alternative.html">compare the cost of renting a replacement</a>.</p>
-        </div>
-      </details>
-
-      <details class="faq-item">
-        <summary>How often are payments due?</summary>
-        <div class="faq-answer">
-          <p>Rental payments are due every two weeks and are securely processed using Stripe. Contact us at <a href="tel:+15092127621">509-212-7621</a> with questions about your payment schedule.</p>
-        </div>
-      </details>
-
-      <details class="faq-item">
-        <summary>Where can I find rental documents?</summary>
-        <div class="faq-answer">
-          <p>Visit our <a href="/documents.html">documents and guides page</a> to review available rental information and paperwork.</p>
-        </div>
-      </details>
-
-    </div>
-
-  </div>
+<section class="section">
+<div class="container">
+<div class="section-heading"><span class="eyebrow">Simple Rental Process</span><h2>How to Rent a Washer &amp; Dryer</h2><p>Start with an application. We'll follow up to confirm equipment availability and delivery details.</p></div>
+<div class="steps-grid">
+<article class="step"><div class="step-number">1</div><h3>Choose Your Appliances</h3><p>Review the front-load, top-load, and washer-only rental options to find the right fit.</p></article>
+<article class="step"><div class="step-number">2</div><h3>Submit an Application</h3><p>Complete the online application with your contact information and delivery address.</p></article>
+<article class="step"><div class="step-number">3</div><h3>Confirm Delivery</h3><p>We'll contact you to discuss availability, rental details, and a delivery time.</p></article>
+</div>
+<div style="text-align:center;margin-top:28px"><a class="btn" href="/apply.html">Start Your Application <span aria-hidden="true">→</span></a></div>
+</div>
 </section>
 
-<!-- CONTACT -->
-
-<section class="contact-section" id="contact">
-  <div class="container">
-
-    <div class="contact-box">
-
-      <div>
-        <span class="eyebrow">We're Here to Help</span>
-        <h2>Ready to Get Your Laundry Room Set Up?</h2>
-        <p>
-          Contact Rent-A-Wash to check availability, ask questions,
-          or get started with an appliance rental.
-        </p>
-        <p style="margin-top:12px;font-weight:800;color:#0B3D91;">
-          509-212-7621
-        </p>
-      </div>
-
-      <div class="btn-row">
-        <a class="btn" href="/apply.html">Apply Now</a>
-        <a class="btn btn-blue" href="sms:+15092127621">Text Us</a>
-      </div>
-
-    </div>
-
-  </div>
+<section class="section section-light">
+<div class="container">
+<div class="section-heading"><span class="eyebrow">Local Appliance Rental Service</span><h2>Washer &amp; Dryer Rentals Near You</h2><p>Rent-A-Wash accepts rental inquiries in the Tri-Cities and selected surrounding communities in Washington and Oregon. Choose your city for local service information.</p></div>
+<div class="area-grid">
+<a class="area-link" href="/areas/richland/">Richland, WA <span>→</span></a>
+<a class="area-link" href="/areas/kennewick/">Kennewick, WA <span>→</span></a>
+<a class="area-link" href="/areas/pasco/">Pasco, WA <span>→</span></a>
+<a class="area-link" href="/areas/west-richland/">West Richland, WA <span>→</span></a>
+<a class="area-link" href="/areas/benton-city/">Benton City, WA <span>→</span></a>
+<a class="area-link" href="/areas/walla-walla/">Walla Walla, WA <span>→</span></a>
+<a class="area-link" href="/areas/college-place/">College Place, WA <span>→</span></a>
+<a class="area-link" href="/areas/hermiston/">Hermiston, OR <span>→</span></a>
+<a class="area-link" href="/areas/umatilla/">Umatilla, OR <span>→</span></a>
+</div>
+<div style="text-align:center;margin-top:27px"><a class="btn btn-blue" href="/areas/">Explore All Service Areas</a></div>
+</div>
 </section>
 
+<section class="section">
+<div class="container">
+<div class="section-heading"><span class="eyebrow">Helpful Information</span><h2>Washer &amp; Dryer Rental FAQs</h2><p>Find answers about rental prices, delivery, installation, repairs, and service areas.</p></div>
+<div class="faq-list">
+<details class="faq-item"><summary>How much does it cost to rent a washer and dryer?</summary><div class="faq-answer"><p>Top-load washer and dryer sets are $30 every two weeks. Front-load and stackable sets are $40 every two weeks. Washer-only rentals are $20 every two weeks. A one-time $49 sign-up fee applies when your rental begins.</p></div></details>
+<details class="faq-item"><summary>Where can I rent a washer and dryer near me?</summary><div class="faq-answer"><p>Rent-A-Wash serves Richland, Kennewick, Pasco, West Richland, Benton City, Walla Walla, College Place, Hermiston, and Umatilla. Contact us with your address to confirm availability.</p></div></details>
+<details class="faq-item"><summary>Do you offer free washer and dryer repairs?</summary><div class="faq-answer"><p>Repairs on machines rented from Rent-A-Wash are included. If a rented machine stops working, contact us to arrange service or visit our <a href="/maintenance-request.html">maintenance request page</a>.</p></div></details>
+<details class="faq-item"><summary>Is washer and dryer delivery free?</summary><div class="faq-answer"><p>Delivery is free in Richland, Kennewick, Pasco, West Richland, and Benton City. Delivery to Walla Walla, College Place, Hermiston, and Umatilla is $49.</p></div></details>
+<details class="faq-item"><summary>Do you install the washer and dryer?</summary><div class="faq-answer"><p>Yes. Installation and standard hookup equipment are included with your rental. Stacked installation depends on your space, equipment compatibility, and availability.</p></div></details>
+<details class="faq-item"><summary>Can I rent a stackable washer and dryer?</summary><div class="faq-answer"><p>Front-load washer and dryer sets may be installed side by side or stacked, depending on equipment availability and your laundry space. The rental price is $40 every two weeks.</p></div></details>
+<details class="faq-item"><summary>Can I cancel my appliance rental?</summary><div class="faq-answer"><p>Cancellation is available with two weeks' notice. Please review your rental agreement for the applicable terms.</p></div></details>
+<details class="faq-item"><summary>Is renting cheaper than buying appliances?</summary><div class="faq-answer"><p>Renting avoids the large upfront purchase cost and includes repairs on rented machines. Whether renting costs less overall depends on how long you need the appliances and the cost of buying and maintaining your own.</p></div></details>
+<details class="faq-item"><summary>Is renting cheaper than using a laundromat?</summary><div class="faq-answer"><p>It depends on your household's laundry habits. Consider laundromat machine costs, transportation, detergent, and time. Use our <a href="/laundromat-vs-renting.html">free laundromat cost calculator</a> to estimate your costs.</p></div></details>
+<details class="faq-item"><summary>Do you repair appliances that I already own?</summary><div class="faq-answer"><p>Rent-A-Wash focuses on appliance rentals. Repairs on Rent-A-Wash rental machines are included. If your personal washer or dryer breaks, you can <a href="/washer-dryer-repair-alternative.html">compare the cost of renting a replacement</a>.</p></div></details>
+<details class="faq-item"><summary>How often are rental payments due?</summary><div class="faq-answer"><p>Rental payments are due every two weeks. Online payments are securely processed through Stripe. Contact us at <a href="tel:+15092127621">509-212-7621</a> if you have questions about your payment schedule.</p></div></details>
+<details class="faq-item"><summary>Where can I find rental documents?</summary><div class="faq-answer"><p>Visit our <a href="/documents.html">documents and guides page</a> to review available rental information and paperwork.</p></div></details>
+</div>
+</div>
+</section>
+
+<section class="section section-light" id="contact">
+<div class="container">
+<div class="contact-box">
+<div><span class="eyebrow">Questions or Ready to Apply?</span><h2>Get Started With Rent-A-Wash</h2><p>Contact us to check washer and dryer availability, ask about delivery, or begin your rental application.</p><a class="contact-phone" href="tel:+15092127621">509-212-7621</a></div>
+<div class="btn-row"><a class="btn" href="/apply.html">Apply Now</a><a class="btn btn-blue" href="sms:+15092127621">Text Us</a></div>
+</div>
+</div>
+</section>
 </main>
 
-<!-- FOOTER -->
-
 <footer>
-  <div class="container">
-
-    <div class="footer-name">
-      Rent-A-Wash
-    </div>
-
-    <p>Appliance Rentals · Family Owned Since 2021</p>
-
-    <div class="footer-links">
-      <a href="/">Home</a>
-      <a href="/areas/">Service Areas</a>
-      <a href="/blog/">Laundry Guide</a>
-      <a href="/apply.html">Apply</a>
-      <a href="/maintenance-request.html">Maintenance</a>
-      <a href="/documents.html">Documents</a>
-      <a href="/laundromat-vs-renting.html">Laundromat Calculator</a>
-      <a href="/washer-dryer-repair-alternative.html">Repair Alternatives</a>
-    </div>
-
-    <p class="footer-locations">
-      Richland · Kennewick · Pasco · West Richland · Benton City ·
-      Walla Walla · College Place · Hermiston · Umatilla
-    </p>
-
-    <p class="footer-contact">
-      <a href="tel:+15092127621">509-212-7621</a>
-      &nbsp;·&nbsp;
-      <a href="mailto:Rentyourwash@gmail.com">Rentyourwash@gmail.com</a>
-    </p>
-
-    <div class="copyright">
-      © <span id="copyrightYear">2026</span> Rent-A-Wash. All rights reserved.
-    </div>
-
-  </div>
+<div class="container">
+<div class="footer-name">Rent-A-Wash</div>
+<p>Washer &amp; Dryer Rentals · Family-Owned Since 2021</p>
+<nav class="footer-links" aria-label="Footer navigation">
+<a href="/">Home</a><a href="/areas/">Service Areas</a><a href="/blog/">Laundry Guide</a><a href="/apply.html">Apply</a><a href="/maintenance-request.html">Maintenance</a><a href="/documents.html">Documents</a><a href="/laundromat-vs-renting.html">Laundromat Calculator</a><a href="/washer-dryer-repair-alternative.html">Repair Alternatives</a>
+</nav>
+<p class="footer-locations">Richland · Kennewick · Pasco · West Richland · Benton City · Walla Walla · College Place · Hermiston · Umatilla</p>
+<p class="footer-contact"><a href="tel:+15092127621">509-212-7621</a> · <a href="mailto:Rentyourwash@gmail.com">Rentyourwash@gmail.com</a></p>
+<div class="copyright">© <span id="copyrightYear">2026</span> Rent-A-Wash. All rights reserved.</div>
+</div>
 </footer>
 
 <script>
-(function() {
-  // Menu behavior
-  var menu = document.getElementById('navMenu');
+(function(){
+var year=document.getElementById('copyrightYear');
+if(year)year.textContent=new Date().getFullYear();
 
-  if(menu) {
-    document.addEventListener('click',function(e) {
-      if(menu.open && !menu.contains(e.target)) {
-        menu.removeAttribute('open');
-      }
-    });
+var menu=document.getElementById('navMenu');
+if(menu){
+document.addEventListener('click',function(event){
+if(menu.open&&!menu.contains(event.target))menu.removeAttribute('open');
+});
+document.addEventListener('keydown',function(event){
+if(event.key==='Escape')menu.removeAttribute('open');
+});
+menu.querySelectorAll('a').forEach(function(link){
+link.addEventListener('click',function(){menu.removeAttribute('open');});
+});
+}
 
-    document.addEventListener('keydown',function(e) {
-      if(e.key === 'Escape') menu.removeAttribute('open');
-    });
+var carousel=document.getElementById('reviewCarousel');
+if(!carousel)return;
+var slides=Array.prototype.slice.call(carousel.querySelectorAll('.review-slide'));
+var dotsBox=document.getElementById('reviewDots');
+var previous=document.getElementById('reviewPrev');
+var next=document.getElementById('reviewNext');
+if(!slides.length||!dotsBox||!previous||!next)return;
 
-    menu.querySelectorAll('a').forEach(function(a) {
-      a.addEventListener('click',function() {
-        menu.removeAttribute('open');
-      });
-    });
-  }
+var current=0,timer=null,interval=7000,dots=[];
+var reduceMotion=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // Customer review carousel
-  var carousel = document.getElementById('reviewCarousel');
+slides.forEach(function(_,index){
+var dot=document.createElement('button');
+dot.type='button';
+dot.setAttribute('aria-label','Show customer review '+(index+1));
+dot.addEventListener('click',function(){show(index);restart();});
+dotsBox.appendChild(dot);
+dots.push(dot);
+});
 
-  if(!carousel) return;
+function show(index){
+current=(index+slides.length)%slides.length;
+slides.forEach(function(slide,i){
+var active=i===current;
+slide.classList.toggle('active',active);
+slide.setAttribute('aria-hidden',active?'false':'true');
+});
+dots.forEach(function(dot,i){
+if(i===current)dot.setAttribute('aria-current','true');
+else dot.removeAttribute('aria-current');
+});
+}
+function stop(){if(timer){window.clearInterval(timer);timer=null;}}
+function start(){if(reduceMotion||timer||document.hidden)return;timer=window.setInterval(function(){show(current+1);},interval);}
+function restart(){stop();start();}
 
-  var slides = Array.prototype.slice.call(
-    carousel.querySelectorAll('.review-slide')
-  );
-
-  var dotsBox = document.getElementById('reviewDots');
-  var prev = document.getElementById('reviewPrev');
-  var next = document.getElementById('reviewNext');
-
-  var current = 0;
-  var timer = null;
-  var interval = 6500;
-  var dots = [];
-
-  var reduceMotion = window.matchMedia &&
-    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  slides.forEach(function(slide,i) {
-    var button = document.createElement('button');
-
-    button.type = 'button';
-    button.setAttribute('aria-label','Show review ' + (i+1));
-
-    button.addEventListener('click',function() {
-      show(i);
-      restart();
-    });
-
-    dotsBox.appendChild(button);
-    dots.push(button);
-  });
-
-  function show(index) {
-    current = (index + slides.length) % slides.length;
-
-    slides.forEach(function(slide,i) {
-      var active = i === current;
-
-      slide.classList.toggle('active',active);
-      slide.setAttribute('aria-hidden',active ? 'false' : 'true');
-    });
-
-    dots.forEach(function(dot,i) {
-      if(i === current) {
-        dot.setAttribute('aria-current','true');
-      } else {
-        dot.removeAttribute('aria-current');
-      }
-    });
-  }
-
-  function stop() {
-    if(timer) {
-      clearInterval(timer);
-      timer = null;
-    }
-  }
-
-  function start() {
-    if(reduceMotion || timer || document.hidden) return;
-
-    timer = setInterval(function() {
-      show(current+1);
-    },interval);
-  }
-
-  function restart() {
-    stop();
-    start();
-  }
-
-  prev.addEventListener('click',function() {
-    show(current-1);
-    restart();
-  });
-
-  next.addEventListener('click',function() {
-    show(current+1);
-    restart();
-  });
-
-  carousel.addEventListener('mouseenter',stop);
-  carousel.addEventListener('mouseleave',start);
-  carousel.addEventListener('focusin',stop);
-  carousel.addEventListener('focusout',function() {
-    if(!carousel.contains(document.activeElement)) start();
-  });
-
-  document.addEventListener('visibilitychange',function() {
-    if(document.hidden) stop();
-    else start();
-  });
-
-  show(0);
-  start();
-
-  // Automatic copyright year
-  document.getElementById('copyrightYear').textContent =
-    new Date().getFullYear();
-
+previous.addEventListener('click',function(){show(current-1);restart();});
+next.addEventListener('click',function(){show(current+1);restart();});
+carousel.addEventListener('mouseenter',stop);
+carousel.addEventListener('mouseleave',start);
+carousel.addEventListener('focusin',stop);
+carousel.addEventListener('focusout',function(){if(!carousel.contains(document.activeElement))start();});
+document.addEventListener('visibilitychange',function(){if(document.hidden)stop();else start();});
+show(0);
+start();
 })();
 </script>
-
 </body>
 </html>
