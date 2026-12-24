@@ -1,9 +1,9 @@
-/* Consistent Rent-A-Wash logo dimensions across every page */
+/* Consistent, more compact Rent-A-Wash logo dimensions across every page */
 .header-logo,
 .brand img,
 .site-brand img {
   display: block !important;
-  width: 420px !important;
+  width: 250px !important;
   max-width: 88% !important;
   height: auto !important;
   max-height: none !important;
@@ -13,7 +13,7 @@
   .header-logo,
   .brand img,
   .site-brand img {
-    width: 300px !important;
+    width: 220px !important;
     max-width: 88% !important;
     height: auto !important;
   }
