@@ -1,7 +1,8 @@
-/* Consistent, more compact Rent-A-Wash logo dimensions across every page */
+/* Shared logo sizing and site-wide footer styling */
 .header-logo,
 .brand img,
-.site-brand img {
+.site-brand img,
+.rw-brand img {
   display: block !important;
   width: 250px !important;
   max-width: 88% !important;
@@ -12,9 +13,49 @@
 @media (max-width: 800px) {
   .header-logo,
   .brand img,
-  .site-brand img {
+  .site-brand img,
+  .rw-brand img {
     width: 220px !important;
     max-width: 88% !important;
     height: auto !important;
   }
+}
+.rw-site-footer {
+  display: block !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+  margin: 0 !important;
+  padding: 42px 20px 24px !important;
+  background: #173f62 !important;
+  color: #d8e4f6 !important;
+  text-align: center !important;
+}
+.rw-footer-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+.rw-site-footer .rw-footer-name {
+  margin: 0 0 8px !important;
+  color: #fff !important;
+  font-size: 1.25rem !important;
+  font-weight: 900 !important;
+}
+.rw-site-footer .rw-footer-locations {
+  margin: 0 !important;
+  color: #c5d4eb !important;
+  font-size: .87rem !important;
+  line-height: 1.6 !important;
+}
+.rw-site-footer .rw-footer-contact {
+  margin: 14px 0 0 !important;
+  color: #fff !important;
+  font-size: .95rem !important;
+  font-weight: 800 !important;
+}
+.rw-site-footer .rw-footer-contact a {
+  color: #fff !important;
+  text-decoration: none;
+}
+.rw-site-footer .rw-footer-contact a:hover {
+  text-decoration: underline;
 }
